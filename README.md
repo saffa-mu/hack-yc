@@ -2,7 +2,7 @@
 
 **Test a price change on simulated customers that first had to predict a real one.**
 
-- **Live:** _link added at deploy_
+- **Live:** https://clarion.saffaahmad.com
 - **Demo video:** _link added after recording_
 - **Track:** 02 · Research
 - **Team:** Dark Horse (solo: Saffa Ahmad)

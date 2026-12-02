@@ -19,6 +19,8 @@ const CHAINS: Record<Tier, string[]> = {
 const SEED_CACHE = path.join(process.cwd(), "data", "cache", "llm");
 // Serverless file systems are read-only outside /tmp; committed cache entries stay readable.
 const WRITE_CACHE = process.env.VERCEL ? "/tmp/clarion/llm" : SEED_CACHE;
+// Vercel stops a function at 300 s, so a slow model must give way to the next one in the chain well before that.
+const ATTEMPT_TIMEOUT_MS = process.env.VERCEL ? 80_000 : 240_000;
 
 interface CacheEntry {
   model: string;
@@ -82,7 +84,7 @@ async function generate(model: string, system: string, prompt: string, schema: R
       contents: [{ role: "user", parts: [{ text: prompt }] }],
       generationConfig: { temperature, responseMimeType: "application/json", responseJsonSchema: schema },
     }),
-    signal: AbortSignal.timeout(240_000),
+    signal: AbortSignal.timeout(ATTEMPT_TIMEOUT_MS),
   });
   // Keep enough of the body to see the quota id (…PerDay… vs …PerMinute…) further down.
   if (!res.ok) throw new HttpError(res.status, (await res.text()).slice(0, 3000));
