@@ -1,0 +1,61 @@
+@import "tailwindcss";
+
+@theme {
+  --color-paper: #e7eae4;
+  --color-sheet: #f3f5f0;
+  --color-ink: #1d2220;
+  --color-muted: #5b645f;
+  --color-rule: #c7cec5;
+  --color-cancel: #b8362a;
+  --color-annoyed: #b07d1a;
+  --color-fine: #4a7650;
+  --color-harness: #0e6e6b;
+  --color-harness-soft: #d3e4e1;
+
+  --font-sans: var(--font-bricolage), ui-sans-serif, system-ui, sans-serif;
+  --font-serif: var(--font-newsreader), ui-serif, Georgia, serif;
+  --font-mono: var(--font-jetbrains), ui-monospace, monospace;
+}
+
+html {
+  /* Scales the whole rem-based layout up on large screens (1080p recordings). */
+  font-size: clamp(15px, 0.9vw, 18px);
+  background: var(--color-paper);
+  color: var(--color-ink);
+}
+
+body {
+  font-family: var(--font-sans);
+  font-feature-settings: "tnum";
+  /* Chart paper: the crowd is an instrument being calibrated. */
+  background-image:
+    linear-gradient(to right, rgb(29 34 32 / 0.045) 1px, transparent 1px),
+    linear-gradient(to bottom, rgb(29 34 32 / 0.045) 1px, transparent 1px);
+  background-size: 24px 24px;
+  -webkit-font-smoothing: antialiased;
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-harness);
+  outline-offset: 2px;
+}
+
+.quote {
+  font-family: var(--font-serif);
+  font-style: italic;
+  line-height: 1.5;
+}
+
+.scroll-thin {
+  scrollbar-width: thin;
+  scrollbar-color: var(--color-rule) transparent;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}

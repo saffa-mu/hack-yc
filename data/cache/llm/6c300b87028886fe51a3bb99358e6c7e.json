@@ -1,0 +1,26 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "ms": 37979,
+ "createdAt": "2026-12-02T12:08:24.090Z",
+ "output": {
+  "verdict": "ship",
+  "headline": "Transitioning from free to $7/mo with a clear path for hobbyists",
+  "rationale": "The calibrated revenue index hits 4.66 at $7, outperforming lower price points despite a 33% churn rate. Although hobbyists are the most at-risk segment due to low-cost alternatives, the revenue upside justifies shipping. To address hobbyist pushback around missing CLI tools and high relative costs, we will couple this launch with an extended grandfather period for community contributors and clear migration paths.",
+  "abTest": {
+   "cohort": "New signups after launch date",
+   "duration": "14 days",
+   "primaryMetric": "Paid conversion rate after free tier expiration",
+   "stopRule": "Hobbyist churn exceeds 45 percent within the first week"
+  },
+  "announcement": {
+   "subject": "Important update to our hosting tiers and free plan",
+   "body": "We are updating our pricing to introduce a standard $7 monthly plan, and free hobby apps will require an upgrade within 60 days to remain active. We know this is a significant shift for personal projects and hobbyists. If you are running open-source utilities or community projects, reply to this email for a 50 percent discount code valid for your first year. We remain committed to supporting indie developers while ensuring sustainable infrastructure."
+  },
+  "citedPersonaIds": [
+   "p02",
+   "p06",
+   "p26",
+   "p28"
+  ]
+ }
+}

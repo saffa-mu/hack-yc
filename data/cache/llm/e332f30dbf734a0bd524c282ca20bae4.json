@@ -1,0 +1,25 @@
+{
+ "model": "gemini-3-flash-preview",
+ "ms": 13709,
+ "createdAt": "2026-12-02T12:04:58.275Z",
+ "output": {
+  "verdict": "hold",
+  "headline": "Cancel the planned price increase to $39 as it fails to improve revenue and risks 44% churn.",
+  "rationale": "The data indicates a significant revenue drop across all tested price points compared to the current $25 baseline. The $39 point triggers a 44% cancellation rate, particularly devastating the hobbyist segment (78% churn). With low confidence and a 53% backtest error, the risk of destabilizing the user base without financial gain is too high. We must maintain current pricing while refining our value proposition.",
+  "abTest": {
+   "cohort": "10% of new sign-ups",
+   "duration": "4 weeks",
+   "primaryMetric": "Conversion rate and 30-day retention",
+   "stopRule": "Churn exceeds 40% or revenue per user drops below current baseline"
+  },
+  "announcement": {
+   "subject": "Update regarding our Postgres pricing",
+   "body": "We recently evaluated our pricing to ensure long-term sustainability. However, we’ve decided to keep our current $25/month rate for our managed Postgres service. We heard your concerns about accessibility, especially for hobbyists and students. If you are currently on a paid plan, your price remains unchanged. For those finding the current tier a stretch, we are introducing a new 'Starter' path with limited resources for $10/month to ensure everyone can continue building. We value your support as we grow."
+  },
+  "citedPersonaIds": [
+   "p01",
+   "p02",
+   "p09"
+  ]
+ }
+}

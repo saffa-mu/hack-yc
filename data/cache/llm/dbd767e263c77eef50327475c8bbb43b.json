@@ -1,0 +1,8 @@
+{
+ "model": "gemini-3.8-flash",
+ "ms": 26567,
+ "createdAt": "2026-12-02T11:43:23.029Z",
+ "output": {
+  "answer": "Expect 85% to 95% of free users to churn or allow apps to pause, as hobbyists leave. Backlash is common during free-to-paid shifts. What you should do: 1. Communicate clearly, framing the change around enhanced reliability, speed, and support. 2. Offer an early-bird discount (e.g., $3/month for the first 6 months) to ease the transition and boost conversion. 3. Provide seamless export tools so departing users retain goodwill. 4. Consider a strictly limited micro-tier or sponsor credits for students and open-source projects. Focus heavily on retaining the 5% to 10% running serious, production-like workloads."
+ }
+}

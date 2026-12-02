@@ -1,0 +1,26 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "ms": 2518,
+ "createdAt": "2026-12-02T12:16:34.332Z",
+ "output": {
+  "verdict": "ship",
+  "headline": "Ship managed Postgres price increase to $39 with a grandfathered three-month grace period.",
+  "rationale": "The calibrated revenue index reaches 25.97 at $39, outperforming lower price points despite a 33% cancellation rate. Grandfathering existing customers for three months mitigates churn risk. While hobbyists are the most at risk, keeping infrastructure simple and abstracting maintenance justifies the value for production users.",
+  "abTest": {
+   "cohort": "New signups split 50/50 between $25 and $39 pricing",
+   "duration": "14 days",
+   "primaryMetric": "Net revenue retention and signup conversion rate",
+   "stopRule": "Halt test immediately if signup conversion drops by more than 20 percent"
+  },
+  "announcement": {
+   "subject": "Important update to our managed Postgres pricing",
+   "body": "To keep investing in our infrastructure and ensure long-term reliability so you can concentrate purely on your code, our monthly price for new accounts is updating to $39. As a valued existing customer, your current price of $25 is locked in for the next three months. If the new pricing no longer fits your personal project budget, we completely understand and provide a straightforward path to export your data and switch to local open-source tools anytime."
+  },
+  "citedPersonaIds": [
+   "p01",
+   "p02",
+   "p07",
+   "p11"
+  ]
+ }
+}

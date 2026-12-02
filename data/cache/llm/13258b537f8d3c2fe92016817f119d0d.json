@@ -1,0 +1,24 @@
+{
+ "model": "gemini-3-flash-preview",
+ "ms": 12879,
+ "createdAt": "2026-12-02T12:06:34.690Z",
+ "output": {
+  "verdict": "hold",
+  "headline": "Maintain current pricing to prevent 40% churn and protect hobbyist ecosystem.",
+  "rationale": "The $15 price point triggers a 40% cancellation rate and fails to outperform current revenue. Hobbyists are extremely sensitive, showing a 79% churn risk. With low confidence and a 53% backtest error, the data suggests this hike would be destructive. We should hold until we can better segment professional teams from hobbyists who prioritize low, predictable costs for non-commercial projects.",
+  "abTest": {
+   "cohort": "10% of new non-hobbyist sign-ups",
+   "duration": "30 days",
+   "primaryMetric": "Conversion rate to paid vs. churn",
+   "stopRule": "Churn rate exceeds 35% in test group"
+  },
+  "announcement": {
+   "subject": "Ensuring sustainable pricing for all developers",
+   "body": "We are updating our pricing to better support our growing CI/CD platform. We recognize that many of you use our tools for personal and weekend projects. To ensure our service remains accessible, we are introducing a 'Starter' tier specifically for hobbyists at our original rates. If you are part of a small team concerned about the transition to per-user pricing, you can request a 12-month price lock to keep your current flat fee. Our goal is to provide professional-grade tools that scale with you, without pricing out developers who are just starting or experimenting."
+  },
+  "citedPersonaIds": [
+   "p01",
+   "p08"
+  ]
+ }
+}

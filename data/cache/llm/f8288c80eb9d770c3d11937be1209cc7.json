@@ -1,0 +1,873 @@
+{
+ "model": "gemini-3-flash-preview",
+ "ms": 211482,
+ "createdAt": "2026-12-02T11:50:31.401Z",
+ "output": {
+  "personas": [
+   {
+    "id": "p01",
+    "segment": "hobbyist",
+    "profile": "Operates a side project podcatcher site that does not generate revenue.",
+    "priceSensitivity": "high",
+    "beliefs": [
+     {
+      "claim": "Prioritizes simple and cheap solutions for non-monetized projects.",
+      "commentId": "hn-28299510",
+      "quote": "As I don't have a lot of spare time and this isn't making money, simple+cheap are important factors"
+     },
+     {
+      "claim": "Values the utility of built-in administrative features for data management.",
+      "commentId": "hn-28299510",
+      "quote": "The admin feature is very useful for simple backend data management."
+     }
+    ]
+   },
+   {
+    "id": "p02",
+    "segment": "hobbyist",
+    "profile": "Manages a small mailing list and dynamic website for friends.",
+    "priceSensitivity": "high",
+    "beliefs": [
+     {
+      "claim": "Utilizes free tiers of multiple services to maintain small sites.",
+      "commentId": "hn-28656378",
+      "quote": "I also have a dynamic website using a python CMS running on free heroku which the admin uses to update the website."
+     },
+     {
+      "claim": "Relies on scheduling tools to automate static site publishing.",
+      "commentId": "hn-28656378",
+      "quote": "An heroku scheduler run a netlify job every 6 hours which download the dynamic website and publishes it as a static website."
+     }
+    ]
+   },
+   {
+    "id": "p03",
+    "segment": "hobbyist",
+    "profile": "Built a wedding website with custom photo uploads and mini-games.",
+    "priceSensitivity": "medium",
+    "beliefs": [
+     {
+      "claim": "Frustrated when free tiers kill processes due to slow startup times.",
+      "commentId": "hn-29815107",
+      "quote": "I could not use the free tier in heroku because Julia + Genie would take too long to start up"
+     },
+     {
+      "claim": "Appreciates languages that make image processing and environment management easy.",
+      "commentId": "hn-29815107",
+      "quote": "image processing in Julia was a joy to work with. And packaging and environment issues were non existent."
+     }
+    ]
+   },
+   {
+    "id": "p04",
+    "segment": "hobbyist",
+    "profile": "Develops specialized Android applications for family members.",
+    "priceSensitivity": "high",
+    "beliefs": [
+     {
+      "claim": "Creates custom software to solve specific personal or family needs.",
+      "commentId": "hn-31021620",
+      "quote": "created BabyDots as she loved this YouTube video of dancing dots which really settled her when she was upset"
+     },
+     {
+      "claim": "Values the ability to build and deploy book-building apps using public data.",
+      "commentId": "hn-31021620",
+      "quote": "made a book-building app that takes titles of pages on Simple English Wikipedia, and creates pages for a book"
+     }
+    ]
+   },
+   {
+    "id": "p05",
+    "segment": "hobbyist",
+    "profile": "Maintains a personal feed aggregator and site for tracking users.",
+    "priceSensitivity": "medium",
+    "beliefs": [
+     {
+      "claim": "Willing to pay a small surcharge for high-value features.",
+      "commentId": "hn-30444661",
+      "quote": "I’d personally be happy paying a small surcharge for it."
+     },
+     {
+      "claim": "Requires persistent databases to sync data across multiple computers.",
+      "commentId": "hn-31026915",
+      "quote": "It ran off of a real database because I use a few different computers, so localstorage wasn't the right thing."
+     }
+    ]
+   },
+   {
+    "id": "p06",
+    "segment": "hobbyist",
+    "profile": "Builds stock research platforms using cheap data and free APIs.",
+    "priceSensitivity": "high",
+    "beliefs": [
+     {
+      "claim": "Enjoys the challenge of overcoming technical hurdles in hobby projects.",
+      "commentId": "hn-31026915",
+      "quote": "Fun project making it work though. Any game with an economy I end up making"
+     },
+     {
+      "claim": "Seeks out affordable fundamental data to power research tools.",
+      "commentId": "hn-31026915",
+      "quote": "Stock research platform using relatively cheap ($X00/yr)fundamental data & free pricing APIs."
+     }
+    ]
+   },
+   {
+    "id": "p07",
+    "segment": "hobbyist",
+    "profile": "Operates a personal portfolio and blog with privacy-focused analytics.",
+    "priceSensitivity": "medium",
+    "beliefs": [
+     {
+      "claim": "Values learning and ownership over ease of use.",
+      "commentId": "hn-32137475",
+      "quote": "I spent lots of time to configure all the things but now it’s worth, I learned lots of things"
+     },
+     {
+      "claim": "Prefers self-hosting to maintain control of content for a low cost.",
+      "commentId": "hn-32137475",
+      "quote": "I’m really the owner of my posts for few $/months (5$)."
+     }
+    ]
+   },
+   {
+    "id": "p08",
+    "segment": "hobbyist",
+    "profile": "Develops weekend projects on platforms that offer instant availability.",
+    "priceSensitivity": "high",
+    "beliefs": [
+     {
+      "claim": "Believes complex cloud platforms are unnecessary for weekend projects.",
+      "commentId": "hn-31380565",
+      "quote": "It no longer makes sense for me to run weekend projects on AWS outright, thats really for large enterprise applications."
+     },
+     {
+      "claim": "Seeks high value from free tiers that provide global availability.",
+      "commentId": "hn-31380565",
+      "quote": "single button availability of your content in every corner of the world and you wont pay a dime"
+     }
+    ]
+   },
+   {
+    "id": "p09",
+    "segment": "hobbyist",
+    "profile": "Learns software development using free online resources and IDEs.",
+    "priceSensitivity": "high",
+    "beliefs": [
+     {
+      "claim": "Relies on free resources to learn new technical skills.",
+      "commentId": "hn-28534173",
+      "quote": "Using the default browser, I now had access to free resources like FreeCodeCamp or Open Source Society University"
+     },
+     {
+      "claim": "Values online IDEs that allow creation without local installation.",
+      "commentId": "hn-28534173",
+      "quote": "sites like Replit provide an online IDE to create almost anything without having to install a single thing."
+     }
+    ]
+   },
+   {
+    "id": "p10",
+    "segment": "hobbyist",
+    "profile": "Builds toy apps to experiment with new framework features.",
+    "priceSensitivity": "high",
+    "beliefs": [
+     {
+      "claim": "Requires a free database tier to get toy apps running.",
+      "commentId": "hn-31392858",
+      "quote": "For a toy app, 10k db rows (across all tables) from Heroku was enough to get the app running"
+     },
+     {
+      "claim": "Wants a public URL to share experimental projects easily.",
+      "commentId": "hn-31392858",
+      "quote": "enough to get the app running and have a public URL to share, and I miss those days."
+     }
+    ]
+   },
+   {
+    "id": "p11",
+    "segment": "hobbyist",
+    "profile": "Maintains a web proxy to bypass internet filters for students.",
+    "priceSensitivity": "high",
+    "beliefs": [
+     {
+      "claim": "Finds free tiers sufficient for basic server needs.",
+      "commentId": "hn-31314300",
+      "quote": "Heroku's free tier was always good enough for the server, but I did pay for SSL for a while."
+     },
+     {
+      "claim": "Fears account freezes based on incorrect abuse reports.",
+      "commentId": "hn-31314300",
+      "quote": "someone accessed a phishing site through my proxy and incorrectly reported to heroku that I was hosting a phishing site"
+     }
+    ]
+   },
+   {
+    "id": "p12",
+    "segment": "hobbyist",
+    "profile": "Toys with bot frameworks for Discord and IRC.",
+    "priceSensitivity": "high",
+    "beliefs": [
+     {
+      "claim": "Values speed and ease of setup for experimental bots.",
+      "commentId": "hn-30375226",
+      "quote": "getting everything set up on a free tier dyno with free managed sql backing it up... all took an hour"
+     },
+     {
+      "claim": "Appreciates seamless integration between code repositories and deployment.",
+      "commentId": "hn-30375226",
+      "quote": "a github test/build integration, all took an hour or so. Really exceeded my expectations."
+     }
+    ]
+   },
+   {
+    "id": "p13",
+    "segment": "hobbyist",
+    "profile": "Deploys Spring Boot projects for personal use and learning.",
+    "priceSensitivity": "medium",
+    "beliefs": [
+     {
+      "claim": "Values trivial deployment processes that recognize standard build files.",
+      "commentId": "hn-31565776",
+      "quote": "Deployment is almost trivial, as it recognizes the Maven or Gradle file... it does everything else automatically."
+     },
+     {
+      "claim": "Seeks low and predictable costs for personal Java projects.",
+      "commentId": "hn-31565776",
+      "quote": "The cost is predictable (and low), and deployment is as easy as Heroku."
+     }
+    ]
+   },
+   {
+    "id": "p14",
+    "segment": "hobbyist",
+    "profile": "Contributes to open source projects requiring automated PR builds.",
+    "priceSensitivity": "high",
+    "beliefs": [
+     {
+      "claim": "Needs free tier services that support PR deployments.",
+      "commentId": "hn-31517456",
+      "quote": "Is there a service that provides something like Heroku’s PR deployments in a free tier (for open source development)?"
+     },
+     {
+      "claim": "Requires independent database instances for concurrent PR testing.",
+      "commentId": "hn-31517456",
+      "quote": "they all use the same database instance and you can’t have more than one active free database"
+     }
+    ]
+   },
+   {
+    "id": "p15",
+    "segment": "hobbyist",
+    "profile": "Maintains a fire-and-forget blog site updated infrequently.",
+    "priceSensitivity": "high",
+    "beliefs": [
+     {
+      "claim": "Dislikes usage-based pricing for low-traffic personal sites.",
+      "commentId": "hn-31391105",
+      "quote": "The only thing I don't like is their usage-based pricing. On Heroku I could pay $7 a month"
+     },
+     {
+      "claim": "Wants to avoid worrying about surprise costs for simple sites.",
+      "commentId": "hn-31391105",
+      "quote": "for a fire-and-forget blog site, I don't want to have to worry about stuff like that."
+     }
+    ]
+   },
+   {
+    "id": "p16",
+    "segment": "hobbyist",
+    "profile": "Maintains multiple side projects that are live but expect very low traffic.",
+    "priceSensitivity": "high",
+    "beliefs": [
+     {
+      "claim": "Willing to pay a few dollars but not a per-app fee.",
+      "commentId": "hn-31292214",
+      "quote": "I'm willing to pay a few dollars but not to pay per-app."
+     },
+     {
+      "claim": "Finds platforms that delete free databases after 90 days useless.",
+      "commentId": "hn-31292214",
+      "quote": "they delete your free databases after 90 days, making it completely useless for this use case."
+     }
+    ]
+   },
+   {
+    "id": "p17",
+    "segment": "startup",
+    "profile": "Provides a labor transformation solution for healthcare systems to optimize workforce costs.",
+    "priceSensitivity": "low",
+    "beliefs": [
+     {
+      "claim": "Values technology that enables healthcare professionals to control their careers.",
+      "commentId": "hn-28385164",
+      "quote": "enables healthcare systems to optimize their workforce and reduce premium labor costs while empowering healthcare professionals"
+     },
+     {
+      "claim": "Focuses on smoothing schedules and meeting demand surges in hospitals.",
+      "commentId": "hn-28385164",
+      "quote": "means we smooth out schedules for nurses and other healthcare professionals while allowing hospitals... to meet demand surges"
+     }
+    ]
+   },
+   {
+    "id": "p18",
+    "segment": "startup",
+    "profile": "Music tech startup building product distribution infrastructure and licensing APIs.",
+    "priceSensitivity": "medium",
+    "beliefs": [
+     {
+      "claim": "Values collaborative engineering practices like pair-programming and code reviews.",
+      "commentId": "hn-29784047",
+      "quote": "perform code-reviews, fix well-scoped bugs, help plan and scope larger features, and pair-program"
+     },
+     {
+      "claim": "Requires infrastructure capable of handling e-commerce and user licensing.",
+      "commentId": "hn-29784047",
+      "quote": "responsible for the website/e-commerce, product distribution infrastructure, and the user and licensing APIs."
+     }
+    ]
+   },
+   {
+    "id": "p19",
+    "segment": "startup",
+    "profile": "Well-funded startup building legal matter pricing software to end arbitrary billing.",
+    "priceSensitivity": "low",
+    "beliefs": [
+     {
+      "claim": "Values the ability for small teams to make a noticeable impact on the product.",
+      "commentId": "hn-29405110",
+      "quote": "Our fully-remote dev team is small, and therefore you’ll have a lot of opportunity to make a noticeable impact"
+     },
+     {
+      "claim": "Focuses on transitioning from soft launch to hard launch with signed firms.",
+      "commentId": "hn-29405110",
+      "quote": "bring a number of signed firms ready to use our software as we transition from our current soft launch"
+     }
+    ]
+   },
+   {
+    "id": "p20",
+    "segment": "startup",
+    "profile": "Logistics and last-mile delivery provider for e-commerce and large retailers.",
+    "priceSensitivity": "medium",
+    "beliefs": [
+     {
+      "claim": "Values engineers who bring fresh ideas to technical discussions.",
+      "commentId": "hn-29789113",
+      "quote": "looking for engineers who can bring fresh ideas, lead technical discussions and project implementation"
+     },
+     {
+      "claim": "Prioritizes sustainability and carbon-negative goals in infrastructure.",
+      "commentId": "hn-29789113",
+      "quote": "strives to be carbon negative by 2023 and is building Canada’s largest electric vehicle fleet."
+     }
+    ]
+   },
+   {
+    "id": "p21",
+    "segment": "startup",
+    "profile": "B2B SaaS in the martech and sales enablement space.",
+    "priceSensitivity": "medium",
+    "beliefs": [
+     {
+      "claim": "Values remote-first culture with occasional in-person interaction.",
+      "commentId": "hn-30879346",
+      "quote": "We are obviously remote first but have office space... and would love to have some IRL interaction"
+     },
+     {
+      "claim": "Requires a standard stack like Ruby on Rails and Postgres for reliability.",
+      "commentId": "hn-30879346",
+      "quote": "Stack: Ruby on Rails, Postgres, Vue, Sidekiq, and we are hosted on Heroku."
+     }
+    ]
+   },
+   {
+    "id": "p22",
+    "segment": "startup",
+    "profile": "Adventure travel company providing access to unique experiences from local hosts.",
+    "priceSensitivity": "medium",
+    "beliefs": [
+     {
+      "claim": "Focuses on building a growing global community of adventurers.",
+      "commentId": "hn-30205632",
+      "quote": "providing people with hassle-free access to unique adventures from local hosts, inspiring content and a growing global community"
+     },
+     {
+      "claim": "Values ethical business practices as indicated by B-Corp applications.",
+      "commentId": "hn-30205632",
+      "quote": "We're an adventure travel company... B-Corp application in progress."
+     }
+    ]
+   },
+   {
+    "id": "p23",
+    "segment": "startup",
+    "profile": "Global music community bringing people together for concert experiences.",
+    "priceSensitivity": "medium",
+    "beliefs": [
+     {
+      "claim": "Values rapid development for new user acquisition.",
+      "commentId": "hn-29845977",
+      "quote": "rapidly develop features for new user acquisition and integrate marketing tools with our concert planning platform"
+     },
+     {
+      "claim": "Maintains small engineering teams to ensure agility.",
+      "commentId": "hn-29845977",
+      "quote": "We're still a small engineering team, our TPD org is ~20 people with ~10 of those being engineers."
+     }
+    ]
+   },
+   {
+    "id": "p24",
+    "segment": "startup",
+    "profile": "AgTech IoT company building soil moisture sensors and weather monitoring solutions.",
+    "priceSensitivity": "medium",
+    "beliefs": [
+     {
+      "claim": "Relies on historical trend analysis to provide irrigation recommendations.",
+      "commentId": "hn-32404416",
+      "quote": "use that data for historical trend analysis and irrigation recommendations via our web dashboard and mobile application."
+     },
+     {
+      "claim": "Values in-house manufacturing and assembly of hardware sensors.",
+      "commentId": "hn-32404416",
+      "quote": "We manufacture and assemble our own sensors in-house and use that data for historical trend analysis"
+     }
+    ]
+   },
+   {
+    "id": "p25",
+    "segment": "startup",
+    "profile": "Digital agency that empowers developers to run applications in the cloud.",
+    "priceSensitivity": "medium",
+    "beliefs": [
+     {
+      "claim": "Believes traditional PaaS solutions do not scale well price-wise for agencies.",
+      "commentId": "hn-31654705",
+      "quote": "But for us, a digital agency, it didn’t scale very well, mainly price-wise."
+     },
+     {
+      "claim": "Fears that lack of cloud expertise slows down development teams.",
+      "commentId": "hn-31654705",
+      "quote": "made our dev teams slow since they did not know the in-and-outs of AWS"
+     }
+    ]
+   },
+   {
+    "id": "p26",
+    "segment": "startup",
+    "profile": "Provides query access to datasets supplied by channel partners via API.",
+    "priceSensitivity": "low",
+    "beliefs": [
+     {
+      "claim": "Values free-tier users for the daily active user (DAU) metrics they provide.",
+      "commentId": "hn-32454044",
+      "quote": "which is why free-tier users still benefit us: the more DAU our platform receives, the more our partners value it"
+     },
+     {
+      "claim": "Believes revenue can be independent of direct customer payments.",
+      "commentId": "hn-32454044",
+      "quote": "technically, our revenue is entirely independent of customers. Which is why free-tier users still benefit us"
+     }
+    ]
+   },
+   {
+    "id": "p27",
+    "segment": "startup",
+    "profile": "Bootstrapped business focused on low-budget setups to maintain operations.",
+    "priceSensitivity": "high",
+    "beliefs": [
+     {
+      "claim": "Believes low-budget setups are key to keeping a business alive.",
+      "commentId": "hn-28841370",
+      "quote": "since I've been bootstrapping for three years, a low-budget setup is key to keeping the lights on."
+     },
+     {
+      "claim": "Seeks affordable alternatives to expensive big cloud providers.",
+      "commentId": "hn-28841370",
+      "quote": "If you find big cloud kubernetes too expensive... maybe Civo fits the need."
+     }
+    ]
+   },
+   {
+    "id": "p28",
+    "segment": "startup",
+    "profile": "Small team using PaaS to avoid the overhead of managing infrastructure.",
+    "priceSensitivity": "medium",
+    "beliefs": [
+     {
+      "claim": "Prefers spending on a PaaS over hiring dedicated DevOps staff.",
+      "commentId": "hn-31376364",
+      "quote": "it was decided to spend the money on a PaaS instead of a DevOps engineer."
+     },
+     {
+      "claim": "Values the exposure to new ideas and suggestions from technical communities.",
+      "commentId": "hn-31376364",
+      "quote": "What I love about HN is the exposure to new ideas and suggestions."
+     }
+    ]
+   },
+   {
+    "id": "p29",
+    "segment": "startup",
+    "profile": "Founder evaluating PaaS offerings for a new company.",
+    "priceSensitivity": "medium",
+    "beliefs": [
+     {
+      "claim": "Fears credit card requirements for initial service evaluation.",
+      "commentId": "hn-31261684",
+      "quote": "requires a credit card to do anything... That's a dealbreaker for me - I want to evaluate"
+     },
+     {
+      "claim": "Wants to run toy apps without the hassle of company card authorization.",
+      "commentId": "hn-31261684",
+      "quote": "it's a hassle to get authorization to use a company credit card, especially when I just want to kick the tyres."
+     }
+    ]
+   },
+   {
+    "id": "p30",
+    "segment": "startup",
+    "profile": "Startup with 1m ARR fearing the cost of upselling for basic features.",
+    "priceSensitivity": "medium",
+    "beliefs": [
+     {
+      "claim": "Fears that upselling for basic features makes platforms unaffordable.",
+      "commentId": "hn-31375498",
+      "quote": "I was afraid the upselling for all the 12 factors would represent 10x, 50x the pricing of the basic dyno."
+     },
+     {
+      "claim": "Believes platforms should allow bypassing their modules for custom solutions.",
+      "commentId": "hn-31375498",
+      "quote": "One way Heroku could have countered the “Unfair markup prices” effect would be to make it possible to bypass their modules."
+     }
+    ]
+   },
+   {
+    "id": "p31",
+    "segment": "startup",
+    "profile": "Small company helping others run static websites and dockerized apps.",
+    "priceSensitivity": "high",
+    "beliefs": [
+     {
+      "claim": "Values flat fee subscriptions for early customers.",
+      "commentId": "hn-30141751",
+      "quote": "We have hobby plans and flat fee subscriptions (extremely low price for early customers)."
+     },
+     {
+      "claim": "Believes in providing a zero-ops experience on top of powerful clouds.",
+      "commentId": "hn-31505733",
+      "quote": "So we wanted to create a zero-ops experience on top of AWS."
+     }
+    ]
+   },
+   {
+    "id": "p32",
+    "segment": "startup",
+    "profile": "Small shop migrating platforms to cut costs during growth phases.",
+    "priceSensitivity": "medium",
+    "beliefs": [
+     {
+      "claim": "Believes platforms become too expensive as a company grows.",
+      "commentId": "hn-31313081",
+      "quote": "Heroku is nice and simple to start... but gets too expensive as you grow a bit more."
+     },
+     {
+      "claim": "Values flexibility to adjust CPU and resources as needs change.",
+      "commentId": "hn-31313081",
+      "quote": "Lack of flexibility to adjust the available CPU, as Heroku offers six basic dyno types."
+     }
+    ]
+   },
+   {
+    "id": "p33",
+    "segment": "enterprise",
+    "profile": "Builds legal matter pricing software for large legal firms and global legal teams.",
+    "priceSensitivity": "low",
+    "beliefs": [
+     {
+      "claim": "Focuses on deploying software to some of the world's largest legal teams.",
+      "commentId": "hn-30942041",
+      "quote": "We're busy preparing to deploy to one of the world's largest legal teams, entailing lots of interesting architectural"
+     },
+     {
+      "claim": "Values well-funded status and independence from VC money.",
+      "commentId": "hn-31985163",
+      "quote": "We’re a well-funded scaleup (no VC money) with big plans to revolutionise legal pricing"
+     }
+    ]
+   },
+   {
+    "id": "p34",
+    "segment": "enterprise",
+    "profile": "Migrated a project with 600k monthly users to a full AWS setup.",
+    "priceSensitivity": "low",
+    "beliefs": [
+     {
+      "claim": "Requires control over infrastructure to support significant growth.",
+      "commentId": "hn-30943447",
+      "quote": "we needed more control over our infrastructure to support further growth without paying enormous costs"
+     },
+     {
+      "claim": "Fears that limited platform features hinder expansion into new markets.",
+      "commentId": "hn-30943447",
+      "quote": "Heroku was heavily limiting platform... also as we were about to open few new markets"
+     }
+    ]
+   },
+   {
+    "id": "p35",
+    "segment": "enterprise",
+    "profile": "Requires private VPC resources and high-performance redis clusters.",
+    "priceSensitivity": "medium",
+    "beliefs": [
+     {
+      "claim": "Values the ability to connect to a company VPC for private resources.",
+      "commentId": "hn-30780757",
+      "quote": "We are also able to connect to our company VPC and use private resources partitioned elsewhere in AWS"
+     },
+     {
+      "claim": "Fears frequent service outages or performance degradation.",
+      "commentId": "hn-30780757",
+      "quote": "For us it was mainly the fact that every month some part of Heroku is down or degraded."
+     }
+    ]
+   },
+   {
+    "id": "p36",
+    "segment": "enterprise",
+    "profile": "Logistics provider serving large retailers with reliable warehousing and fulfillment.",
+    "priceSensitivity": "low",
+    "beliefs": [
+     {
+      "claim": "Requires facilities capable of handling pick-and-pack and last-mile delivery.",
+      "commentId": "hn-30516429",
+      "quote": "sustainable approach to fulfilment, including reliable warehousing, pick-and-pack, shipping, and last-mile delivery with facilities across Canada."
+     },
+     {
+      "claim": "Values engineers who provide insight into project planning and implementation.",
+      "commentId": "hn-30516429",
+      "quote": "looking for engineers who can... provide insight with regard to project planning and implementation."
+     }
+    ]
+   },
+   {
+    "id": "p37",
+    "segment": "enterprise",
+    "profile": "Organization needing control over data regions for compliance requirements.",
+    "priceSensitivity": "low",
+    "beliefs": [
+     {
+      "claim": "Requires control over server regions for data residency requirements.",
+      "commentId": "hn-31313081",
+      "quote": "developers do not have access or control over the regions. This is an issue for the companies that deal with data requirements."
+     },
+     {
+      "claim": "Needs support for cron jobs and scheduled tasks in the environment.",
+      "commentId": "hn-31313081",
+      "quote": "It does not offer support for crons/jobs."
+     }
+    ]
+   },
+   {
+    "id": "p38",
+    "segment": "enterprise",
+    "profile": "Firm with engineers in US and Eurasia delivering value for global enterprises.",
+    "priceSensitivity": "low",
+    "beliefs": [
+     {
+      "claim": "Values the ability to pare down vague requirements to essentials.",
+      "commentId": "hn-28382756",
+      "quote": "experience has taught me and our team how to take vague project requirements... and pare them down to the essentials"
+     },
+     {
+      "claim": "Prioritizes delivering value quickly for large-scale organizations.",
+      "commentId": "hn-28382756",
+      "quote": "taught me and our team how to take vague project requirements... and deliver, value, quickly."
+     }
+    ]
+   },
+   {
+    "id": "p39",
+    "segment": "enterprise",
+    "profile": "Business requiring high availability and dedicated servers for production loads.",
+    "priceSensitivity": "medium",
+    "beliefs": [
+     {
+      "claim": "Values the ability to scale up quickly on a real PaaS.",
+      "commentId": "hn-31354367",
+      "quote": "the moment you need to scale up, you wish you were on Heroku or a real PaaS."
+     },
+     {
+      "claim": "Believes in choosing the right tool for specific availability needs.",
+      "commentId": "hn-31354367",
+      "quote": "databases that have no need to be highly available... Choose the right tool for the job."
+     }
+    ]
+   },
+   {
+    "id": "p40",
+    "segment": "enterprise",
+    "profile": "Company with large monthly bills refactoring infrastructure for efficiency.",
+    "priceSensitivity": "medium",
+    "beliefs": [
+     {
+      "claim": "Fears database pricing that becomes absolute rubbish at scale.",
+      "commentId": "hn-31757645",
+      "quote": "DB is the biggest limiting factor - pricing is absolute rubbish. You can't have backups after your data size goes above 20gb."
+     },
+     {
+      "claim": "Values the ability to drop infrastructure costs through refactoring.",
+      "commentId": "hn-31757645",
+      "quote": "I was able to drop it down to 15k in a month by refactoring the majority of the infra"
+     }
+    ]
+   },
+   {
+    "id": "p41",
+    "segment": "enterprise",
+    "profile": "Organization maintaining decade-old legacy Rails applications.",
+    "priceSensitivity": "low",
+    "beliefs": [
+     {
+      "claim": "Values the long-term stability of established applications.",
+      "commentId": "hn-31761160",
+      "quote": "One is a decade-old Rails app... The decade-old app is still running great."
+     },
+     {
+      "claim": "Relies on extensive use of CLI tools and database addons.",
+      "commentId": "hn-31761160",
+      "quote": "We make extensive use of the Heroku CLI and some of the addons for databases and logging."
+     }
+    ]
+   },
+   {
+    "id": "p42",
+    "segment": "enterprise",
+    "profile": "Company requiring dedicated hosts and biometric security access.",
+    "priceSensitivity": "low",
+    "beliefs": [
+     {
+      "claim": "Values physical security measures like biometric access checks.",
+      "commentId": "hn-29683304",
+      "quote": "all of my servers are in their own cage with biometric access check"
+     },
+     {
+      "claim": "Prioritizes uptime over the convenience of cloud abstractions.",
+      "commentId": "hn-29683304",
+      "quote": "And their uptime was better than our Amazon AWS and Heroku instances..."
+     }
+    ]
+   },
+   {
+    "id": "p43",
+    "segment": "enterprise",
+    "profile": "Firm requiring static IPs and enterprise-level subscriptions.",
+    "priceSensitivity": "low",
+    "beliefs": [
+     {
+      "claim": "Requires static IPs which are often gated behind enterprise plans.",
+      "commentId": "hn-31313081",
+      "quote": "Heroku default environment does not offer static IPs. (Private Spaces are only available on the Heroku Enterprise subscription.)"
+     },
+     {
+      "claim": "Fears that lack of flexibility in resource sizing leads to overhead.",
+      "commentId": "hn-31313081",
+      "quote": "As a result when the company grows they need to deal with overhears."
+     }
+    ]
+   },
+   {
+    "id": "p44",
+    "segment": "enterprise",
+    "profile": "Organization using Kubernetes for scale and long-term support.",
+    "priceSensitivity": "low",
+    "beliefs": [
+     {
+      "claim": "Believes Kubernetes is the only solution for true scale.",
+      "commentId": "hn-31795444",
+      "quote": "Dont EVER use serverless container use kubernetes instead if you need scale or not."
+     },
+     {
+      "claim": "Values the support and longevity of established infrastructure standards.",
+      "commentId": "hn-30856627",
+      "quote": "K8s isn't something that I love, but it's something that I know works and will continue to be supported"
+     }
+    ]
+   },
+   {
+    "id": "p45",
+    "segment": "enterprise",
+    "profile": "Large organization needing reliable infrastructure for millions of users.",
+    "priceSensitivity": "low",
+    "beliefs": [
+     {
+      "claim": "Fears that complex infrastructure requires excessive management time.",
+      "commentId": "32305843",
+      "quote": "It was only when it started to scale to millions of users that we needed to build a team to support it."
+     },
+     {
+      "claim": "Believes that infrastructure work is inherently complicated at scale.",
+      "commentId": "hn-32306036",
+      "quote": "The reality is that infrastructure work is just that complicated."
+     }
+    ]
+   },
+   {
+    "id": "p46",
+    "segment": "enterprise",
+    "profile": "Enterprise customer paying a premium to avoid managing infrastructure.",
+    "priceSensitivity": "low",
+    "beliefs": [
+     {
+      "claim": "Willing to pay a premium to never have to use SSH.",
+      "commentId": "hn-31186135",
+      "quote": "I pay Heroku a premium because I like their software... what I'm really paying for is: * Never typing \"ssh\""
+     },
+     {
+      "claim": "Values the peace of mind of never thinking about full disks.",
+      "commentId": "hn-31186135",
+      "quote": "what I'm really paying for is: * Never thinking about a full disk from logs"
+     }
+    ]
+   },
+   {
+    "id": "p47",
+    "segment": "enterprise",
+    "profile": "Enterprise needing to avoid platforms that have stopped innovating.",
+    "priceSensitivity": "low",
+    "beliefs": [
+     {
+      "claim": "Fears using a 'zombie' company that lacks updates and support.",
+      "commentId": "hn-31373261",
+      "quote": "They have not pushed out any notable updates in a long time... customer support is unhelpful."
+     },
+     {
+      "claim": "Believes most companies outgrow certain platforms before reaching medium size.",
+      "commentId": "hn-31373261",
+      "quote": "almost everyone outgrows Heroku well before they transition from \"small\" to \"medium\"."
+     }
+    ]
+   },
+   {
+    "id": "p48",
+    "segment": "enterprise",
+    "profile": "Leads a high-skill firm delivering essential value for global clients.",
+    "priceSensitivity": "low",
+    "beliefs": [
+     {
+      "claim": "Values high-skill engineering teams for complex global projects.",
+      "commentId": "hn-28382756",
+      "quote": "leader of a high-skill design and development firm in the US with engineers in the US and Eurasia."
+     },
+     {
+      "claim": "Focuses on delivering immediate value through essential project outlines.",
+      "commentId": "hn-28382756",
+      "quote": "how to take vague project requirements and outlines and pare them down to the essentials to get, and deliver, value, quickly."
+     }
+    ]
+   }
+  ]
+ }
+}

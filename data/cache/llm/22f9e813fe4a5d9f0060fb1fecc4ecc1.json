@@ -1,0 +1,801 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "ms": 74873,
+ "createdAt": "2026-12-02T12:06:21.780Z",
+ "output": {
+  "reactions": [
+   {
+    "personaId": "p01",
+    "variant": 0,
+    "reaction": "cancel",
+    "reason": "As I don't have a lot of spare time and this isn't making money, simple+cheap are important factors."
+   },
+   {
+    "personaId": "p01",
+    "variant": 1,
+    "reaction": "cancel",
+    "reason": "As I don't have a lot of spare time and this isn't making money, simple+cheap are important factors."
+   },
+   {
+    "personaId": "p01",
+    "variant": 2,
+    "reaction": "annoyed",
+    "reason": "As I don't have a lot of spare time and this isn't making money, simple+cheap are important factors."
+   },
+   {
+    "personaId": "p02",
+    "variant": 0,
+    "reaction": "cancel",
+    "reason": "I also have a dynamic website using a python CMS running on free [the platform] which the admin uses to update the website."
+   },
+   {
+    "personaId": "p02",
+    "variant": 1,
+    "reaction": "cancel",
+    "reason": "I also have a dynamic website using a python CMS running on free [the platform] which the admin uses to update the website."
+   },
+   {
+    "personaId": "p02",
+    "variant": 2,
+    "reaction": "annoyed",
+    "reason": "I also have a dynamic website using a python CMS running on free [the platform] which the admin uses to update the website."
+   },
+   {
+    "personaId": "p03",
+    "variant": 0,
+    "reaction": "cancel",
+    "reason": "I could not use the free tier in [the platform] because Julia + Genie would take too long to start up."
+   },
+   {
+    "personaId": "p03",
+    "variant": 1,
+    "reaction": "annoyed",
+    "reason": "I could not use the free tier in [the platform] because Julia + Genie would take too long to start up."
+   },
+   {
+    "personaId": "p03",
+    "variant": 2,
+    "reaction": "fine",
+    "reason": "I could not use the free tier in [the platform] because Julia + Genie would take too long to start up."
+   },
+   {
+    "personaId": "p05",
+    "variant": 0,
+    "reaction": "annoyed",
+    "reason": "I’d personally be happy paying a small surcharge for it."
+   },
+   {
+    "personaId": "p05",
+    "variant": 1,
+    "reaction": "fine",
+    "reason": "I’d personally be happy paying a small surcharge for it."
+   },
+   {
+    "personaId": "p05",
+    "variant": 2,
+    "reaction": "fine",
+    "reason": "I’d personally be happy paying a small surcharge for it."
+   },
+   {
+    "personaId": "p06",
+    "variant": 0,
+    "reaction": "cancel",
+    "reason": "Stock research platform using relatively cheap ($X00/yr)fundamental data & free pricing APIs."
+   },
+   {
+    "personaId": "p06",
+    "variant": 1,
+    "reaction": "cancel",
+    "reason": "Stock research platform using relatively cheap ($X00/yr)fundamental data & free pricing APIs."
+   },
+   {
+    "personaId": "p06",
+    "variant": 2,
+    "reaction": "annoyed",
+    "reason": "Stock research platform using relatively cheap ($X00/yr)fundamental data & free pricing APIs."
+   },
+   {
+    "personaId": "p07",
+    "variant": 0,
+    "reaction": "cancel",
+    "reason": "I’m really the owner of my posts for few $/months (5$)."
+   },
+   {
+    "personaId": "p07",
+    "variant": 1,
+    "reaction": "annoyed",
+    "reason": "I’m really the owner of my posts for few $/months (5$)."
+   },
+   {
+    "personaId": "p07",
+    "variant": 2,
+    "reaction": "fine",
+    "reason": "I’m really the owner of my posts for few $/months (5$)."
+   },
+   {
+    "personaId": "p08",
+    "variant": 0,
+    "reaction": "cancel",
+    "reason": "It no longer makes sense for me to run weekend projects on AWS outright, thats really for large enterprise applications."
+   },
+   {
+    "personaId": "p08",
+    "variant": 1,
+    "reaction": "cancel",
+    "reason": "It no longer makes sense for me to run weekend projects on AWS outright, thats really for large enterprise applications."
+   },
+   {
+    "personaId": "p08",
+    "variant": 2,
+    "reaction": "cancel",
+    "reason": "It no longer makes sense for me to run weekend projects on AWS outright, thats really for large enterprise applications."
+   },
+   {
+    "personaId": "p09",
+    "variant": 0,
+    "reaction": "cancel",
+    "reason": "Using the default browser, I now had access to free resources like FreeCodeCamp or Open Source Society University."
+   },
+   {
+    "personaId": "p09",
+    "variant": 1,
+    "reaction": "cancel",
+    "reason": "Using the default browser, I now had access to free resources like FreeCodeCamp or Open Source Society University."
+   },
+   {
+    "personaId": "p09",
+    "variant": 2,
+    "reaction": "cancel",
+    "reason": "Using the default browser, I now had access to free resources like FreeCodeCamp or Open Source Society University."
+   },
+   {
+    "personaId": "p10",
+    "variant": 0,
+    "reaction": "cancel",
+    "reason": "For a toy app, 10k db rows (across all tables) from [the platform] was enough to get the app running."
+   },
+   {
+    "personaId": "p10",
+    "variant": 1,
+    "reaction": "cancel",
+    "reason": "For a toy app, 10k db rows (across all tables) from [the platform] was enough to get the app running."
+   },
+   {
+    "personaId": "p10",
+    "variant": 2,
+    "reaction": "annoyed",
+    "reason": "For a toy app, 10k db rows (across all tables) from [the platform] was enough to get the app running."
+   },
+   {
+    "personaId": "p11",
+    "variant": 0,
+    "reaction": "cancel",
+    "reason": "[the platform]'s free tier was always good enough for the server, but I did pay for SSL for a while."
+   },
+   {
+    "personaId": "p11",
+    "variant": 1,
+    "reaction": "cancel",
+    "reason": "[the platform]'s free tier was always good enough for the server, but I did pay for SSL for a while."
+   },
+   {
+    "personaId": "p11",
+    "variant": 2,
+    "reaction": "cancel",
+    "reason": "[the platform]'s free tier was always good enough for the server, but I did pay for SSL for a while."
+   },
+   {
+    "personaId": "p12",
+    "variant": 0,
+    "reaction": "cancel",
+    "reason": "a github test/build integration, all took an hour or so. Really exceeded my expectations."
+   },
+   {
+    "personaId": "p12",
+    "variant": 1,
+    "reaction": "annoyed",
+    "reason": "a github test/build integration, all took an hour or so. Really exceeded my expectations."
+   },
+   {
+    "personaId": "p12",
+    "variant": 2,
+    "reaction": "fine",
+    "reason": "a github test/build integration, all took an hour or so. Really exceeded my expectations."
+   },
+   {
+    "personaId": "p13",
+    "variant": 0,
+    "reaction": "annoyed",
+    "reason": "The cost is predictable (and low), and deployment is as easy as [the platform]."
+   },
+   {
+    "personaId": "p13",
+    "variant": 1,
+    "reaction": "fine",
+    "reason": "The cost is predictable (and low), and deployment is as easy as [the platform]."
+   },
+   {
+    "personaId": "p13",
+    "variant": 2,
+    "reaction": "fine",
+    "reason": "The cost is predictable (and low), and deployment is as easy as [the platform]."
+   },
+   {
+    "personaId": "p14",
+    "variant": 0,
+    "reaction": "cancel",
+    "reason": "Is there a service that provides something like [the platform]’s PR deployments in a free tier (for open source development)?"
+   },
+   {
+    "personaId": "p14",
+    "variant": 1,
+    "reaction": "cancel",
+    "reason": "Is there a service that provides something like [the platform]’s PR deployments in a free tier (for open source development)?"
+   },
+   {
+    "personaId": "p14",
+    "variant": 2,
+    "reaction": "cancel",
+    "reason": "Is there a service that provides something like [the platform]’s PR deployments in a free tier (for open source development)?"
+   },
+   {
+    "personaId": "p15",
+    "variant": 0,
+    "reaction": "cancel",
+    "reason": "The only thing I don't like is their usage-based pricing. On [the platform] I could pay $7 a month."
+   },
+   {
+    "personaId": "p15",
+    "variant": 1,
+    "reaction": "cancel",
+    "reason": "The only thing I don't like is their usage-based pricing. On [the platform] I could pay $7 a month."
+   },
+   {
+    "personaId": "p15",
+    "variant": 2,
+    "reaction": "annoyed",
+    "reason": "The only thing I don't like is their usage-based pricing. On [the platform] I could pay $7 a month."
+   },
+   {
+    "personaId": "p16",
+    "variant": 0,
+    "reaction": "cancel",
+    "reason": "I'm willing to pay a few dollars but not to pay per-app."
+   },
+   {
+    "personaId": "p16",
+    "variant": 1,
+    "reaction": "cancel",
+    "reason": "I'm willing to pay a few dollars but not to pay per-app."
+   },
+   {
+    "personaId": "p16",
+    "variant": 2,
+    "reaction": "annoyed",
+    "reason": "I'm willing to pay a few dollars but not to pay per-app."
+   },
+   {
+    "personaId": "p17",
+    "variant": 0,
+    "reaction": "fine",
+    "reason": "enables healthcare systems to optimize their workforce and reduce premium labor costs while empowering healthcare professionals."
+   },
+   {
+    "personaId": "p17",
+    "variant": 1,
+    "reaction": "fine",
+    "reason": "enables healthcare systems to optimize their workforce and reduce premium labor costs while empowering healthcare professionals."
+   },
+   {
+    "personaId": "p17",
+    "variant": 2,
+    "reaction": "fine",
+    "reason": "enables healthcare systems to optimize their workforce and reduce premium labor costs while empowering healthcare professionals."
+   },
+   {
+    "personaId": "p18",
+    "variant": 0,
+    "reaction": "annoyed",
+    "reason": "responsible for the website/e-commerce, product distribution infrastructure, and the user and licensing APIs."
+   },
+   {
+    "personaId": "p18",
+    "variant": 1,
+    "reaction": "fine",
+    "reason": "responsible for the website/e-commerce, product distribution infrastructure, and the user and licensing APIs."
+   },
+   {
+    "personaId": "p18",
+    "variant": 2,
+    "reaction": "fine",
+    "reason": "responsible for the website/e-commerce, product distribution infrastructure, and the user and licensing APIs."
+   },
+   {
+    "personaId": "p19",
+    "variant": 0,
+    "reaction": "fine",
+    "reason": "Our fully-remote dev team is small, and therefore you’ll have a lot of opportunity to make a noticeable impact."
+   },
+   {
+    "personaId": "p19",
+    "variant": 1,
+    "reaction": "fine",
+    "reason": "Our fully-remote dev team is small, and therefore you’ll have a lot of opportunity to make a noticeable impact."
+   },
+   {
+    "personaId": "p19",
+    "variant": 2,
+    "reaction": "fine",
+    "reason": "Our fully-remote dev team is small, and therefore you’ll have a lot of opportunity to make a noticeable impact."
+   },
+   {
+    "personaId": "p20",
+    "variant": 0,
+    "reaction": "annoyed",
+    "reason": "looking for engineers who can bring fresh ideas, lead technical discussions and project implementation."
+   },
+   {
+    "personaId": "p20",
+    "variant": 1,
+    "reaction": "fine",
+    "reason": "looking for engineers who can bring fresh ideas, lead technical discussions and project implementation."
+   },
+   {
+    "personaId": "p20",
+    "variant": 2,
+    "reaction": "fine",
+    "reason": "looking for engineers who can bring fresh ideas, lead technical discussions and project implementation."
+   },
+   {
+    "personaId": "p22",
+    "variant": 0,
+    "reaction": "annoyed",
+    "reason": "providing people with hassle-free access to unique adventures from local hosts, inspiring content and a growing global community."
+   },
+   {
+    "personaId": "p22",
+    "variant": 1,
+    "reaction": "fine",
+    "reason": "providing people with hassle-free access to unique adventures from local hosts, inspiring content and a growing global community."
+   },
+   {
+    "personaId": "p22",
+    "variant": 2,
+    "reaction": "fine",
+    "reason": "providing people with hassle-free access to unique adventures from local hosts, inspiring content and a growing global community."
+   },
+   {
+    "personaId": "p23",
+    "variant": 0,
+    "reaction": "annoyed",
+    "reason": "We're still a small engineering team, our TPD org is ~20 people with ~10 of those being engineers."
+   },
+   {
+    "personaId": "p23",
+    "variant": 1,
+    "reaction": "fine",
+    "reason": "We're still a small engineering team, our TPD org is ~20 people with ~10 of those being engineers."
+   },
+   {
+    "personaId": "p23",
+    "variant": 2,
+    "reaction": "fine",
+    "reason": "We're still a small engineering team, our TPD org is ~20 people with ~10 of those being engineers."
+   },
+   {
+    "personaId": "p24",
+    "variant": 0,
+    "reaction": "annoyed",
+    "reason": "We manufacture and assemble our own sensors in-house and use that data for historical trend analysis."
+   },
+   {
+    "personaId": "p24",
+    "variant": 1,
+    "reaction": "fine",
+    "reason": "We manufacture and assemble our own sensors in-house and use that data for historical trend analysis."
+   },
+   {
+    "personaId": "p24",
+    "variant": 2,
+    "reaction": "fine",
+    "reason": "We manufacture and assemble our own sensors in-house and use that data for historical trend analysis."
+   },
+   {
+    "personaId": "p25",
+    "variant": 0,
+    "reaction": "annoyed",
+    "reason": "But for us, a digital agency, it didn’t scale very well, mainly price-wise."
+   },
+   {
+    "personaId": "p25",
+    "variant": 1,
+    "reaction": "fine",
+    "reason": "But for us, a digital agency, it didn’t scale very well, mainly price-wise."
+   },
+   {
+    "personaId": "p25",
+    "variant": 2,
+    "reaction": "fine",
+    "reason": "But for us, a digital agency, it didn’t scale very well, mainly price-wise."
+   },
+   {
+    "personaId": "p26",
+    "variant": 0,
+    "reaction": "fine",
+    "reason": "technically, our revenue is entirely independent of customers. Which is why free-tier users still benefit us."
+   },
+   {
+    "personaId": "p26",
+    "variant": 1,
+    "reaction": "fine",
+    "reason": "technically, our revenue is entirely independent of customers. Which is why free-tier users still benefit us."
+   },
+   {
+    "personaId": "p26",
+    "variant": 2,
+    "reaction": "fine",
+    "reason": "technically, our revenue is entirely independent of customers. Which is why free-tier users still benefit us."
+   },
+   {
+    "personaId": "p27",
+    "variant": 0,
+    "reaction": "cancel",
+    "reason": "since I've been bootstrapping for three years, a low-budget setup is key to keeping the lights on."
+   },
+   {
+    "personaId": "p27",
+    "variant": 1,
+    "reaction": "annoyed",
+    "reason": "since I've been bootstrapping for three years, a low-budget setup is key to keeping the lights on."
+   },
+   {
+    "personaId": "p27",
+    "variant": 2,
+    "reaction": "fine",
+    "reason": "since I've been bootstrapping for three years, a low-budget setup is key to keeping the lights on."
+   },
+   {
+    "personaId": "p28",
+    "variant": 0,
+    "reaction": "annoyed",
+    "reason": "What I love about HN is the exposure to new ideas and suggestions."
+   },
+   {
+    "personaId": "p28",
+    "variant": 1,
+    "reaction": "fine",
+    "reason": "What I love about HN is the exposure to new ideas and suggestions."
+   },
+   {
+    "personaId": "p28",
+    "variant": 2,
+    "reaction": "fine",
+    "reason": "What I love about HN is the exposure to new ideas and suggestions."
+   },
+   {
+    "personaId": "p29",
+    "variant": 0,
+    "reaction": "annoyed",
+    "reason": "it's a hassle to get authorization to use a company credit card, especially when I just want to kick the tyres."
+   },
+   {
+    "personaId": "p29",
+    "variant": 1,
+    "reaction": "fine",
+    "reason": "it's a hassle to get authorization to use a company credit card, especially when I just want to kick the tyres."
+   },
+   {
+    "personaId": "p29",
+    "variant": 2,
+    "reaction": "fine",
+    "reason": "it's a hassle to get authorization to use a company credit card, especially when I just want to kick the tyres."
+   },
+   {
+    "personaId": "p30",
+    "variant": 0,
+    "reaction": "annoyed",
+    "reason": "I was afraid the upselling for all the 12 factors would represent 10x, 50x the pricing of the basic dyno."
+   },
+   {
+    "personaId": "p30",
+    "variant": 1,
+    "reaction": "fine",
+    "reason": "I was afraid the upselling for all the 12 factors would represent 10x, 50x the pricing of the basic dyno."
+   },
+   {
+    "personaId": "p30",
+    "variant": 2,
+    "reaction": "fine",
+    "reason": "I was afraid the upselling for all the 12 factors would represent 10x, 50x the pricing of the basic dyno."
+   },
+   {
+    "personaId": "p31",
+    "variant": 0,
+    "reaction": "cancel",
+    "reason": "We have hobby plans and flat fee subscriptions (extremely low price for early customers)."
+   },
+   {
+    "personaId": "p31",
+    "variant": 1,
+    "reaction": "annoyed",
+    "reason": "We have hobby plans and flat fee subscriptions (extremely low price for early customers)."
+   },
+   {
+    "personaId": "p31",
+    "variant": 2,
+    "reaction": "fine",
+    "reason": "We have hobby plans and flat fee subscriptions (extremely low price for early customers)."
+   },
+   {
+    "personaId": "p32",
+    "variant": 0,
+    "reaction": "annoyed",
+    "reason": "Lack of flexibility to adjust the available CPU, as [the platform] offers six basic dyno types."
+   },
+   {
+    "personaId": "p32",
+    "variant": 1,
+    "reaction": "fine",
+    "reason": "Lack of flexibility to adjust the available CPU, as [the platform] offers six basic dyno types."
+   },
+   {
+    "personaId": "p32",
+    "variant": 2,
+    "reaction": "fine",
+    "reason": "Lack of flexibility to adjust the available CPU, as [the platform] offers six basic dyno types."
+   },
+   {
+    "personaId": "p33",
+    "variant": 0,
+    "reaction": "fine",
+    "reason": "We’re a well-funded scaleup (no VC money) with big plans to revolutionise legal pricing."
+   },
+   {
+    "personaId": "p33",
+    "variant": 1,
+    "reaction": "fine",
+    "reason": "We’re a well-funded scaleup (no VC money) with big plans to revolutionise legal pricing."
+   },
+   {
+    "personaId": "p33",
+    "variant": 2,
+    "reaction": "fine",
+    "reason": "We’re a well-funded scaleup (no VC money) with big plans to revolutionise legal pricing."
+   },
+   {
+    "personaId": "p34",
+    "variant": 0,
+    "reaction": "fine",
+    "reason": "we needed more control over our infrastructure to support further growth without paying enormous costs."
+   },
+   {
+    "personaId": "p34",
+    "variant": 1,
+    "reaction": "fine",
+    "reason": "we needed more control over our infrastructure to support further growth without paying enormous costs."
+   },
+   {
+    "personaId": "p34",
+    "variant": 2,
+    "reaction": "fine",
+    "reason": "we needed more control over our infrastructure to support further growth without paying enormous costs."
+   },
+   {
+    "personaId": "p35",
+    "variant": 0,
+    "reaction": "annoyed",
+    "reason": "For us it was mainly the fact that every month some part of [the platform] is down or degraded."
+   },
+   {
+    "personaId": "p35",
+    "variant": 1,
+    "reaction": "fine",
+    "reason": "For us it was mainly the fact that every month some part of [the platform] is down or degraded."
+   },
+   {
+    "personaId": "p35",
+    "variant": 2,
+    "reaction": "fine",
+    "reason": "For us it was mainly the fact that every month some part of [the platform] is down or degraded."
+   },
+   {
+    "personaId": "p36",
+    "variant": 0,
+    "reaction": "fine",
+    "reason": "sustainable approach to fulfilment, including reliable warehousing, pick-and-pack, shipping, and last-mile delivery with facilities across Canada."
+   },
+   {
+    "personaId": "p36",
+    "variant": 1,
+    "reaction": "fine",
+    "reason": "sustainable approach to fulfilment, including reliable warehousing, pick-and-pack, shipping, and last-mile delivery with facilities across Canada."
+   },
+   {
+    "personaId": "p36",
+    "variant": 2,
+    "reaction": "fine",
+    "reason": "sustainable approach to fulfilment, including reliable warehousing, pick-and-pack, shipping, and last-mile delivery with facilities across Canada."
+   },
+   {
+    "personaId": "p37",
+    "variant": 0,
+    "reaction": "fine",
+    "reason": "developers do not have access or control over the regions. This is an issue for the companies that deal with data requirements."
+   },
+   {
+    "personaId": "p37",
+    "variant": 1,
+    "reaction": "fine",
+    "reason": "developers do not have access or control over the regions. This is an issue for the companies that deal with data requirements."
+   },
+   {
+    "personaId": "p37",
+    "variant": 2,
+    "reaction": "fine",
+    "reason": "developers do not have access or control over the regions. This is an issue for the companies that deal with data requirements."
+   },
+   {
+    "personaId": "p39",
+    "variant": 0,
+    "reaction": "annoyed",
+    "reason": "the moment you need to scale up, you wish you were on [the platform] or a real PaaS."
+   },
+   {
+    "personaId": "p39",
+    "variant": 1,
+    "reaction": "fine",
+    "reason": "the moment you need to scale up, you wish you were on [the platform] or a real PaaS."
+   },
+   {
+    "personaId": "p39",
+    "variant": 2,
+    "reaction": "fine",
+    "reason": "the moment you need to scale up, you wish you were on [the platform] or a real PaaS."
+   },
+   {
+    "personaId": "p40",
+    "variant": 0,
+    "reaction": "annoyed",
+    "reason": "DB is the biggest limiting factor - pricing is absolute rubbish. You can't have backups after your data size goes above 20gb."
+   },
+   {
+    "personaId": "p40",
+    "variant": 1,
+    "reaction": "fine",
+    "reason": "DB is the biggest limiting factor - pricing is absolute rubbish. You can't have backups after your data size goes above 20gb."
+   },
+   {
+    "personaId": "p40",
+    "variant": 2,
+    "reaction": "fine",
+    "reason": "DB is the biggest limiting factor - pricing is absolute rubbish. You can't have backups after your data size goes above 20gb."
+   },
+   {
+    "personaId": "p41",
+    "variant": 0,
+    "reaction": "fine",
+    "reason": "We make extensive use of the [the platform] CLI and some of the addons for databases and logging."
+   },
+   {
+    "personaId": "p41",
+    "variant": 1,
+    "reaction": "fine",
+    "reason": "We make extensive use of the [the platform] CLI and some of the addons for databases and logging."
+   },
+   {
+    "personaId": "p41",
+    "variant": 2,
+    "reaction": "fine",
+    "reason": "We make extensive use of the [the platform] CLI and some of the addons for databases and logging."
+   },
+   {
+    "personaId": "p42",
+    "variant": 0,
+    "reaction": "fine",
+    "reason": "all of my servers are in their own cage with biometric access check."
+   },
+   {
+    "personaId": "p42",
+    "variant": 1,
+    "reaction": "fine",
+    "reason": "all of my servers are in their own cage with biometric access check."
+   },
+   {
+    "personaId": "p42",
+    "variant": 2,
+    "reaction": "fine",
+    "reason": "all of my servers are in their own cage with biometric access check."
+   },
+   {
+    "personaId": "p43",
+    "variant": 0,
+    "reaction": "fine",
+    "reason": "[the platform] default environment does not offer static IPs. (Private Spaces are only available on the [the platform] Enterprise subscription.)"
+   },
+   {
+    "personaId": "p43",
+    "variant": 1,
+    "reaction": "fine",
+    "reason": "[the platform] default environment does not offer static IPs. (Private Spaces are only available on the [the platform] Enterprise subscription.)"
+   },
+   {
+    "personaId": "p43",
+    "variant": 2,
+    "reaction": "fine",
+    "reason": "[the platform] default environment does not offer static IPs. (Private Spaces are only available on the [the platform] Enterprise subscription.)"
+   },
+   {
+    "personaId": "p44",
+    "variant": 0,
+    "reaction": "fine",
+    "reason": "Dont EVER use serverless container use kubernetes instead if you need scale or not."
+   },
+   {
+    "personaId": "p44",
+    "variant": 1,
+    "reaction": "fine",
+    "reason": "Dont EVER use serverless container use kubernetes instead if you need scale or not."
+   },
+   {
+    "personaId": "p44",
+    "variant": 2,
+    "reaction": "fine",
+    "reason": "Dont EVER use serverless container use kubernetes instead if you need scale or not."
+   },
+   {
+    "personaId": "p45",
+    "variant": 0,
+    "reaction": "fine",
+    "reason": "The reality is that infrastructure work is just that complicated."
+   },
+   {
+    "personaId": "p45",
+    "variant": 1,
+    "reaction": "fine",
+    "reason": "The reality is that infrastructure work is just that complicated."
+   },
+   {
+    "personaId": "p45",
+    "variant": 2,
+    "reaction": "fine",
+    "reason": "The reality is that infrastructure work is just that complicated."
+   },
+   {
+    "personaId": "p47",
+    "variant": 0,
+    "reaction": "fine",
+    "reason": "almost everyone outgrows [the platform] well before they transition from \"small\" to \"medium\"."
+   },
+   {
+    "personaId": "p47",
+    "variant": 1,
+    "reaction": "fine",
+    "reason": "almost everyone outgrows [the platform] well before they transition from \"small\" to \"medium\"."
+   },
+   {
+    "personaId": "p47",
+    "variant": 2,
+    "reaction": "fine",
+    "reason": "almost everyone outgrows [the platform] well before they transition from \"small\" to \"medium\"."
+   },
+   {
+    "personaId": "p48",
+    "variant": 0,
+    "reaction": "fine",
+    "reason": "how to take vague project requirements and outlines and pare them down to the essentials to get, and deliver, value, quickly."
+   },
+   {
+    "personaId": "p48",
+    "variant": 1,
+    "reaction": "fine",
+    "reason": "how to take vague project requirements and outlines and pare them down to the essentials to get, and deliver, value, quickly."
+   },
+   {
+    "personaId": "p48",
+    "variant": 2,
+    "reaction": "fine",
+    "reason": "how to take vague project requirements and outlines and pare them down to the essentials to get, and deliver, value, quickly."
+   }
+  ]
+ }
+}

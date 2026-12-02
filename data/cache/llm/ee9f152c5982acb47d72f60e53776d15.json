@@ -1,0 +1,285 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "ms": 4862,
+ "createdAt": "2026-12-02T12:04:45.615Z",
+ "output": {
+  "labels": [
+   {
+    "id": "hn-35296351",
+    "relevant": true,
+    "reaction": "annoyed",
+    "segment": "unknown"
+   },
+   {
+    "id": "hn-35296363",
+    "relevant": true,
+    "reaction": "cancel",
+    "segment": "unknown"
+   },
+   {
+    "id": "hn-35296452",
+    "relevant": true,
+    "reaction": "cancel",
+    "segment": "unknown"
+   },
+   {
+    "id": "hn-35297023",
+    "relevant": true,
+    "reaction": "annoyed",
+    "segment": "unknown"
+   },
+   {
+    "id": "hn-35297123",
+    "relevant": true,
+    "reaction": "annoyed",
+    "segment": "unknown"
+   },
+   {
+    "id": "hn-35297207",
+    "relevant": true,
+    "reaction": "annoyed",
+    "segment": "unknown"
+   },
+   {
+    "id": "hn-35297546",
+    "relevant": true,
+    "reaction": "fine",
+    "segment": "unknown"
+   },
+   {
+    "id": "hn-35298365",
+    "relevant": true,
+    "reaction": "annoyed",
+    "segment": "unknown"
+   },
+   {
+    "id": "hn-35298379",
+    "relevant": true,
+    "reaction": "none",
+    "segment": "unknown"
+   },
+   {
+    "id": "hn-35298577",
+    "relevant": true,
+    "reaction": "annoyed",
+    "segment": "unknown"
+   },
+   {
+    "id": "hn-35299011",
+    "relevant": true,
+    "reaction": "annoyed",
+    "segment": "startup"
+   },
+   {
+    "id": "hn-35299352",
+    "relevant": false,
+    "reaction": "none",
+    "segment": "unknown"
+   },
+   {
+    "id": "hn-35299796",
+    "relevant": true,
+    "reaction": "cancel",
+    "segment": "unknown"
+   },
+   {
+    "id": "hn-35309034",
+    "relevant": true,
+    "reaction": "annoyed",
+    "segment": "unknown"
+   },
+   {
+    "id": "hn-35309479",
+    "relevant": true,
+    "reaction": "annoyed",
+    "segment": "unknown"
+   },
+   {
+    "id": "hn-35309538",
+    "relevant": true,
+    "reaction": "annoyed",
+    "segment": "unknown"
+   },
+   {
+    "id": "hn-35396499",
+    "relevant": false,
+    "reaction": "none",
+    "segment": "unknown"
+   },
+   {
+    "id": "hn-35410005",
+    "relevant": false,
+    "reaction": "none",
+    "segment": "unknown"
+   },
+   {
+    "id": "hn-35424833",
+    "relevant": false,
+    "reaction": "none",
+    "segment": "startup"
+   },
+   {
+    "id": "hn-35425996",
+    "relevant": false,
+    "reaction": "none",
+    "segment": "unknown"
+   },
+   {
+    "id": "hn-35433207",
+    "relevant": false,
+    "reaction": "none",
+    "segment": "unknown"
+   },
+   {
+    "id": "hn-35445616",
+    "relevant": false,
+    "reaction": "none",
+    "segment": "unknown"
+   },
+   {
+    "id": "hn-35503643",
+    "relevant": true,
+    "reaction": "cancel",
+    "segment": "hobbyist"
+   },
+   {
+    "id": "hn-35526257",
+    "relevant": true,
+    "reaction": "annoyed",
+    "segment": "startup"
+   },
+   {
+    "id": "hn-35526501",
+    "relevant": true,
+    "reaction": "cancel",
+    "segment": "unknown"
+   },
+   {
+    "id": "hn-35528848",
+    "relevant": false,
+    "reaction": "none",
+    "segment": "unknown"
+   },
+   {
+    "id": "hn-35535869",
+    "relevant": false,
+    "reaction": "none",
+    "segment": "unknown"
+   },
+   {
+    "id": "hn-35679581",
+    "relevant": true,
+    "reaction": "cancel",
+    "segment": "unknown"
+   },
+   {
+    "id": "hn-35703517",
+    "relevant": false,
+    "reaction": "none",
+    "segment": "startup"
+   },
+   {
+    "id": "hn-35729126",
+    "relevant": true,
+    "reaction": "annoyed",
+    "segment": "unknown"
+   },
+   {
+    "id": "hn-35741446",
+    "relevant": true,
+    "reaction": "cancel",
+    "segment": "unknown"
+   },
+   {
+    "id": "hn-35742042",
+    "relevant": true,
+    "reaction": "annoyed",
+    "segment": "startup"
+   },
+   {
+    "id": "hn-35748654",
+    "relevant": false,
+    "reaction": "none",
+    "segment": "unknown"
+   },
+   {
+    "id": "hn-35764722",
+    "relevant": true,
+    "reaction": "cancel",
+    "segment": "enterprise"
+   },
+   {
+    "id": "hn-35772387",
+    "relevant": false,
+    "reaction": "none",
+    "segment": "unknown"
+   },
+   {
+    "id": "hn-35773718",
+    "relevant": false,
+    "reaction": "none",
+    "segment": "startup"
+   },
+   {
+    "id": "hn-35773913",
+    "relevant": false,
+    "reaction": "none",
+    "segment": "unknown"
+   },
+   {
+    "id": "hn-35775755",
+    "relevant": false,
+    "reaction": "none",
+    "segment": "startup"
+   },
+   {
+    "id": "hn-35777186",
+    "relevant": false,
+    "reaction": "none",
+    "segment": "unknown"
+   },
+   {
+    "id": "hn-35780156",
+    "relevant": false,
+    "reaction": "none",
+    "segment": "unknown"
+   },
+   {
+    "id": "hn-35786102",
+    "relevant": false,
+    "reaction": "none",
+    "segment": "startup"
+   },
+   {
+    "id": "hn-35793709",
+    "relevant": false,
+    "reaction": "none",
+    "segment": "startup"
+   },
+   {
+    "id": "hn-35811703",
+    "relevant": false,
+    "reaction": "none",
+    "segment": "startup"
+   },
+   {
+    "id": "hn-35858212",
+    "relevant": false,
+    "reaction": "none",
+    "segment": "unknown"
+   },
+   {
+    "id": "hn-35894246",
+    "relevant": false,
+    "reaction": "none",
+    "segment": "hobbyist"
+   },
+   {
+    "id": "hn-35922436",
+    "relevant": false,
+    "reaction": "none",
+    "segment": "startup"
+   }
+  ]
+ }
+}

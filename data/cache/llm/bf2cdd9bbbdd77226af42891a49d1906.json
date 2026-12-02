@@ -1,0 +1,855 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "ms": 20128,
+ "createdAt": "2026-12-02T12:16:31.807Z",
+ "output": {
+  "reactions": [
+   {
+    "personaId": "p01",
+    "variant": 0,
+    "reaction": "cancel",
+    "reason": "If your service is essentially losing money for the company hosting it, that's not a good place to be."
+   },
+   {
+    "personaId": "p01",
+    "variant": 1,
+    "reaction": "cancel",
+    "reason": "If your service is essentially losing money for the company hosting it, that's not a good place to be."
+   },
+   {
+    "personaId": "p01",
+    "variant": 2,
+    "reaction": "cancel",
+    "reason": "If your service is essentially losing money for the company hosting it, that's not a good place to be."
+   },
+   {
+    "personaId": "p02",
+    "variant": 0,
+    "reaction": "cancel",
+    "reason": "so you only need to concentrate on the code, not the infrastructure."
+   },
+   {
+    "personaId": "p02",
+    "variant": 1,
+    "reaction": "cancel",
+    "reason": "so you only need to concentrate on the code, not the infrastructure."
+   },
+   {
+    "personaId": "p02",
+    "variant": 2,
+    "reaction": "annoyed",
+    "reason": "so you only need to concentrate on the code, not the infrastructure."
+   },
+   {
+    "personaId": "p03",
+    "variant": 0,
+    "reaction": "cancel",
+    "reason": "personal users are not overwhelming their servers or pulling huge data daily."
+   },
+   {
+    "personaId": "p03",
+    "variant": 1,
+    "reaction": "annoyed",
+    "reason": "personal users are not overwhelming their servers or pulling huge data daily."
+   },
+   {
+    "personaId": "p03",
+    "variant": 2,
+    "reaction": "annoyed",
+    "reason": "personal users are not overwhelming their servers or pulling huge data daily."
+   },
+   {
+    "personaId": "p04",
+    "variant": 0,
+    "reaction": "annoyed",
+    "reason": "for personal projects I’ve been playing with Sererless out of interest to see if it’s ready yet"
+   },
+   {
+    "personaId": "p04",
+    "variant": 1,
+    "reaction": "annoyed",
+    "reason": "for personal projects I’ve been playing with Sererless out of interest to see if it’s ready yet"
+   },
+   {
+    "personaId": "p04",
+    "variant": 2,
+    "reaction": "fine",
+    "reason": "for personal projects I’ve been playing with Sererless out of interest to see if it’s ready yet"
+   },
+   {
+    "personaId": "p06",
+    "variant": 0,
+    "reaction": "annoyed",
+    "reason": "I’d prefer if there was a 100% feature-parity CLI interface so it could run in the background"
+   },
+   {
+    "personaId": "p06",
+    "variant": 1,
+    "reaction": "annoyed",
+    "reason": "I’d prefer if there was a 100% feature-parity CLI interface so it could run in the background"
+   },
+   {
+    "personaId": "p06",
+    "variant": 2,
+    "reaction": "fine",
+    "reason": "I’d prefer if there was a 100% feature-parity CLI interface so it could run in the background"
+   },
+   {
+    "personaId": "p07",
+    "variant": 0,
+    "reaction": "cancel",
+    "reason": "stick to standard open source tools like Colima etc... Sticking to open source is a great idea!"
+   },
+   {
+    "personaId": "p07",
+    "variant": 1,
+    "reaction": "cancel",
+    "reason": "stick to standard open source tools like Colima etc... Sticking to open source is a great idea!"
+   },
+   {
+    "personaId": "p07",
+    "variant": 2,
+    "reaction": "annoyed",
+    "reason": "stick to standard open source tools like Colima etc... Sticking to open source is a great idea!"
+   },
+   {
+    "personaId": "p08",
+    "variant": 0,
+    "reaction": "annoyed",
+    "reason": "If you trust third parties, you can also go the easy route by getting a subscription"
+   },
+   {
+    "personaId": "p08",
+    "variant": 1,
+    "reaction": "fine",
+    "reason": "If you trust third parties, you can also go the easy route by getting a subscription"
+   },
+   {
+    "personaId": "p08",
+    "variant": 2,
+    "reaction": "fine",
+    "reason": "If you trust third parties, you can also go the easy route by getting a subscription"
+   },
+   {
+    "personaId": "p09",
+    "variant": 0,
+    "reaction": "fine",
+    "reason": "driving discovery progress at a speed rarely seen in the industry."
+   },
+   {
+    "personaId": "p09",
+    "variant": 1,
+    "reaction": "fine",
+    "reason": "driving discovery progress at a speed rarely seen in the industry."
+   },
+   {
+    "personaId": "p09",
+    "variant": 2,
+    "reaction": "fine",
+    "reason": "driving discovery progress at a speed rarely seen in the industry."
+   },
+   {
+    "personaId": "p10",
+    "variant": 0,
+    "reaction": "fine",
+    "reason": "We get to solve really interesting problems everyday as a result of interfacing directly with machines on a large scale"
+   },
+   {
+    "personaId": "p10",
+    "variant": 1,
+    "reaction": "fine",
+    "reason": "We get to solve really interesting problems everyday as a result of interfacing directly with machines on a large scale"
+   },
+   {
+    "personaId": "p10",
+    "variant": 2,
+    "reaction": "fine",
+    "reason": "We get to solve really interesting problems everyday as a result of interfacing directly with machines on a large scale"
+   },
+   {
+    "personaId": "p11",
+    "variant": 0,
+    "reaction": "annoyed",
+    "reason": "deploy and manage multi-stage, language-agnostic data pipelines while maintaining complete reproducibility and provenance."
+   },
+   {
+    "personaId": "p11",
+    "variant": 1,
+    "reaction": "fine",
+    "reason": "deploy and manage multi-stage, language-agnostic data pipelines while maintaining complete reproducibility and provenance."
+   },
+   {
+    "personaId": "p11",
+    "variant": 2,
+    "reaction": "fine",
+    "reason": "deploy and manage multi-stage, language-agnostic data pipelines while maintaining complete reproducibility and provenance."
+   },
+   {
+    "personaId": "p12",
+    "variant": 0,
+    "reaction": "fine",
+    "reason": "bring fresh ideas, lead technical discussions and project implementation"
+   },
+   {
+    "personaId": "p12",
+    "variant": 1,
+    "reaction": "fine",
+    "reason": "bring fresh ideas, lead technical discussions and project implementation"
+   },
+   {
+    "personaId": "p12",
+    "variant": 2,
+    "reaction": "fine",
+    "reason": "bring fresh ideas, lead technical discussions and project implementation"
+   },
+   {
+    "personaId": "p13",
+    "variant": 0,
+    "reaction": "annoyed",
+    "reason": "automated system that will make trading environmental commodities more efficient, cheaper, and more accessible"
+   },
+   {
+    "personaId": "p13",
+    "variant": 1,
+    "reaction": "fine",
+    "reason": "automated system that will make trading environmental commodities more efficient, cheaper, and more accessible"
+   },
+   {
+    "personaId": "p13",
+    "variant": 2,
+    "reaction": "fine",
+    "reason": "automated system that will make trading environmental commodities more efficient, cheaper, and more accessible"
+   },
+   {
+    "personaId": "p14",
+    "variant": 0,
+    "reaction": "annoyed",
+    "reason": "deep pydata integration (Jupyter, RAPIDS, dashboarding like databricks & streamlit, ...)"
+   },
+   {
+    "personaId": "p14",
+    "variant": 1,
+    "reaction": "fine",
+    "reason": "deep pydata integration (Jupyter, RAPIDS, dashboarding like databricks & streamlit, ...)"
+   },
+   {
+    "personaId": "p14",
+    "variant": 2,
+    "reaction": "fine",
+    "reason": "deep pydata integration (Jupyter, RAPIDS, dashboarding like databricks & streamlit, ...)"
+   },
+   {
+    "personaId": "p15",
+    "variant": 0,
+    "reaction": "annoyed",
+    "reason": "We are in the scale-up phase with plenty of customers and are mostly self-funded."
+   },
+   {
+    "personaId": "p15",
+    "variant": 1,
+    "reaction": "fine",
+    "reason": "We are in the scale-up phase with plenty of customers and are mostly self-funded."
+   },
+   {
+    "personaId": "p15",
+    "variant": 2,
+    "reaction": "fine",
+    "reason": "We are in the scale-up phase with plenty of customers and are mostly self-funded."
+   },
+   {
+    "personaId": "p16",
+    "variant": 0,
+    "reaction": "annoyed",
+    "reason": "Artemis is an open source, serverless framework for scalable load testing of your APIs."
+   },
+   {
+    "personaId": "p16",
+    "variant": 1,
+    "reaction": "fine",
+    "reason": "Artemis is an open source, serverless framework for scalable load testing of your APIs."
+   },
+   {
+    "personaId": "p16",
+    "variant": 2,
+    "reaction": "fine",
+    "reason": "Artemis is an open source, serverless framework for scalable load testing of your APIs."
+   },
+   {
+    "personaId": "p17",
+    "variant": 0,
+    "reaction": "fine",
+    "reason": "strong value proposition to just paying the monthly per-user license fee to continue using the software and not disrupt"
+   },
+   {
+    "personaId": "p17",
+    "variant": 1,
+    "reaction": "fine",
+    "reason": "strong value proposition to just paying the monthly per-user license fee to continue using the software and not disrupt"
+   },
+   {
+    "personaId": "p17",
+    "variant": 2,
+    "reaction": "fine",
+    "reason": "strong value proposition to just paying the monthly per-user license fee to continue using the software and not disrupt"
+   },
+   {
+    "personaId": "p18",
+    "variant": 0,
+    "reaction": "fine",
+    "reason": "Each account Cloudtrail to a central S3 for audit (Same region pricing works for diff accounts!)"
+   },
+   {
+    "personaId": "p18",
+    "variant": 1,
+    "reaction": "fine",
+    "reason": "Each account Cloudtrail to a central S3 for audit (Same region pricing works for diff accounts!)"
+   },
+   {
+    "personaId": "p18",
+    "variant": 2,
+    "reaction": "fine",
+    "reason": "Each account Cloudtrail to a central S3 for audit (Same region pricing works for diff accounts!)"
+   },
+   {
+    "personaId": "p19",
+    "variant": 0,
+    "reaction": "fine",
+    "reason": "thousands of clinical trial investigators and 27,000+ research sites around the world rely on Teckro"
+   },
+   {
+    "personaId": "p19",
+    "variant": 1,
+    "reaction": "fine",
+    "reason": "thousands of clinical trial investigators and 27,000+ research sites around the world rely on Teckro"
+   },
+   {
+    "personaId": "p19",
+    "variant": 2,
+    "reaction": "fine",
+    "reason": "thousands of clinical trial investigators and 27,000+ research sites around the world rely on Teckro"
+   },
+   {
+    "personaId": "p20",
+    "variant": 0,
+    "reaction": "fine",
+    "reason": "I'm the senior DevOps engineer on the team and we have multiple positions open"
+   },
+   {
+    "personaId": "p20",
+    "variant": 1,
+    "reaction": "fine",
+    "reason": "I'm the senior DevOps engineer on the team and we have multiple positions open"
+   },
+   {
+    "personaId": "p20",
+    "variant": 2,
+    "reaction": "fine",
+    "reason": "I'm the senior DevOps engineer on the team and we have multiple positions open"
+   },
+   {
+    "personaId": "p21",
+    "variant": 0,
+    "reaction": "fine",
+    "reason": "You will work in an agile software development setting in both the front and back end."
+   },
+   {
+    "personaId": "p21",
+    "variant": 1,
+    "reaction": "fine",
+    "reason": "You will work in an agile software development setting in both the front and back end."
+   },
+   {
+    "personaId": "p21",
+    "variant": 2,
+    "reaction": "fine",
+    "reason": "You will work in an agile software development setting in both the front and back end."
+   },
+   {
+    "personaId": "p22",
+    "variant": 0,
+    "reaction": "annoyed",
+    "reason": "Our company actually hit the anonymous limit regularly (several separate teams using [the platform]/CI with the same public IP"
+   },
+   {
+    "personaId": "p22",
+    "variant": 1,
+    "reaction": "fine",
+    "reason": "Our company actually hit the anonymous limit regularly (several separate teams using [the platform]/CI with the same public IP"
+   },
+   {
+    "personaId": "p22",
+    "variant": 2,
+    "reaction": "fine",
+    "reason": "Our company actually hit the anonymous limit regularly (several separate teams using [the platform]/CI with the same public IP"
+   },
+   {
+    "personaId": "p23",
+    "variant": 0,
+    "reaction": "fine",
+    "reason": "the bus factor and developer time of home rolling a solution make rel"
+   },
+   {
+    "personaId": "p23",
+    "variant": 1,
+    "reaction": "fine",
+    "reason": "the bus factor and developer time of home rolling a solution make rel"
+   },
+   {
+    "personaId": "p23",
+    "variant": 2,
+    "reaction": "fine",
+    "reason": "the bus factor and developer time of home rolling a solution make rel"
+   },
+   {
+    "personaId": "p24",
+    "variant": 0,
+    "reaction": "fine",
+    "reason": "HUNT Cloud provides trustworthy cloud computing for high-impact science that utilizes sensitive data."
+   },
+   {
+    "personaId": "p24",
+    "variant": 1,
+    "reaction": "fine",
+    "reason": "HUNT Cloud provides trustworthy cloud computing for high-impact science that utilizes sensitive data."
+   },
+   {
+    "personaId": "p24",
+    "variant": 2,
+    "reaction": "fine",
+    "reason": "HUNT Cloud provides trustworthy cloud computing for high-impact science that utilizes sensitive data."
+   },
+   {
+    "personaId": "p25",
+    "variant": 0,
+    "reaction": "cancel",
+    "reason": "Deploy VPN node on your own platform and use it for free - it is an open-source."
+   },
+   {
+    "personaId": "p25",
+    "variant": 1,
+    "reaction": "cancel",
+    "reason": "Deploy VPN node on your own platform and use it for free - it is an open-source."
+   },
+   {
+    "personaId": "p25",
+    "variant": 2,
+    "reaction": "annoyed",
+    "reason": "Deploy VPN node on your own platform and use it for free - it is an open-source."
+   },
+   {
+    "personaId": "p26",
+    "variant": 0,
+    "reaction": "cancel",
+    "reason": "Flat instance pricing, was able to get all of my stuff into a $5 instance"
+   },
+   {
+    "personaId": "p26",
+    "variant": 1,
+    "reaction": "cancel",
+    "reason": "Flat instance pricing, was able to get all of my stuff into a $5 instance"
+   },
+   {
+    "personaId": "p26",
+    "variant": 2,
+    "reaction": "cancel",
+    "reason": "Flat instance pricing, was able to get all of my stuff into a $5 instance"
+   },
+   {
+    "personaId": "p27",
+    "variant": 0,
+    "reaction": "cancel",
+    "reason": "As of right now, it costs us $8.25/mo to host prose.sh."
+   },
+   {
+    "personaId": "p27",
+    "variant": 1,
+    "reaction": "cancel",
+    "reason": "As of right now, it costs us $8.25/mo to host prose.sh."
+   },
+   {
+    "personaId": "p27",
+    "variant": 2,
+    "reaction": "cancel",
+    "reason": "As of right now, it costs us $8.25/mo to host prose.sh."
+   },
+   {
+    "personaId": "p28",
+    "variant": 0,
+    "reaction": "cancel",
+    "reason": "[the platform] is literally a utility, which can enable tons of different interactions."
+   },
+   {
+    "personaId": "p28",
+    "variant": 1,
+    "reaction": "annoyed",
+    "reason": "[the platform] is literally a utility, which can enable tons of different interactions."
+   },
+   {
+    "personaId": "p28",
+    "variant": 2,
+    "reaction": "annoyed",
+    "reason": "[the platform] is literally a utility, which can enable tons of different interactions."
+   },
+   {
+    "personaId": "p29",
+    "variant": 0,
+    "reaction": "annoyed",
+    "reason": "ensuring patients themselves remain at the center and in control."
+   },
+   {
+    "personaId": "p29",
+    "variant": 1,
+    "reaction": "fine",
+    "reason": "ensuring patients themselves remain at the center and in control."
+   },
+   {
+    "personaId": "p29",
+    "variant": 2,
+    "reaction": "fine",
+    "reason": "ensuring patients themselves remain at the center and in control."
+   },
+   {
+    "personaId": "p30",
+    "variant": 0,
+    "reaction": "cancel",
+    "reason": "YoBulk is an open source CSV importer for any SaaS application - It's a free alternative"
+   },
+   {
+    "personaId": "p30",
+    "variant": 1,
+    "reaction": "annoyed",
+    "reason": "YoBulk is an open source CSV importer for any SaaS application - It's a free alternative"
+   },
+   {
+    "personaId": "p30",
+    "variant": 2,
+    "reaction": "annoyed",
+    "reason": "YoBulk is an open source CSV importer for any SaaS application - It's a free alternative"
+   },
+   {
+    "personaId": "p31",
+    "variant": 0,
+    "reaction": "annoyed",
+    "reason": "We are a startup trying to revolutionize shipping container planning using algorithms."
+   },
+   {
+    "personaId": "p31",
+    "variant": 1,
+    "reaction": "fine",
+    "reason": "We are a startup trying to revolutionize shipping container planning using algorithms."
+   },
+   {
+    "personaId": "p31",
+    "variant": 2,
+    "reaction": "fine",
+    "reason": "We are a startup trying to revolutionize shipping container planning using algorithms."
+   },
+   {
+    "personaId": "p32",
+    "variant": 0,
+    "reaction": "annoyed",
+    "reason": "We are building out exciting tech (using Agile methodologies) at scale on AWS"
+   },
+   {
+    "personaId": "p32",
+    "variant": 1,
+    "reaction": "fine",
+    "reason": "We are building out exciting tech (using Agile methodologies) at scale on AWS"
+   },
+   {
+    "personaId": "p32",
+    "variant": 2,
+    "reaction": "fine",
+    "reason": "We are building out exciting tech (using Agile methodologies) at scale on AWS"
+   },
+   {
+    "personaId": "p33",
+    "variant": 0,
+    "reaction": "fine",
+    "reason": "reason we went through with paying for [the platform] desktop was probably the lost time and productivity of transitioning"
+   },
+   {
+    "personaId": "p33",
+    "variant": 1,
+    "reaction": "fine",
+    "reason": "reason we went through with paying for [the platform] desktop was probably the lost time and productivity of transitioning"
+   },
+   {
+    "personaId": "p33",
+    "variant": 2,
+    "reaction": "fine",
+    "reason": "reason we went through with paying for [the platform] desktop was probably the lost time and productivity of transitioning"
+   },
+   {
+    "personaId": "p34",
+    "variant": 0,
+    "reaction": "fine",
+    "reason": "spin up a service that could be deployed in production in a day."
+   },
+   {
+    "personaId": "p34",
+    "variant": 1,
+    "reaction": "fine",
+    "reason": "spin up a service that could be deployed in production in a day."
+   },
+   {
+    "personaId": "p34",
+    "variant": 2,
+    "reaction": "fine",
+    "reason": "spin up a service that could be deployed in production in a day."
+   },
+   {
+    "personaId": "p35",
+    "variant": 0,
+    "reaction": "annoyed",
+    "reason": "This is less than $300/month for 2.5x the compute capacity he's referencing!"
+   },
+   {
+    "personaId": "p35",
+    "variant": 1,
+    "reaction": "fine",
+    "reason": "This is less than $300/month for 2.5x the compute capacity he's referencing!"
+   },
+   {
+    "personaId": "p35",
+    "variant": 2,
+    "reaction": "fine",
+    "reason": "This is less than $300/month for 2.5x the compute capacity he's referencing!"
+   },
+   {
+    "personaId": "p36",
+    "variant": 0,
+    "reaction": "annoyed",
+    "reason": "since we are over 100 users, we bump to \"[the platform] Business\" paying $24/user/month"
+   },
+   {
+    "personaId": "p36",
+    "variant": 1,
+    "reaction": "fine",
+    "reason": "since we are over 100 users, we bump to \"[the platform] Business\" paying $24/user/month"
+   },
+   {
+    "personaId": "p36",
+    "variant": 2,
+    "reaction": "fine",
+    "reason": "since we are over 100 users, we bump to \"[the platform] Business\" paying $24/user/month"
+   },
+   {
+    "personaId": "p37",
+    "variant": 0,
+    "reaction": "cancel",
+    "reason": "Running self hosted git is trivial in 2022 if you really need to, with many one-line container deployment options"
+   },
+   {
+    "personaId": "p37",
+    "variant": 1,
+    "reaction": "cancel",
+    "reason": "Running self hosted git is trivial in 2022 if you really need to, with many one-line container deployment options"
+   },
+   {
+    "personaId": "p37",
+    "variant": 2,
+    "reaction": "annoyed",
+    "reason": "Running self hosted git is trivial in 2022 if you really need to, with many one-line container deployment options"
+   },
+   {
+    "personaId": "p38",
+    "variant": 0,
+    "reaction": "cancel",
+    "reason": "didn't hurt that I got something that costs half the price of a similarly spec'd MacBook."
+   },
+   {
+    "personaId": "p38",
+    "variant": 1,
+    "reaction": "annoyed",
+    "reason": "didn't hurt that I got something that costs half the price of a similarly spec'd MacBook."
+   },
+   {
+    "personaId": "p38",
+    "variant": 2,
+    "reaction": "annoyed",
+    "reason": "didn't hurt that I got something that costs half the price of a similarly spec'd MacBook."
+   },
+   {
+    "personaId": "p39",
+    "variant": 0,
+    "reaction": "annoyed",
+    "reason": "dealing with AWS at all is a huge upfront time investment too if you don't hire somebody already skilled"
+   },
+   {
+    "personaId": "p39",
+    "variant": 1,
+    "reaction": "fine",
+    "reason": "dealing with AWS at all is a huge upfront time investment too if you don't hire somebody already skilled"
+   },
+   {
+    "personaId": "p39",
+    "variant": 2,
+    "reaction": "fine",
+    "reason": "dealing with AWS at all is a huge upfront time investment too if you don't hire somebody already skilled"
+   },
+   {
+    "personaId": "p40",
+    "variant": 0,
+    "reaction": "annoyed",
+    "reason": "They were pivoting to selling various microservices to large health care providers"
+   },
+   {
+    "personaId": "p40",
+    "variant": 1,
+    "reaction": "fine",
+    "reason": "They were pivoting to selling various microservices to large health care providers"
+   },
+   {
+    "personaId": "p40",
+    "variant": 2,
+    "reaction": "fine",
+    "reason": "They were pivoting to selling various microservices to large health care providers"
+   },
+   {
+    "personaId": "p41",
+    "variant": 0,
+    "reaction": "fine",
+    "reason": "Add in some corporate mumbo jumbo about auditing, logging, archiving et cetera, et cetera."
+   },
+   {
+    "personaId": "p41",
+    "variant": 1,
+    "reaction": "fine",
+    "reason": "Add in some corporate mumbo jumbo about auditing, logging, archiving et cetera, et cetera."
+   },
+   {
+    "personaId": "p41",
+    "variant": 2,
+    "reaction": "fine",
+    "reason": "Add in some corporate mumbo jumbo about auditing, logging, archiving et cetera, et cetera."
+   },
+   {
+    "personaId": "p42",
+    "variant": 0,
+    "reaction": "annoyed",
+    "reason": "The application gets cheaper, but you've now also bought yourself into the ecosystem and you're never migrating"
+   },
+   {
+    "personaId": "p42",
+    "variant": 1,
+    "reaction": "fine",
+    "reason": "The application gets cheaper, but you've now also bought yourself into the ecosystem and you're never migrating"
+   },
+   {
+    "personaId": "p42",
+    "variant": 2,
+    "reaction": "fine",
+    "reason": "The application gets cheaper, but you've now also bought yourself into the ecosystem and you're never migrating"
+   },
+   {
+    "personaId": "p43",
+    "variant": 0,
+    "reaction": "cancel",
+    "reason": "they focus on AidBox now, it's closed source, no public pricing."
+   },
+   {
+    "personaId": "p43",
+    "variant": 1,
+    "reaction": "cancel",
+    "reason": "they focus on AidBox now, it's closed source, no public pricing."
+   },
+   {
+    "personaId": "p43",
+    "variant": 2,
+    "reaction": "cancel",
+    "reason": "they focus on AidBox now, it's closed source, no public pricing."
+   },
+   {
+    "personaId": "p44",
+    "variant": 0,
+    "reaction": "annoyed",
+    "reason": "I find the pricing to be very reasonable and considerably cheaper than Heroku."
+   },
+   {
+    "personaId": "p44",
+    "variant": 1,
+    "reaction": "fine",
+    "reason": "I find the pricing to be very reasonable and considerably cheaper than Heroku."
+   },
+   {
+    "personaId": "p44",
+    "variant": 2,
+    "reaction": "fine",
+    "reason": "I find the pricing to be very reasonable and considerably cheaper than Heroku."
+   },
+   {
+    "personaId": "p45",
+    "variant": 0,
+    "reaction": "fine",
+    "reason": "shifts the paradigm of data science workflows by providing reproducibility, data provenance"
+   },
+   {
+    "personaId": "p45",
+    "variant": 1,
+    "reaction": "fine",
+    "reason": "shifts the paradigm of data science workflows by providing reproducibility, data provenance"
+   },
+   {
+    "personaId": "p45",
+    "variant": 2,
+    "reaction": "fine",
+    "reason": "shifts the paradigm of data science workflows by providing reproducibility, data provenance"
+   },
+   {
+    "personaId": "p46",
+    "variant": 0,
+    "reaction": "annoyed",
+    "reason": "mission is to champion homeowners as the partner they trust with their home and future."
+   },
+   {
+    "personaId": "p46",
+    "variant": 1,
+    "reaction": "fine",
+    "reason": "mission is to champion homeowners as the partner they trust with their home and future."
+   },
+   {
+    "personaId": "p46",
+    "variant": 2,
+    "reaction": "fine",
+    "reason": "mission is to champion homeowners as the partner they trust with their home and future."
+   },
+   {
+    "personaId": "p47",
+    "variant": 0,
+    "reaction": "fine",
+    "reason": "Real-time visibility increases productivity in manufacturing."
+   },
+   {
+    "personaId": "p47",
+    "variant": 1,
+    "reaction": "fine",
+    "reason": "Real-time visibility increases productivity in manufacturing."
+   },
+   {
+    "personaId": "p47",
+    "variant": 2,
+    "reaction": "fine",
+    "reason": "Real-time visibility increases productivity in manufacturing."
+   },
+   {
+    "personaId": "p48",
+    "variant": 0,
+    "reaction": "annoyed",
+    "reason": "processors are so far ahead technically that I was willing to make the ecosystem switch."
+   },
+   {
+    "personaId": "p48",
+    "variant": 1,
+    "reaction": "fine",
+    "reason": "processors are so far ahead technically that I was willing to make the ecosystem switch."
+   },
+   {
+    "personaId": "p48",
+    "variant": 2,
+    "reaction": "fine",
+    "reason": "processors are so far ahead technically that I was willing to make the ecosystem switch."
+   }
+  ]
+ }
+}

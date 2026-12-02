@@ -1,0 +1,26 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "ms": 56022,
+ "createdAt": "2026-12-02T12:14:58.907Z",
+ "output": {
+  "verdict": "hold",
+  "headline": "Hold at $25: price test to $39 fails revenue and churn checks.",
+  "rationale": "Calibrated tests show a massive 44% cancellation rate at $39 with a very high backtest error of 53%. Hobbyists face severe churn risk, and no tested price beats current revenue.",
+  "abTest": {
+   "cohort": "10% of new signups",
+   "duration": "14 days",
+   "primaryMetric": "Revenue per user",
+   "stopRule": "Halt immediately if cancellation exceeds 35%"
+  },
+  "announcement": {
+   "subject": "Our pricing remains at $25 per month",
+   "body": "Thank you for using our managed Postgres service. We evaluated a price increase to $39, but listened to your feedback regarding hobby and personal projects. We are keeping our price at $25 per month so you can continue building and maintaining your sites without disruption. Existing and new customers will stay on the current plan."
+  },
+  "citedPersonaIds": [
+   "p01",
+   "p02",
+   "p07",
+   "p10"
+  ]
+ }
+}

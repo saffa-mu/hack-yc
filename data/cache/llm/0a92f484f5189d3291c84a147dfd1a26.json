@@ -1,0 +1,801 @@
+{
+ "model": "gemini-3.6-flash",
+ "ms": 204380,
+ "createdAt": "2026-12-02T11:57:24.285Z",
+ "output": {
+  "reactions": [
+   {
+    "personaId": "p01",
+    "variant": 0,
+    "reaction": "cancel",
+    "reason": "As I don't have a lot of spare time and this isn't making money, simple+cheap are important factors, so $7 a month is too expensive for a side project."
+   },
+   {
+    "personaId": "p01",
+    "variant": 1,
+    "reaction": "annoyed",
+    "reason": "As I don't have a lot of spare time and this isn't making money, simple+cheap are important factors, making $4 a month unwelcome."
+   },
+   {
+    "personaId": "p01",
+    "variant": 2,
+    "reaction": "fine",
+    "reason": "As I don't have a lot of spare time and this isn't making money, simple+cheap are important factors, and $2 a month fits that need well enough."
+   },
+   {
+    "personaId": "p02",
+    "variant": 0,
+    "reaction": "cancel",
+    "reason": "I rely on free tiers across services to maintain my dynamic python CMS website for my friends."
+   },
+   {
+    "personaId": "p02",
+    "variant": 1,
+    "reaction": "cancel",
+    "reason": "I run a simple website for friends off free tiers, so paying $4 per month forces me to find another free solution."
+   },
+   {
+    "personaId": "p02",
+    "variant": 2,
+    "reaction": "annoyed",
+    "reason": "I rely on free tiers to run my python CMS site, so having to pay $2 a month is annoying even if manageable."
+   },
+   {
+    "personaId": "p03",
+    "variant": 0,
+    "reaction": "fine",
+    "reason": "I could not use the free tier because Julia + Genie took too long to start up anyway, so paying $7 month is fine."
+   },
+   {
+    "personaId": "p03",
+    "variant": 1,
+    "reaction": "fine",
+    "reason": "Since I couldn't use the free tier due to slow startup times, paying $4 a month is completely fine."
+   },
+   {
+    "personaId": "p03",
+    "variant": 2,
+    "reaction": "fine",
+    "reason": "Since the free tier didn't work for my app's startup time anyway, $2 a month is a great price."
+   },
+   {
+    "personaId": "p05",
+    "variant": 0,
+    "reaction": "fine",
+    "reason": "I’d personally be happy paying a small surcharge for it to keep my database syncing across my computers."
+   },
+   {
+    "personaId": "p05",
+    "variant": 1,
+    "reaction": "fine",
+    "reason": "I’d personally be happy paying a small surcharge for it since $4 is very reasonable for my setup."
+   },
+   {
+    "personaId": "p05",
+    "variant": 2,
+    "reaction": "fine",
+    "reason": "I’d personally be happy paying a small surcharge for it, and $2 a month is barely anything."
+   },
+   {
+    "personaId": "p06",
+    "variant": 0,
+    "reaction": "cancel",
+    "reason": "My stock research platform relies on cheap data and free pricing APIs, so $7 per month per app ruins my budget model."
+   },
+   {
+    "personaId": "p06",
+    "variant": 1,
+    "reaction": "annoyed",
+    "reason": "I focus on keeping costs low using free pricing APIs, so paying $4 a month adds up."
+   },
+   {
+    "personaId": "p06",
+    "variant": 2,
+    "reaction": "fine",
+    "reason": "$2 per month fits easily into my goal of keeping fundamental data and API projects very cheap."
+   },
+   {
+    "personaId": "p07",
+    "variant": 0,
+    "reaction": "fine",
+    "reason": "I’m really the owner of my posts for few $/months (5$), so $7 is reasonable for maintaining control."
+   },
+   {
+    "personaId": "p07",
+    "variant": 1,
+    "reaction": "fine",
+    "reason": "I’m really the owner of my posts for few $/months (5$), so $4 a month is right in line with what I expect to pay."
+   },
+   {
+    "personaId": "p07",
+    "variant": 2,
+    "reaction": "fine",
+    "reason": "I’m really the owner of my posts for few $/months (5$), so $2 a month is a great deal."
+   },
+   {
+    "personaId": "p08",
+    "variant": 0,
+    "reaction": "cancel",
+    "reason": "I expect single button availability of content in every corner of the world without paying a dime for weekend projects."
+   },
+   {
+    "personaId": "p08",
+    "variant": 1,
+    "reaction": "cancel",
+    "reason": "It no longer makes sense for me to pay monthly fees for weekend projects that don't need AWS."
+   },
+   {
+    "personaId": "p08",
+    "variant": 2,
+    "reaction": "annoyed",
+    "reason": "I expect single button availability of content without paying a dime, but $2 is almost low enough to swallow."
+   },
+   {
+    "personaId": "p09",
+    "variant": 0,
+    "reaction": "cancel",
+    "reason": "I rely on free online resources to learn software development, so mandatory paid hosting forces me to leave."
+   },
+   {
+    "personaId": "p09",
+    "variant": 1,
+    "reaction": "cancel",
+    "reason": "As someone relying on free resources like FreeCodeCamp to learn, paying $4 a month isn't viable."
+   },
+   {
+    "personaId": "p09",
+    "variant": 2,
+    "reaction": "cancel",
+    "reason": "I depend entirely on free resources while learning, so any mandatory monthly fee means moving elsewhere."
+   },
+   {
+    "personaId": "p10",
+    "variant": 0,
+    "reaction": "cancel",
+    "reason": "For a toy app, I just need a free database tier to get the app running and have a public URL to share."
+   },
+   {
+    "personaId": "p10",
+    "variant": 1,
+    "reaction": "cancel",
+    "reason": "I rely on free tiers just to get toy apps running with a shareable URL, so $4 month is unnecessary."
+   },
+   {
+    "personaId": "p10",
+    "variant": 2,
+    "reaction": "annoyed",
+    "reason": "I miss the days of free tiers for toy apps, but $2 is cheap enough to tolerate."
+   },
+   {
+    "personaId": "p11",
+    "variant": 0,
+    "reaction": "cancel",
+    "reason": "The free tier was always good enough for the server, so paying $7 a month is unnecessary."
+   },
+   {
+    "personaId": "p11",
+    "variant": 1,
+    "reaction": "cancel",
+    "reason": "The platform's free tier was always good enough for my basic server needs."
+   },
+   {
+    "personaId": "p11",
+    "variant": 2,
+    "reaction": "annoyed",
+    "reason": "The free tier was always good enough for the server, but $2 a month isn't too bad if I stay."
+   },
+   {
+    "personaId": "p12",
+    "variant": 0,
+    "reaction": "cancel",
+    "reason": "Paying $7 a month for casual bot experiments isn't worth it despite the good repository integration."
+   },
+   {
+    "personaId": "p12",
+    "variant": 1,
+    "reaction": "cancel",
+    "reason": "I only build toy bots for Discord, so $4 a month is an unneeded recurring cost."
+   },
+   {
+    "personaId": "p12",
+    "variant": 2,
+    "reaction": "annoyed",
+    "reason": "I love how fast deployments are, but paying $2 a month for hobby bots is slightly annoying."
+   },
+   {
+    "personaId": "p13",
+    "variant": 0,
+    "reaction": "fine",
+    "reason": "The cost is predictable (and low), and deployment is as easy as the platform."
+   },
+   {
+    "personaId": "p13",
+    "variant": 1,
+    "reaction": "fine",
+    "reason": "The cost is predictable and low, which fits my needs for personal Java deployments."
+   },
+   {
+    "personaId": "p13",
+    "variant": 2,
+    "reaction": "fine",
+    "reason": "A predictable $2 flat fee keeps hosting simple and low cost."
+   },
+   {
+    "personaId": "p14",
+    "variant": 0,
+    "reaction": "cancel",
+    "reason": "Is there a service that provides something like the platform’s PR deployments in a free tier for open source development?"
+   },
+   {
+    "personaId": "p14",
+    "variant": 1,
+    "reaction": "cancel",
+    "reason": "Open source projects require free tier services for automated PR deployments."
+   },
+   {
+    "personaId": "p14",
+    "variant": 2,
+    "reaction": "cancel",
+    "reason": "I need free tier hosting to run PR deployments for open source contributions."
+   },
+   {
+    "personaId": "p15",
+    "variant": 0,
+    "reaction": "fine",
+    "reason": "On the platform I could pay $7 a month for a fire-and-forget blog site without usage-based pricing worries."
+   },
+   {
+    "personaId": "p15",
+    "variant": 1,
+    "reaction": "fine",
+    "reason": "$4 a month gives me a low predictable flat fee so I don't have to worry about usage-based pricing."
+   },
+   {
+    "personaId": "p15",
+    "variant": 2,
+    "reaction": "fine",
+    "reason": "$2 a month is ideal to avoid usage-based pricing for a fire-and-forget blog site."
+   },
+   {
+    "personaId": "p16",
+    "variant": 0,
+    "reaction": "cancel",
+    "reason": "I'm willing to pay a few dollars but not to pay per-app for my multiple side projects."
+   },
+   {
+    "personaId": "p16",
+    "variant": 1,
+    "reaction": "cancel",
+    "reason": "I'm willing to pay a few dollars but not to pay per-app across all my low-traffic apps."
+   },
+   {
+    "personaId": "p16",
+    "variant": 2,
+    "reaction": "cancel",
+    "reason": "Even $2 adds up quickly because I refuse to pay per-app for multiple live side projects."
+   },
+   {
+    "personaId": "p17",
+    "variant": 0,
+    "reaction": "fine",
+    "reason": "Our platform enables healthcare systems to optimize workforce costs, so $7 a month is negligible."
+   },
+   {
+    "personaId": "p17",
+    "variant": 1,
+    "reaction": "fine",
+    "reason": "A $4 monthly cost is trivial for our healthcare platform operations."
+   },
+   {
+    "personaId": "p17",
+    "variant": 2,
+    "reaction": "fine",
+    "reason": "$2 a month is completely fine for our infrastructure needs."
+   },
+   {
+    "personaId": "p18",
+    "variant": 0,
+    "reaction": "fine",
+    "reason": "We manage product distribution infrastructure and licensing APIs, so $7 a month is an easily manageable expense."
+   },
+   {
+    "personaId": "p18",
+    "variant": 1,
+    "reaction": "fine",
+    "reason": "$4 a month is a tiny operational cost for our music tech infrastructure."
+   },
+   {
+    "personaId": "p18",
+    "variant": 2,
+    "reaction": "fine",
+    "reason": "$2 a month is trivial for running our user and licensing APIs."
+   },
+   {
+    "personaId": "p19",
+    "variant": 0,
+    "reaction": "fine",
+    "reason": "We have signed firms ready to use our software as we transition from soft launch, so $7 a month is no problem."
+   },
+   {
+    "personaId": "p19",
+    "variant": 1,
+    "reaction": "fine",
+    "reason": "$4 a month is completely fine as we launch our legal pricing software."
+   },
+   {
+    "personaId": "p19",
+    "variant": 2,
+    "reaction": "fine",
+    "reason": "$2 a month is negligible for our remote development team's platform."
+   },
+   {
+    "personaId": "p20",
+    "variant": 0,
+    "reaction": "fine",
+    "reason": "As we build Canada's largest electric vehicle fleet, $7 a month per app is an insignificant hosting cost."
+   },
+   {
+    "personaId": "p20",
+    "variant": 1,
+    "reaction": "fine",
+    "reason": "$4 a month is a minor cost for our logistics and delivery platform."
+   },
+   {
+    "personaId": "p20",
+    "variant": 2,
+    "reaction": "fine",
+    "reason": "$2 a month is a trivial expense for our engineering setup."
+   },
+   {
+    "personaId": "p22",
+    "variant": 0,
+    "reaction": "fine",
+    "reason": "Providing hassle-free access to unique adventures for our global community easily justifies $7 a month."
+   },
+   {
+    "personaId": "p22",
+    "variant": 1,
+    "reaction": "fine",
+    "reason": "$4 a month is a small price for maintaining our growing global community."
+   },
+   {
+    "personaId": "p22",
+    "variant": 2,
+    "reaction": "fine",
+    "reason": "$2 a month is completely fine for our adventure travel platform."
+   },
+   {
+    "personaId": "p23",
+    "variant": 0,
+    "reaction": "fine",
+    "reason": "We need to rapidly develop features for user acquisition and concert planning, so $7/mo is very reasonable."
+   },
+   {
+    "personaId": "p23",
+    "variant": 1,
+    "reaction": "fine",
+    "reason": "$4 a month is trivial for our engineering team building music community software."
+   },
+   {
+    "personaId": "p23",
+    "variant": 2,
+    "reaction": "fine",
+    "reason": "$2 a month is negligible for our concert planning platform."
+   },
+   {
+    "personaId": "p24",
+    "variant": 0,
+    "reaction": "fine",
+    "reason": "We deliver trend analysis via our web dashboard and mobile app, so $7 per month is a small operational cost."
+   },
+   {
+    "personaId": "p24",
+    "variant": 1,
+    "reaction": "fine",
+    "reason": "$4 per month is completely fine for hosting our AgTech dashboard."
+   },
+   {
+    "personaId": "p24",
+    "variant": 2,
+    "reaction": "fine",
+    "reason": "$2 per month is a negligible cost for our weather monitoring applications."
+   },
+   {
+    "personaId": "p25",
+    "variant": 0,
+    "reaction": "annoyed",
+    "reason": "For us, a digital agency, PaaS solutions didn't scale very well price-wise, so charging per app adds up fast."
+   },
+   {
+    "personaId": "p25",
+    "variant": 1,
+    "reaction": "annoyed",
+    "reason": "PaaS pricing doesn't scale well price-wise for agencies, though $4 is a bit better."
+   },
+   {
+    "personaId": "p25",
+    "variant": 2,
+    "reaction": "fine",
+    "reason": "$2 per month is low enough to keep our agency deployment costs scalable."
+   },
+   {
+    "personaId": "p26",
+    "variant": 0,
+    "reaction": "fine",
+    "reason": "Technically, our revenue is entirely independent of direct customer payments, so $7 a month is fine."
+   },
+   {
+    "personaId": "p26",
+    "variant": 1,
+    "reaction": "fine",
+    "reason": "$4 a month is negligible since our platform revenue is independent of hosting charges."
+   },
+   {
+    "personaId": "p26",
+    "variant": 2,
+    "reaction": "fine",
+    "reason": "$2 per month is a non-issue for our API infrastructure."
+   },
+   {
+    "personaId": "p27",
+    "variant": 0,
+    "reaction": "cancel",
+    "reason": "Since I've been bootstrapping for three years, a low-budget setup is key to keeping the lights on."
+   },
+   {
+    "personaId": "p27",
+    "variant": 1,
+    "reaction": "cancel",
+    "reason": "A low-budget setup is key to keeping the lights on while bootstrapping, so $4 a month adds unnecessary pressure."
+   },
+   {
+    "personaId": "p27",
+    "variant": 2,
+    "reaction": "annoyed",
+    "reason": "Since I've been bootstrapping for three years, even $2 a month adds up for a tight low-budget setup."
+   },
+   {
+    "personaId": "p28",
+    "variant": 0,
+    "reaction": "fine",
+    "reason": "Paying $7 a month is worth avoiding the overhead of managing infrastructure ourselves."
+   },
+   {
+    "personaId": "p28",
+    "variant": 1,
+    "reaction": "fine",
+    "reason": "$4 a month is a small price to avoid managing infrastructure overhead."
+   },
+   {
+    "personaId": "p28",
+    "variant": 2,
+    "reaction": "fine",
+    "reason": "$2 a month is fantastic value for zero-overhead PaaS hosting."
+   },
+   {
+    "personaId": "p29",
+    "variant": 0,
+    "reaction": "annoyed",
+    "reason": "It's a hassle to get authorization to use a company credit card, especially when I just want to kick the tyres."
+   },
+   {
+    "personaId": "p29",
+    "variant": 1,
+    "reaction": "annoyed",
+    "reason": "Even at $4, getting corporate credit card authorization just to kick the tyres is a hassle."
+   },
+   {
+    "personaId": "p29",
+    "variant": 2,
+    "reaction": "fine",
+    "reason": "At $2 a month, kicking the tyres is cheap enough despite corporate credit card hassle."
+   },
+   {
+    "personaId": "p30",
+    "variant": 0,
+    "reaction": "annoyed",
+    "reason": "I was afraid the upselling for basic features would represent huge price markups over basic dynos."
+   },
+   {
+    "personaId": "p30",
+    "variant": 1,
+    "reaction": "annoyed",
+    "reason": "I fear unfair markup prices for basic hosting features as platforms try to upsell."
+   },
+   {
+    "personaId": "p30",
+    "variant": 2,
+    "reaction": "fine",
+    "reason": "$2 a month is reasonable and avoids unfair markup pricing concerns."
+   },
+   {
+    "personaId": "p31",
+    "variant": 0,
+    "reaction": "cancel",
+    "reason": "We have hobby plans and flat fee subscriptions with low prices for early customers, so $7 per app feels high."
+   },
+   {
+    "personaId": "p31",
+    "variant": 1,
+    "reaction": "annoyed",
+    "reason": "We offer extremely low prices for early customers, so $4 per app adds unwanted overhead."
+   },
+   {
+    "personaId": "p31",
+    "variant": 2,
+    "reaction": "fine",
+    "reason": "$2 a month aligns nicely with providing flat fee, low-cost hosting experiences."
+   },
+   {
+    "personaId": "p32",
+    "variant": 0,
+    "reaction": "annoyed",
+    "reason": "Given the lack of flexibility to adjust available CPU, charging $7 a month feels restrictive for growing shops."
+   },
+   {
+    "personaId": "p32",
+    "variant": 1,
+    "reaction": "fine",
+    "reason": "$4 a month is reasonable while we manage our platform migration phase."
+   },
+   {
+    "personaId": "p32",
+    "variant": 2,
+    "reaction": "fine",
+    "reason": "$2 a month is very cheap while we evaluate resource flexibility across platforms."
+   },
+   {
+    "personaId": "p33",
+    "variant": 0,
+    "reaction": "fine",
+    "reason": "We’re a well-funded scaleup with big plans, so $7 a month is negligible."
+   },
+   {
+    "personaId": "p33",
+    "variant": 1,
+    "reaction": "fine",
+    "reason": "As a well-funded scaleup, $4 a month is immaterial to our operations."
+   },
+   {
+    "personaId": "p33",
+    "variant": 2,
+    "reaction": "fine",
+    "reason": "$2 a month is trivial for our enterprise platform."
+   },
+   {
+    "personaId": "p34",
+    "variant": 0,
+    "reaction": "fine",
+    "reason": "Although we moved to AWS for control over 600k monthly users, $7 a month for basic hosting is immaterial."
+   },
+   {
+    "personaId": "p34",
+    "variant": 1,
+    "reaction": "fine",
+    "reason": "$4 a month is a non-issue for our enterprise scale."
+   },
+   {
+    "personaId": "p34",
+    "variant": 2,
+    "reaction": "fine",
+    "reason": "$2 a month is negligible for running our applications."
+   },
+   {
+    "personaId": "p35",
+    "variant": 0,
+    "reaction": "annoyed",
+    "reason": "For us it was mainly the fact that every month some part of the platform is down or degraded, so paying $7 for it is annoying."
+   },
+   {
+    "personaId": "p35",
+    "variant": 1,
+    "reaction": "annoyed",
+    "reason": "Paying $4 a month is annoying when the platform suffers monthly degradation issues."
+   },
+   {
+    "personaId": "p35",
+    "variant": 2,
+    "reaction": "fine",
+    "reason": "$2 a month is cheap enough to tolerate despite occasional service degradation."
+   },
+   {
+    "personaId": "p36",
+    "variant": 0,
+    "reaction": "fine",
+    "reason": "$7 a month is negligible for supporting our warehousing and fulfillment logistics platform."
+   },
+   {
+    "personaId": "p36",
+    "variant": 1,
+    "reaction": "fine",
+    "reason": "$4 a month is a completely fine cost for our enterprise infrastructure."
+   },
+   {
+    "personaId": "p36",
+    "variant": 2,
+    "reaction": "fine",
+    "reason": "$2 a month is immaterial for our nationwide logistics operations."
+   },
+   {
+    "personaId": "p37",
+    "variant": 0,
+    "reaction": "fine",
+    "reason": "$7 a month is a negligible hosting expense for our enterprise setup."
+   },
+   {
+    "personaId": "p37",
+    "variant": 1,
+    "reaction": "fine",
+    "reason": "$4 a month is trivial for our enterprise data requirements."
+   },
+   {
+    "personaId": "p37",
+    "variant": 2,
+    "reaction": "fine",
+    "reason": "$2 a month is completely fine for basic app hosting."
+   },
+   {
+    "personaId": "p39",
+    "variant": 0,
+    "reaction": "fine",
+    "reason": "The moment you need to scale up, you wish you were on a real PaaS, so $7/mo is a minor price to pay."
+   },
+   {
+    "personaId": "p39",
+    "variant": 1,
+    "reaction": "fine",
+    "reason": "$4 a month is a small cost to enjoy real PaaS capabilities."
+   },
+   {
+    "personaId": "p39",
+    "variant": 2,
+    "reaction": "fine",
+    "reason": "$2 a month is negligible for high availability hosting."
+   },
+   {
+    "personaId": "p40",
+    "variant": 0,
+    "reaction": "fine",
+    "reason": "I was able to drop our bill to 15k by refactoring infra, so $7 a month is completely negligible."
+   },
+   {
+    "personaId": "p40",
+    "variant": 1,
+    "reaction": "fine",
+    "reason": "$4 a month is tiny compared to our larger monthly infrastructure expenses."
+   },
+   {
+    "personaId": "p40",
+    "variant": 2,
+    "reaction": "fine",
+    "reason": "$2 a month is immaterial for our enterprise apps."
+   },
+   {
+    "personaId": "p41",
+    "variant": 0,
+    "reaction": "fine",
+    "reason": "We make extensive use of the CLI and database addons, so $7 a month is a small price to keep legacy Rails apps going."
+   },
+   {
+    "personaId": "p41",
+    "variant": 1,
+    "reaction": "fine",
+    "reason": "$4 a month is a great price to continue using CLI tools and database addons."
+   },
+   {
+    "personaId": "p41",
+    "variant": 2,
+    "reaction": "fine",
+    "reason": "$2 a month is trivial for supporting our legacy Rails applications."
+   },
+   {
+    "personaId": "p42",
+    "variant": 0,
+    "reaction": "fine",
+    "reason": "$7 a month is negligible compared to our overall enterprise host security costs."
+   },
+   {
+    "personaId": "p42",
+    "variant": 1,
+    "reaction": "fine",
+    "reason": "$4 a month is trivial for our enterprise infrastructure needs."
+   },
+   {
+    "personaId": "p42",
+    "variant": 2,
+    "reaction": "fine",
+    "reason": "$2 a month is completely fine for our app hosting."
+   },
+   {
+    "personaId": "p43",
+    "variant": 0,
+    "reaction": "fine",
+    "reason": "$7 a month is a negligible cost for our enterprise hosting needs."
+   },
+   {
+    "personaId": "p43",
+    "variant": 1,
+    "reaction": "fine",
+    "reason": "$4 a month is completely fine for enterprise hosting."
+   },
+   {
+    "personaId": "p43",
+    "variant": 2,
+    "reaction": "fine",
+    "reason": "$2 a month is immaterial for our operations."
+   },
+   {
+    "personaId": "p44",
+    "variant": 0,
+    "reaction": "fine",
+    "reason": "$7 a month is a non-issue for enterprise hosting costs."
+   },
+   {
+    "personaId": "p44",
+    "variant": 1,
+    "reaction": "fine",
+    "reason": "$4 a month is completely negligible for our infrastructure."
+   },
+   {
+    "personaId": "p44",
+    "variant": 2,
+    "reaction": "fine",
+    "reason": "$2 a month is trivial for enterprise app hosting."
+   },
+   {
+    "personaId": "p45",
+    "variant": 0,
+    "reaction": "fine",
+    "reason": "The reality is that infrastructure work is just that complicated, so $7 a month for hosted apps is fine."
+   },
+   {
+    "personaId": "p45",
+    "variant": 1,
+    "reaction": "fine",
+    "reason": "$4 a month is trivial given the complexity of enterprise infrastructure."
+   },
+   {
+    "personaId": "p45",
+    "variant": 2,
+    "reaction": "fine",
+    "reason": "$2 a month is negligible for reliable hosting."
+   },
+   {
+    "personaId": "p47",
+    "variant": 0,
+    "reaction": "fine",
+    "reason": "$7 a month is trivial, though almost everyone outgrows the platform well before transitioning from small to medium."
+   },
+   {
+    "personaId": "p47",
+    "variant": 1,
+    "reaction": "fine",
+    "reason": "$4 a month is negligible for enterprise scale hosting."
+   },
+   {
+    "personaId": "p47",
+    "variant": 2,
+    "reaction": "fine",
+    "reason": "$2 a month is trivial for hosting small enterprise utilities."
+   },
+   {
+    "personaId": "p48",
+    "variant": 0,
+    "reaction": "fine",
+    "reason": "As a firm focused on paring down projects to essentials and delivering value quickly, $7 a month is negligible."
+   },
+   {
+    "personaId": "p48",
+    "variant": 1,
+    "reaction": "fine",
+    "reason": "$4 a month is immaterial for our engineering team projects."
+   },
+   {
+    "personaId": "p48",
+    "variant": 2,
+    "reaction": "fine",
+    "reason": "$2 a month is a trivial fee for fast app deployment."
+   }
+  ]
+ }
+}

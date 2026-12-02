@@ -1,0 +1,25 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "ms": 2247,
+ "createdAt": "2026-12-02T12:17:01.040Z",
+ "output": {
+  "verdict": "ship",
+  "headline": "Transitioning CI/CD pricing to $15 per user to maximize revenue and sustainability.",
+  "rationale": "Calibrated data shows that moving to $15 per user yields the highest revenue index of 10.21, outperforming lower price points despite a 32% cancellation rate. Although hobbyists are the most at-risk segment with high cancellation intent, the overall revenue gain validates shipping the price point. We will monitor closely and provide a carve-out for impacted users.",
+  "abTest": {
+   "cohort": "New user signups split 50/50 between current pricing and the $15 per user model",
+   "duration": "4 weeks",
+   "primaryMetric": "Net Revenue Retention",
+   "stopRule": "Halt test immediately if overall churn exceeds 35% within the first two weeks."
+  },
+  "announcement": {
+   "subject": "Updates to our pricing structure and plans",
+   "body": "We are updating our CI/CD pricing to $15 per user per month to ensure long-term sustainability and continued investment in our infrastructure. We realize price changes are difficult, especially for solo developers and hobbyists. If this price increase presents a barrier to your personal projects, please reply directly to this email. We have a concrete path and discount program available for hobbyists and open-source contributors to help you continue using our service without interruption."
+  },
+  "citedPersonaIds": [
+   "p01",
+   "p03",
+   "p07"
+  ]
+ }
+}

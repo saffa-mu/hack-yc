@@ -1,0 +1,8 @@
+{
+ "model": "gemini-3-flash-preview",
+ "ms": 6493,
+ "createdAt": "2026-12-02T12:05:04.787Z",
+ "output": {
+  "answer": "A 66% price hike is substantial. Expect a 15-25% churn rate, primarily among smaller, price-sensitive teams. Enterprise clients will likely stay due to high switching costs but may demand better support. To manage this: 1. Grandfather existing users for 6-12 months to ensure loyalty. 2. Offer an annual billing discount (e.g., $12/user/month) to lock in revenue and reduce perceived impact. 3. Communicate clearly, highlighting new features or infrastructure reliability that justify the cost. 4. Provide a 30-day notice period before the change. These steps balance increased ARPU with churn mitigation, preserving your core customer base during the transition."
+ }
+}

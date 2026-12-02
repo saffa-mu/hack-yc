@@ -1,0 +1,855 @@
+{
+ "model": "gemini-3-flash-preview",
+ "ms": 179762,
+ "createdAt": "2026-12-02T12:07:46.108Z",
+ "output": {
+  "reactions": [
+   {
+    "personaId": "p01",
+    "variant": 0,
+    "reaction": "fine",
+    "reason": "I agree that a service losing money is a bad place to be, so I'm fine with paying to keep it sustainable."
+   },
+   {
+    "personaId": "p01",
+    "variant": 1,
+    "reaction": "fine",
+    "reason": "A $4 fee is a fair way to ensure the service isn't losing money without being too hard on hobbyists."
+   },
+   {
+    "personaId": "p01",
+    "variant": 2,
+    "reaction": "fine",
+    "reason": "This is a very reasonable price to ensure the company doesn't lose money on my hobby projects."
+   },
+   {
+    "personaId": "p02",
+    "variant": 0,
+    "reaction": "cancel",
+    "reason": "Infrastructure should be secondary to code, and this price creates a barrier for the community."
+   },
+   {
+    "personaId": "p02",
+    "variant": 1,
+    "reaction": "annoyed",
+    "reason": "Infrastructure should be secondary, and a $4 fee starts to make it a primary concern for the community."
+   },
+   {
+    "personaId": "p02",
+    "variant": 2,
+    "reaction": "fine",
+    "reason": "At $2, the infrastructure cost is low enough that I can still focus primarily on the code."
+   },
+   {
+    "personaId": "p03",
+    "variant": 0,
+    "reaction": "cancel",
+    "reason": "Personal users are not overwhelming servers, so $7 for negligible use is not a good deal."
+   },
+   {
+    "personaId": "p03",
+    "variant": 1,
+    "reaction": "cancel",
+    "reason": "Even at $4, personal users aren't using enough resources to justify the cost."
+   },
+   {
+    "personaId": "p03",
+    "variant": 2,
+    "reaction": "annoyed",
+    "reason": "Even at $2, it's annoying to pay when personal users like me aren't overwhelming the servers."
+   },
+   {
+    "personaId": "p04",
+    "variant": 0,
+    "reaction": "fine",
+    "reason": "I'm evaluating if serverless is ready for production, and $7 is a fair cost for that experimentation."
+   },
+   {
+    "personaId": "p04",
+    "variant": 1,
+    "reaction": "fine",
+    "reason": "Experimenting with serverless for $4 is a great deal to evaluate production readiness."
+   },
+   {
+    "personaId": "p04",
+    "variant": 2,
+    "reaction": "fine",
+    "reason": "Testing serverless readiness for only $2 is an excellent value for my side projects."
+   },
+   {
+    "personaId": "p06",
+    "variant": 0,
+    "reaction": "annoyed",
+    "reason": "Paying $7 for a tool that lacks a full CLI interface and requires a closed-source GUI is annoying."
+   },
+   {
+    "personaId": "p06",
+    "variant": 1,
+    "reaction": "fine",
+    "reason": "At $4, the cost of using this closed-source tool is low enough to be acceptable."
+   },
+   {
+    "personaId": "p06",
+    "variant": 2,
+    "reaction": "fine",
+    "reason": "For $2, I can tolerate the closed-source GUI while I wait for a better CLI."
+   },
+   {
+    "personaId": "p07",
+    "variant": 0,
+    "reaction": "cancel",
+    "reason": "I will stick to standard open source tools like Colima instead of paying for this service."
+   },
+   {
+    "personaId": "p07",
+    "variant": 1,
+    "reaction": "cancel",
+    "reason": "I'll stick to open source tools like Colima rather than paying for a platform that was free."
+   },
+   {
+    "personaId": "p07",
+    "variant": 2,
+    "reaction": "annoyed",
+    "reason": "I'd rather stick to open source tools, but $2 is almost low enough to stay for the convenience."
+   },
+   {
+    "personaId": "p08",
+    "variant": 0,
+    "reaction": "fine",
+    "reason": "Getting a subscription is the easy route if you trust the third party to host your bridges."
+   },
+   {
+    "personaId": "p08",
+    "variant": 1,
+    "reaction": "fine",
+    "reason": "A $4 subscription is an easy route to keep my chat bridges running without hassle."
+   },
+   {
+    "personaId": "p08",
+    "variant": 2,
+    "reaction": "fine",
+    "reason": "A $2 subscription is a very easy route to maintain my third-party integrations."
+   },
+   {
+    "personaId": "p09",
+    "variant": 0,
+    "reaction": "fine",
+    "reason": "We need to scale our technology quickly, and $7 is a negligible cost for that speed of discovery."
+   },
+   {
+    "personaId": "p09",
+    "variant": 1,
+    "reaction": "fine",
+    "reason": "A $4 monthly fee is an insignificant cost for a startup driving discovery progress at this speed."
+   },
+   {
+    "personaId": "p09",
+    "variant": 2,
+    "reaction": "fine",
+    "reason": "At $2, the cost of hosting is completely irrelevant to our high-growth scaling needs."
+   },
+   {
+    "personaId": "p10",
+    "variant": 0,
+    "reaction": "fine",
+    "reason": "Solving problems at scale requires reliable infrastructure, and $7 is an acceptable cost."
+   },
+   {
+    "personaId": "p10",
+    "variant": 1,
+    "reaction": "fine",
+    "reason": "A $4 fee is a small investment for a platform that digitizes machine data for decision making."
+   },
+   {
+    "personaId": "p10",
+    "variant": 2,
+    "reaction": "fine",
+    "reason": "At $2, the cost of hosting our manufacturing analytics is completely negligible."
+   },
+   {
+    "personaId": "p11",
+    "variant": 0,
+    "reaction": "fine",
+    "reason": "Maintaining reproducibility in our data pipelines is worth the $7 monthly fee."
+   },
+   {
+    "personaId": "p11",
+    "variant": 1,
+    "reaction": "fine",
+    "reason": "A $4 fee is a small price for a platform that shifts the paradigm of data science workflows."
+   },
+   {
+    "personaId": "p11",
+    "variant": 2,
+    "reaction": "fine",
+    "reason": "At $2, the value of language-agnostic data pipelines far exceeds the hosting cost."
+   },
+   {
+    "personaId": "p12",
+    "variant": 0,
+    "reaction": "fine",
+    "reason": "Implementing fresh ideas in logistics requires a stable platform, and $7 won't hinder our progress."
+   },
+   {
+    "personaId": "p12",
+    "variant": 1,
+    "reaction": "fine",
+    "reason": "A $4 fee is a small price for a customer-centric approach to sustainable fulfillment."
+   },
+   {
+    "personaId": "p12",
+    "variant": 2,
+    "reaction": "fine",
+    "reason": "At $2, the cost of hosting our logistics platform is completely insignificant."
+   },
+   {
+    "personaId": "p13",
+    "variant": 0,
+    "reaction": "fine",
+    "reason": "Global organizations need the right tools to reach sustainability goals, and this cost is minimal."
+   },
+   {
+    "personaId": "p13",
+    "variant": 1,
+    "reaction": "fine",
+    "reason": "A $4 fee is a small price for a platform that makes environmental commodity trading more accessible."
+   },
+   {
+    "personaId": "p13",
+    "variant": 2,
+    "reaction": "fine",
+    "reason": "At $2, the cost of hosting our automated trading system is negligible."
+   },
+   {
+    "personaId": "p14",
+    "variant": 0,
+    "reaction": "fine",
+    "reason": "Our analyst community is growing thanks to these features, so a $7 fee is perfectly fine."
+   },
+   {
+    "personaId": "p14",
+    "variant": 1,
+    "reaction": "fine",
+    "reason": "A $4 fee is a small price to pay for a platform that supports a diverse analyst community."
+   },
+   {
+    "personaId": "p14",
+    "variant": 2,
+    "reaction": "fine",
+    "reason": "At $2, the value of our deep pydata integration far outweighs the hosting cost."
+   },
+   {
+    "personaId": "p15",
+    "variant": 0,
+    "reaction": "fine",
+    "reason": "We are in a scale-up phase with plenty of customers, so $7 is easily absorbed."
+   },
+   {
+    "personaId": "p15",
+    "variant": 1,
+    "reaction": "fine",
+    "reason": "A $4 fee is a minor expense for a self-funded startup with a growing customer base."
+   },
+   {
+    "personaId": "p15",
+    "variant": 2,
+    "reaction": "fine",
+    "reason": "At $2, the cost of hosting is completely irrelevant to our manufacturing scale-up."
+   },
+   {
+    "personaId": "p16",
+    "variant": 0,
+    "reaction": "fine",
+    "reason": "A $7 fee is a small price to pay for a stable environment for our open source framework."
+   },
+   {
+    "personaId": "p16",
+    "variant": 1,
+    "reaction": "fine",
+    "reason": "A $4 fee is a very reasonable cost for hosting our scalable load testing solution."
+   },
+   {
+    "personaId": "p16",
+    "variant": 2,
+    "reaction": "fine",
+    "reason": "At $2, the cost of maintaining our serverless framework is practically nothing."
+   },
+   {
+    "personaId": "p17",
+    "variant": 0,
+    "reaction": "fine",
+    "reason": "There is a strong value proposition in just paying the fee to avoid the disruption of migrating our workflows."
+   },
+   {
+    "personaId": "p17",
+    "variant": 1,
+    "reaction": "fine",
+    "reason": "Paying $4 to avoid disrupting our standardized developer workflows is an easy decision."
+   },
+   {
+    "personaId": "p17",
+    "variant": 2,
+    "reaction": "fine",
+    "reason": "A $2 fee is a trivial cost to maintain our standardized containerized testing environment."
+   },
+   {
+    "personaId": "p18",
+    "variant": 0,
+    "reaction": "fine",
+    "reason": "Standardizing boundaries across accounts is more important than a $7 monthly charge."
+   },
+   {
+    "personaId": "p18",
+    "variant": 1,
+    "reaction": "fine",
+    "reason": "A $4 fee is a small price to pay for maintaining centralized auditing and compliance."
+   },
+   {
+    "personaId": "p18",
+    "variant": 2,
+    "reaction": "fine",
+    "reason": "At $2, the cost of this platform doesn't even register against our cloud infrastructure budget."
+   },
+   {
+    "personaId": "p19",
+    "variant": 0,
+    "reaction": "fine",
+    "reason": "Our investigators rely on us to use the latest tech stack, and $7 is a small price for that."
+   },
+   {
+    "personaId": "p19",
+    "variant": 1,
+    "reaction": "fine",
+    "reason": "A $4 fee is a minimal expense for a platform supporting thousands of clinical trial investigators."
+   },
+   {
+    "personaId": "p19",
+    "variant": 2,
+    "reaction": "fine",
+    "reason": "At $2, the cost of hosting is irrelevant to the scale of our global pharmaceutical research."
+   },
+   {
+    "personaId": "p20",
+    "variant": 0,
+    "reaction": "fine",
+    "reason": "As a senior DevOps engineer, I know that providing a reliable service requires a sustainable pricing model."
+   },
+   {
+    "personaId": "p20",
+    "variant": 1,
+    "reaction": "fine",
+    "reason": "A $4 fee is a very reasonable cost for the infrastructure supporting our cybersecurity advisory services."
+   },
+   {
+    "personaId": "p20",
+    "variant": 2,
+    "reaction": "fine",
+    "reason": "At $2, the cost of this platform is negligible for a firm serving Fortune 500 companies."
+   },
+   {
+    "personaId": "p21",
+    "variant": 0,
+    "reaction": "fine",
+    "reason": "Large organizations need to handle both new and further development, and this cost is insignificant."
+   },
+   {
+    "personaId": "p21",
+    "variant": 1,
+    "reaction": "fine",
+    "reason": "A $4 fee is a tiny fraction of the budget for a national railway's internet sites."
+   },
+   {
+    "personaId": "p21",
+    "variant": 2,
+    "reaction": "fine",
+    "reason": "At $2, the cost of hosting our agile development environment is practically zero."
+   },
+   {
+    "personaId": "p22",
+    "variant": 0,
+    "reaction": "fine",
+    "reason": "We already hit anonymous limits regularly, so paying for a stable account is a necessary response."
+   },
+   {
+    "personaId": "p22",
+    "variant": 1,
+    "reaction": "fine",
+    "reason": "A $4 fee is a small price to pay for avoiding the rate limits we hit at scale."
+   },
+   {
+    "personaId": "p22",
+    "variant": 2,
+    "reaction": "fine",
+    "reason": "At $2, the cost of this platform is negligible compared to the value of our local image caching."
+   },
+   {
+    "personaId": "p23",
+    "variant": 0,
+    "reaction": "fine",
+    "reason": "The developer time required to home roll a solution far exceeds the $7 monthly cost."
+   },
+   {
+    "personaId": "p23",
+    "variant": 1,
+    "reaction": "fine",
+    "reason": "Paying $4 is much better than the 'bus factor' risks of building a custom hosting solution."
+   },
+   {
+    "personaId": "p23",
+    "variant": 2,
+    "reaction": "fine",
+    "reason": "At $2, the choice between developer time and this abstraction is very easy for our organization."
+   },
+   {
+    "personaId": "p24",
+    "variant": 0,
+    "reaction": "fine",
+    "reason": "Trustworthy cloud computing for high-impact science is worth a $7 subscription fee."
+   },
+   {
+    "personaId": "p24",
+    "variant": 1,
+    "reaction": "fine",
+    "reason": "A $4 fee is a small price for maintaining secure digital laboratories for sensitive data."
+   },
+   {
+    "personaId": "p24",
+    "variant": 2,
+    "reaction": "fine",
+    "reason": "At $2, the cost of hosting our science platforms is negligible compared to the impact of our data."
+   },
+   {
+    "personaId": "p25",
+    "variant": 0,
+    "reaction": "cancel",
+    "reason": "I can deploy an open-source VPN node on my own platform for free and avoid these fees."
+   },
+   {
+    "personaId": "p25",
+    "variant": 1,
+    "reaction": "annoyed",
+    "reason": "Modern protocols are simple to self-host, so paying $4 feels unnecessary."
+   },
+   {
+    "personaId": "p25",
+    "variant": 2,
+    "reaction": "fine",
+    "reason": "For only $2, the convenience of the platform is worth it compared to setting up everything myself."
+   },
+   {
+    "personaId": "p26",
+    "variant": 0,
+    "reaction": "cancel",
+    "reason": "I was able to get all my stuff into a $5 instance, so paying $7 for just the platform is too much."
+   },
+   {
+    "personaId": "p26",
+    "variant": 1,
+    "reaction": "annoyed",
+    "reason": "Paying $4 for the platform when my entire instance only costs $5 is a bit annoying."
+   },
+   {
+    "personaId": "p26",
+    "variant": 2,
+    "reaction": "fine",
+    "reason": "A $2 fee is much more reasonable for someone running everything on a $5 instance."
+   },
+   {
+    "personaId": "p27",
+    "variant": 0,
+    "reaction": "annoyed",
+    "reason": "Since it only costs $8.25 to host our entire site, a $7 platform fee feels quite heavy."
+   },
+   {
+    "personaId": "p27",
+    "variant": 1,
+    "reaction": "fine",
+    "reason": "A $4 price point is much more transparent and reasonable for a simple blog host."
+   },
+   {
+    "personaId": "p27",
+    "variant": 2,
+    "reaction": "fine",
+    "reason": "Transparency in costs is valued, and $2 is a very low and clear price point."
+   },
+   {
+    "personaId": "p28",
+    "variant": 0,
+    "reaction": "cancel",
+    "reason": "The open source community is flooded with free ways to use OCI images, so I'll move my utility elsewhere."
+   },
+   {
+    "personaId": "p28",
+    "variant": 1,
+    "reaction": "annoyed",
+    "reason": "With so many free ways to use OCI images in the community, paying $4 is a bit annoying."
+   },
+   {
+    "personaId": "p28",
+    "variant": 2,
+    "reaction": "fine",
+    "reason": "At this price, the utility provided by the platform still outweighs the cost for an individual."
+   },
+   {
+    "personaId": "p29",
+    "variant": 0,
+    "reaction": "fine",
+    "reason": "Our small team needs to have a huge impact on health data, and $7 is a minor expense."
+   },
+   {
+    "personaId": "p29",
+    "variant": 1,
+    "reaction": "fine",
+    "reason": "A $4 fee is a small price for a platform that keeps patients in control of their health data."
+   },
+   {
+    "personaId": "p29",
+    "variant": 2,
+    "reaction": "fine",
+    "reason": "At $2, the cost of hosting our patient-centered platform is completely insignificant."
+   },
+   {
+    "personaId": "p30",
+    "variant": 0,
+    "reaction": "fine",
+    "reason": "This is still a reasonable price for hosting a free alternative to expensive SaaS tools."
+   },
+   {
+    "personaId": "p30",
+    "variant": 1,
+    "reaction": "fine",
+    "reason": "A $4 fee is a small price to pay to keep our open-source CSV importer accessible to everyone."
+   },
+   {
+    "personaId": "p30",
+    "variant": 2,
+    "reaction": "fine",
+    "reason": "At $2, the cost of hosting our free tool is negligible for our startup."
+   },
+   {
+    "personaId": "p31",
+    "variant": 0,
+    "reaction": "fine",
+    "reason": "Our technical team of experts needs a reliable environment to revolutionize shipping container planning."
+   },
+   {
+    "personaId": "p31",
+    "variant": 1,
+    "reaction": "fine",
+    "reason": "A $4 fee is a small price for a platform that supports our algorithmic container planning."
+   },
+   {
+    "personaId": "p31",
+    "variant": 2,
+    "reaction": "fine",
+    "reason": "At $2, the cost of hosting is irrelevant to our mission of revolutionizing the shipping industry."
+   },
+   {
+    "personaId": "p32",
+    "variant": 0,
+    "reaction": "fine",
+    "reason": "Building insurance tech at scale on AWS requires professional tools, and $7 is a reasonable cost."
+   },
+   {
+    "personaId": "p32",
+    "variant": 1,
+    "reaction": "fine",
+    "reason": "A $4 fee is a very reasonable cost for building exciting insurance tech at scale."
+   },
+   {
+    "personaId": "p32",
+    "variant": 2,
+    "reaction": "fine",
+    "reason": "At $2, the cost of hosting our microservices is negligible for our agile team."
+   },
+   {
+    "personaId": "p33",
+    "variant": 0,
+    "reaction": "fine",
+    "reason": "The lost productivity of transitioning off the platform would cost us much more than $7 a month."
+   },
+   {
+    "personaId": "p33",
+    "variant": 1,
+    "reaction": "fine",
+    "reason": "At $4, the cost of the platform is far less than the productivity loss of a migration."
+   },
+   {
+    "personaId": "p33",
+    "variant": 2,
+    "reaction": "fine",
+    "reason": "Paying $2 is a no-brainer compared to the time our engineering teams would lose switching tools."
+   },
+   {
+    "personaId": "p34",
+    "variant": 0,
+    "reaction": "fine",
+    "reason": "Being able to spin up a production-ready service in a day is worth the $7 monthly fee."
+   },
+   {
+    "personaId": "p34",
+    "variant": 1,
+    "reaction": "fine",
+    "reason": "A $4 fee is a small price for the utility and rapid deployment of our Java services."
+   },
+   {
+    "personaId": "p34",
+    "variant": 2,
+    "reaction": "fine",
+    "reason": "At $2, the cost of hosting is negligible compared to the value of our production-ready services."
+   },
+   {
+    "personaId": "p35",
+    "variant": 0,
+    "reaction": "fine",
+    "reason": "Compared to our high-performance computing costs, $7 is a negligible amount for app hosting."
+   },
+   {
+    "personaId": "p35",
+    "variant": 1,
+    "reaction": "fine",
+    "reason": "A $4 fee is a tiny fraction of what we spend on cloud spot pricing for genomics."
+   },
+   {
+    "personaId": "p35",
+    "variant": 2,
+    "reaction": "fine",
+    "reason": "At $2, the cost of hosting is completely irrelevant to our bioinformatics lab's budget."
+   },
+   {
+    "personaId": "p36",
+    "variant": 0,
+    "reaction": "fine",
+    "reason": "While we face larger increases at scale, $7 for a base plan is acceptable."
+   },
+   {
+    "personaId": "p36",
+    "variant": 1,
+    "reaction": "fine",
+    "reason": "A $4 fee is a very reasonable cost compared to the $24 per user we pay for the Business tier."
+   },
+   {
+    "personaId": "p36",
+    "variant": 2,
+    "reaction": "fine",
+    "reason": "At $2, the cost of this plan is negligible for an organization of our size."
+   },
+   {
+    "personaId": "p37",
+    "variant": 0,
+    "reaction": "cancel",
+    "reason": "Self-hosting is trivial in 2022, so I'll just move my tools to my own server."
+   },
+   {
+    "personaId": "p37",
+    "variant": 1,
+    "reaction": "cancel",
+    "reason": "Self-hosting is still trivial and free, so I see no reason to pay $4."
+   },
+   {
+    "personaId": "p37",
+    "variant": 2,
+    "reaction": "cancel",
+    "reason": "Even for $2, I'd rather just use a one-line container deployment on my own hardware."
+   },
+   {
+    "personaId": "p38",
+    "variant": 0,
+    "reaction": "annoyed",
+    "reason": "I need this to avoid ARM architecture headaches, but $7 is a significant jump from free."
+   },
+   {
+    "personaId": "p38",
+    "variant": 1,
+    "reaction": "fine",
+    "reason": "Paying $4 to avoid architecture headaches on my ARM hardware is a fair trade."
+   },
+   {
+    "personaId": "p38",
+    "variant": 2,
+    "reaction": "fine",
+    "reason": "The cost of this platform is now negligible compared to my hardware savings."
+   },
+   {
+    "personaId": "p39",
+    "variant": 0,
+    "reaction": "fine",
+    "reason": "I'd rather pay $7 than deal with the huge upfront time investment of managing AWS myself."
+   },
+   {
+    "personaId": "p39",
+    "variant": 1,
+    "reaction": "fine",
+    "reason": "A $4 fee is a small price to pay for the convenience of yeeting an image at a service that just works."
+   },
+   {
+    "personaId": "p39",
+    "variant": 2,
+    "reaction": "fine",
+    "reason": "At $2, this service is an incredible value for avoiding the complexity of infrastructure management."
+   },
+   {
+    "personaId": "p40",
+    "variant": 0,
+    "reaction": "fine",
+    "reason": "Leading cloud initiatives for health care microservices requires a stable, paid platform."
+   },
+   {
+    "personaId": "p40",
+    "variant": 1,
+    "reaction": "fine",
+    "reason": "A $4 fee is a small price for a platform that supports our pivot to health care microservices."
+   },
+   {
+    "personaId": "p40",
+    "variant": 2,
+    "reaction": "fine",
+    "reason": "At $2, the cost of hosting is negligible compared to the value of our in-house development."
+   },
+   {
+    "personaId": "p41",
+    "variant": 0,
+    "reaction": "fine",
+    "reason": "Providing a service everyone uses without thinking about it is worth the $7 to ensure it stays online."
+   },
+   {
+    "personaId": "p41",
+    "variant": 1,
+    "reaction": "fine",
+    "reason": "A $4 fee is a small price to pay for a service that our clients rely on seamlessly."
+   },
+   {
+    "personaId": "p41",
+    "variant": 2,
+    "reaction": "fine",
+    "reason": "At $2, the cost is invisible compared to the auditing and security value we provide."
+   },
+   {
+    "personaId": "p42",
+    "variant": 0,
+    "reaction": "fine",
+    "reason": "To be cost effective, we need to adapt to the ecosystem, and $7 is a low entry price."
+   },
+   {
+    "personaId": "p42",
+    "variant": 1,
+    "reaction": "fine",
+    "reason": "A $4 fee is a small price to pay for the cost effectiveness of staying in the ecosystem."
+   },
+   {
+    "personaId": "p42",
+    "variant": 2,
+    "reaction": "fine",
+    "reason": "At $2, the risk of vendor lock-in is outweighed by the extreme cost effectiveness of the platform."
+   },
+   {
+    "personaId": "p43",
+    "variant": 0,
+    "reaction": "cancel",
+    "reason": "I avoid closed-source tools with no public pricing, and this sudden shift makes the platform less trustworthy."
+   },
+   {
+    "personaId": "p43",
+    "variant": 1,
+    "reaction": "annoyed",
+    "reason": "Sudden price changes on previously free tools make them harder to evaluate for long-term use."
+   },
+   {
+    "personaId": "p43",
+    "variant": 2,
+    "reaction": "fine",
+    "reason": "A $2 price point is transparent enough for me to continue using it for my health app experiments."
+   },
+   {
+    "personaId": "p44",
+    "variant": 0,
+    "reaction": "fine",
+    "reason": "I find $7 to be very reasonable and considerably cheaper than the alternatives like Heroku."
+   },
+   {
+    "personaId": "p44",
+    "variant": 1,
+    "reaction": "fine",
+    "reason": "A $4 fee is an excellent price for a service that is already cheaper than Heroku."
+   },
+   {
+    "personaId": "p44",
+    "variant": 2,
+    "reaction": "fine",
+    "reason": "At $2, this hosting is an absolute bargain compared to any other platform I've used."
+   },
+   {
+    "personaId": "p45",
+    "variant": 0,
+    "reaction": "fine",
+    "reason": "Maintaining complete reproducibility in our data pipelines justifies a $7 monthly subscription."
+   },
+   {
+    "personaId": "p45",
+    "variant": 1,
+    "reaction": "fine",
+    "reason": "A $4 fee is a small investment for a platform that shifts the paradigm of data science workflows."
+   },
+   {
+    "personaId": "p45",
+    "variant": 2,
+    "reaction": "fine",
+    "reason": "At $2, the value of data provenance and reproducibility far outweighs the hosting cost."
+   },
+   {
+    "personaId": "p46",
+    "variant": 0,
+    "reaction": "fine",
+    "reason": "A stable hosting environment is worth $7 to maintain the trust of our homeowners."
+   },
+   {
+    "personaId": "p46",
+    "variant": 1,
+    "reaction": "fine",
+    "reason": "A $4 fee is a small price for a platform that helps us champion homeowners."
+   },
+   {
+    "personaId": "p46",
+    "variant": 2,
+    "reaction": "fine",
+    "reason": "At $2, the cost of hosting our mortgage platform is completely insignificant."
+   },
+   {
+    "personaId": "p47",
+    "variant": 0,
+    "reaction": "fine",
+    "reason": "Real-time visibility and productivity in manufacturing are worth far more than this small hosting fee."
+   },
+   {
+    "personaId": "p47",
+    "variant": 1,
+    "reaction": "fine",
+    "reason": "A $4 fee is insignificant for a platform that helps manufacturers realize real returns."
+   },
+   {
+    "personaId": "p47",
+    "variant": 2,
+    "reaction": "fine",
+    "reason": "Digitizing machine data for decision making is worth much more than a $2 monthly charge."
+   },
+   {
+    "personaId": "p48",
+    "variant": 0,
+    "reaction": "annoyed",
+    "reason": "My engineering sanity is worth paying for, but $7 for a previously free service is annoying."
+   },
+   {
+    "personaId": "p48",
+    "variant": 1,
+    "reaction": "fine",
+    "reason": "Unix on the desktop is a win for sanity, and $4 is a small price to pay for that environment."
+   },
+   {
+    "personaId": "p48",
+    "variant": 2,
+    "reaction": "fine",
+    "reason": "Maintaining my engineering sanity with this tool is easily worth $2 a month."
+   }
+  ]
+ }
+}

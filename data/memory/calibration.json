@@ -1,0 +1,176 @@
+{
+  "version": 1,
+  "cases": [
+    {
+      "caseId": "docker-free-team",
+      "product": "Docker",
+      "runAt": "2026-12-02T12:17:48.771Z",
+      "overall": {
+        "predicted": {
+          "cancel": 0.19148936170212766,
+          "annoyed": 0.19148936170212766,
+          "fine": 0.6170212765957447
+        },
+        "actual": {
+          "cancel": 0.4,
+          "annoyed": 0.55,
+          "fine": 0.05
+        },
+        "tvd": 0.5670212765957447,
+        "nActual": 40,
+        "nPredicted": 47
+      },
+      "segments": [
+        {
+          "segment": "hobbyist",
+          "predicted": {
+            "cancel": 0.6,
+            "annoyed": 0.26666666666666666,
+            "fine": 0.13333333333333333
+          },
+          "actual": {
+            "cancel": 0.5,
+            "annoyed": 0.5,
+            "fine": 0
+          },
+          "nPredicted": 15,
+          "nActual": 2,
+          "bias": {
+            "cancel": 0.09999999999999998,
+            "annoyed": -0.23333333333333334,
+            "fine": 0.13333333333333333
+          },
+          "tvd": 0.23333333333333334
+        },
+        {
+          "segment": "startup",
+          "predicted": {
+            "cancel": 0,
+            "annoyed": 0.1875,
+            "fine": 0.8125
+          },
+          "actual": {
+            "cancel": 0.4,
+            "annoyed": 0.6,
+            "fine": 0
+          },
+          "nPredicted": 16,
+          "nActual": 5,
+          "bias": {
+            "cancel": -0.4,
+            "annoyed": -0.4125,
+            "fine": 0.8125
+          },
+          "tvd": 0.8125
+        },
+        {
+          "segment": "enterprise",
+          "predicted": {
+            "cancel": 0,
+            "annoyed": 0.125,
+            "fine": 0.875
+          },
+          "actual": {
+            "cancel": 1,
+            "annoyed": 0,
+            "fine": 0
+          },
+          "nPredicted": 16,
+          "nActual": 3,
+          "bias": {
+            "cancel": -1,
+            "annoyed": 0.125,
+            "fine": 0.875
+          },
+          "tvd": 1
+        }
+      ]
+    },
+    {
+      "caseId": "heroku-free-tier",
+      "product": "Heroku",
+      "runAt": "2026-12-02T12:45:26.818Z",
+      "overall": {
+        "predicted": {
+          "cancel": 0.20454545454545456,
+          "annoyed": 0.20454545454545456,
+          "fine": 0.5909090909090909
+        },
+        "actual": {
+          "cancel": 0.48201438848920863,
+          "annoyed": 0.460431654676259,
+          "fine": 0.05755395683453238
+        },
+        "tvd": 0.5333551340745586,
+        "nActual": 139,
+        "nPredicted": 44
+      },
+      "segments": [
+        {
+          "segment": "hobbyist",
+          "predicted": {
+            "cancel": 0.5333333333333333,
+            "annoyed": 0.13333333333333333,
+            "fine": 0.3333333333333333
+          },
+          "actual": {
+            "cancel": 0.7049180327868853,
+            "annoyed": 0.26229508196721313,
+            "fine": 0.03278688524590164
+          },
+          "nPredicted": 15,
+          "nActual": 61,
+          "bias": {
+            "cancel": -0.17158469945355193,
+            "annoyed": -0.1289617486338798,
+            "fine": 0.3005464480874317
+          },
+          "tvd": 0.3005464480874317
+        },
+        {
+          "segment": "startup",
+          "predicted": {
+            "cancel": 0.06666666666666667,
+            "annoyed": 0.4,
+            "fine": 0.5333333333333333
+          },
+          "actual": {
+            "cancel": 0.45454545454545453,
+            "annoyed": 0.48484848484848486,
+            "fine": 0.06060606060606061
+          },
+          "nPredicted": 15,
+          "nActual": 33,
+          "bias": {
+            "cancel": -0.3878787878787879,
+            "annoyed": -0.08484848484848484,
+            "fine": 0.4727272727272727
+          },
+          "tvd": 0.4727272727272727
+        },
+        {
+          "segment": "enterprise",
+          "predicted": {
+            "cancel": 0,
+            "annoyed": 0.07142857142857142,
+            "fine": 0.9285714285714286
+          },
+          "actual": {
+            "cancel": 0,
+            "annoyed": 1,
+            "fine": 0
+          },
+          "nPredicted": 14,
+          "nActual": 2,
+          "bias": {
+            "cancel": 0,
+            "annoyed": -0.9285714285714286,
+            "fine": 0.9285714285714286
+          },
+          "tvd": 0.9285714285714286
+        }
+      ]
+    }
+  ],
+  "feedback": []
+}

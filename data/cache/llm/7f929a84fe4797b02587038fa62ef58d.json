@@ -1,0 +1,273 @@
+{
+ "model": "gemini-3-flash-preview",
+ "ms": 205521,
+ "createdAt": "2026-12-02T12:03:11.913Z",
+ "output": {
+  "reactions": [
+   {
+    "personaId": "p01",
+    "variant": 0,
+    "reaction": "cancel",
+    "reason": "Since my side project doesn't make any money, I can't justify paying for a plan when simple and cheap solutions are my top priority."
+   },
+   {
+    "personaId": "p02",
+    "variant": 0,
+    "reaction": "cancel",
+    "reason": "I rely on free tiers to keep my small dynamic site running for friends, so I'll have to find another way to host it without a monthly bill."
+   },
+   {
+    "personaId": "p03",
+    "variant": 0,
+    "reaction": "fine",
+    "reason": "I couldn't use the free tier anyway because my Julia apps took too long to start up, so paying for a stable plan makes sense for me."
+   },
+   {
+    "personaId": "p05",
+    "variant": 0,
+    "reaction": "fine",
+    "reason": "I'm happy to pay a small surcharge for a real database that keeps my data synced across all my computers."
+   },
+   {
+    "personaId": "p06",
+    "variant": 0,
+    "reaction": "cancel",
+    "reason": "I build my research tools using free APIs and cheap data to keep costs down, so a mandatory monthly fee for a hobby project doesn't fit my model."
+   },
+   {
+    "personaId": "p07",
+    "variant": 0,
+    "reaction": "fine",
+    "reason": "Paying five dollars a month is a fair price to maintain ownership and control over my personal blog and posts."
+   },
+   {
+    "personaId": "p08",
+    "variant": 0,
+    "reaction": "cancel",
+    "reason": "The whole point of my weekend projects is getting global availability without paying a dime, so I'll be moving elsewhere."
+   },
+   {
+    "personaId": "p09",
+    "variant": 0,
+    "reaction": "cancel",
+    "reason": "As a student relying on free resources to learn development, I can't afford a monthly subscription just to host my practice apps."
+   },
+   {
+    "personaId": "p10",
+    "variant": 0,
+    "reaction": "cancel",
+    "reason": "I just need a free database and a public URL to share my toy apps, and paying seven dollars a month for experiments is too much."
+   },
+   {
+    "personaId": "p11",
+    "variant": 0,
+    "reaction": "cancel",
+    "reason": "The free tier was always sufficient for my proxy server, and I'm not willing to pay a monthly fee for a service that might get frozen over false abuse reports."
+   },
+   {
+    "personaId": "p12",
+    "variant": 0,
+    "reaction": "annoyed",
+    "reason": "I love the seamless GitHub integration, but having to pay for simple Discord bots makes me want to look for other free alternatives."
+   },
+   {
+    "personaId": "p13",
+    "variant": 0,
+    "reaction": "fine",
+    "reason": "The cost is still low and predictable, which is exactly what I look for when deploying my personal Java projects."
+   },
+   {
+    "personaId": "p14",
+    "variant": 0,
+    "reaction": "cancel",
+    "reason": "I need a free tier that supports multiple PR deployments for my open source work, and a per-app paid model simply won't work for that."
+   },
+   {
+    "personaId": "p15",
+    "variant": 0,
+    "reaction": "fine",
+    "reason": "I'm actually okay with paying seven dollars a month because I want a fire-and-forget setup where I don't have to worry about usage-based pricing."
+   },
+   {
+    "personaId": "p16",
+    "variant": 0,
+    "reaction": "annoyed",
+    "reason": "I don't mind paying a few dollars for hosting, but if this means paying five dollars for every single low-traffic app I have, it's going to get expensive fast."
+   },
+   {
+    "personaId": "p17",
+    "variant": 0,
+    "reaction": "fine",
+    "reason": "A few dollars a month is a negligible cost for the infrastructure we need to optimize workforce costs for healthcare systems."
+   },
+   {
+    "personaId": "p18",
+    "variant": 0,
+    "reaction": "fine",
+    "reason": "We need reliable infrastructure for our licensing APIs and e-commerce, so paying for a basic plan is just a standard part of doing business."
+   },
+   {
+    "personaId": "p19",
+    "variant": 0,
+    "reaction": "fine",
+    "reason": "As we transition from soft launch to a full release with signed firms, the cost of a basic hosting plan is not a concern for our team."
+   },
+   {
+    "personaId": "p20",
+    "variant": 0,
+    "reaction": "fine",
+    "reason": "We are focused on building a carbon-negative fleet and leading technical implementation, so a small hosting fee won't slow us down."
+   },
+   {
+    "personaId": "p22",
+    "variant": 0,
+    "reaction": "fine",
+    "reason": "Paying for a reliable platform is worth it to ensure our global community of adventurers has hassle-free access to our site."
+   },
+   {
+    "personaId": "p23",
+    "variant": 0,
+    "reaction": "fine",
+    "reason": "Our small engineering team needs to move fast on user acquisition, and paying for a stable environment is better than managing free tier limitations."
+   },
+   {
+    "personaId": "p24",
+    "variant": 0,
+    "reaction": "fine",
+    "reason": "We need a stable place to host the web dashboard for our soil sensors, and the cost of a basic plan is well within our budget."
+   },
+   {
+    "personaId": "p25",
+    "variant": 0,
+    "reaction": "fine",
+    "reason": "It's better to pay a small fee than to slow our team down by forcing them to learn the complexities of AWS just to host simple apps."
+   },
+   {
+    "personaId": "p26",
+    "variant": 0,
+    "reaction": "annoyed",
+    "reason": "While we can afford the cost, I'm worried that removing the free tier will reduce the overall user activity that our partners value so much."
+   },
+   {
+    "personaId": "p27",
+    "variant": 0,
+    "reaction": "annoyed",
+    "reason": "Every dollar counts when you're bootstrapping, so adding a monthly fee for every small service makes it harder to keep the lights on."
+   },
+   {
+    "personaId": "p28",
+    "variant": 0,
+    "reaction": "fine",
+    "reason": "Paying a few dollars is a small price to pay to avoid the overhead of managing our own infrastructure."
+   },
+   {
+    "personaId": "p29",
+    "variant": 0,
+    "reaction": "annoyed",
+    "reason": "It's a real hassle to get card authorization just to kick the tires on a new idea, which is why I valued the free tier so much."
+   },
+   {
+    "personaId": "p30",
+    "variant": 0,
+    "reaction": "annoyed",
+    "reason": "I'm worried this is just the start of upselling that will eventually make the platform much more expensive than the basic dyno price suggests."
+   },
+   {
+    "personaId": "p31",
+    "variant": 0,
+    "reaction": "fine",
+    "reason": "A flat fee for hosting is consistent with how we value simple pricing for our own customers."
+   },
+   {
+    "personaId": "p32",
+    "variant": 0,
+    "reaction": "annoyed",
+    "reason": "If I'm forced to pay, I'd at least like more flexibility in adjusting CPU resources rather than being stuck with basic dyno types."
+   },
+   {
+    "personaId": "p33",
+    "variant": 0,
+    "reaction": "fine",
+    "reason": "As a well-funded scaleup, a five-dollar monthly fee is completely irrelevant to our operations."
+   },
+   {
+    "personaId": "p34",
+    "variant": 0,
+    "reaction": "fine",
+    "reason": "We already moved to AWS for more control, but for any small remaining services, a few dollars a month is no issue."
+   },
+   {
+    "personaId": "p35",
+    "variant": 0,
+    "reaction": "annoyed",
+    "reason": "If you're going to start charging for everything, you really need to address the frequent service degradations we've been seeing."
+   },
+   {
+    "personaId": "p36",
+    "variant": 0,
+    "reaction": "fine",
+    "reason": "Our focus is on reliable warehousing and fulfillment, so the cost of a basic app hosting plan doesn't impact our bottom line."
+   },
+   {
+    "personaId": "p37",
+    "variant": 0,
+    "reaction": "annoyed",
+    "reason": "I'm more concerned about the lack of control over regions and cron support than I am about a five-dollar monthly fee."
+   },
+   {
+    "personaId": "p39",
+    "variant": 0,
+    "reaction": "fine",
+    "reason": "The value of a real PaaS is in the ability to scale when needed, so paying for a basic plan is a reasonable entry point."
+   },
+   {
+    "personaId": "p40",
+    "variant": 0,
+    "reaction": "annoyed",
+    "reason": "I'm already worried about the rubbish database pricing at scale, so removing the free tier just adds to the overall cost inefficiency."
+   },
+   {
+    "personaId": "p41",
+    "variant": 0,
+    "reaction": "fine",
+    "reason": "We rely heavily on the CLI and addons for our legacy apps, so paying for a basic plan to keep them running is an easy decision."
+   },
+   {
+    "personaId": "p42",
+    "variant": 0,
+    "reaction": "fine",
+    "reason": "As long as the uptime remains better than the alternatives, the cost of a basic plan is not a concern for us."
+   },
+   {
+    "personaId": "p43",
+    "variant": 0,
+    "reaction": "fine",
+    "reason": "The cost is fine, though I'm still more worried about the overhead caused by the lack of flexibility in the default environment."
+   },
+   {
+    "personaId": "p44",
+    "variant": 0,
+    "reaction": "fine",
+    "reason": "We use Kubernetes for anything that needs to scale, so paying for a small hosting plan for minor tools is a non-issue."
+   },
+   {
+    "personaId": "p45",
+    "variant": 0,
+    "reaction": "fine",
+    "reason": "Infrastructure is complicated and expensive at scale, so a few dollars for a basic plan is a very minor detail."
+   },
+   {
+    "personaId": "p47",
+    "variant": 0,
+    "reaction": "fine",
+    "reason": "Most companies outgrow this platform anyway, but paying a few dollars for small projects while we're still here is fine."
+   },
+   {
+    "personaId": "p48",
+    "variant": 0,
+    "reaction": "fine",
+    "reason": "Our goal is to deliver value quickly, and paying for a stable hosting environment helps us achieve that without distraction."
+   }
+  ]
+ }
+}

@@ -1,0 +1,801 @@
+{
+ "model": "gemini-3-flash-preview",
+ "ms": 300516,
+ "createdAt": "2026-12-02T12:04:44.551Z",
+ "output": {
+  "reactions": [
+   {
+    "personaId": "p01",
+    "variant": 0,
+    "reaction": "cancel",
+    "reason": "As this isn't making money, simple and cheap are my main factors and $39 is just too much."
+   },
+   {
+    "personaId": "p01",
+    "variant": 1,
+    "reaction": "cancel",
+    "reason": "Even at $33, it's getting too expensive for a side project that doesn't generate revenue."
+   },
+   {
+    "personaId": "p01",
+    "variant": 2,
+    "reaction": "annoyed",
+    "reason": "I'll stay for the admin feature, but a price hike for a non-monetized project is frustrating."
+   },
+   {
+    "personaId": "p02",
+    "variant": 0,
+    "reaction": "cancel",
+    "reason": "I rely on free tiers to maintain my small sites, so this price hike is a dealbreaker."
+   },
+   {
+    "personaId": "p02",
+    "variant": 1,
+    "reaction": "cancel",
+    "reason": "Even $33 is too much for a small mailing list that I try to run for free."
+   },
+   {
+    "personaId": "p02",
+    "variant": 2,
+    "reaction": "cancel",
+    "reason": "I use free tiers for a reason, and $29 is far beyond my budget for a hobby site."
+   },
+   {
+    "personaId": "p03",
+    "variant": 0,
+    "reaction": "annoyed",
+    "reason": "I need the paid tier for my Julia apps, but $39 is a significant increase for a wedding website."
+   },
+   {
+    "personaId": "p03",
+    "variant": 1,
+    "reaction": "fine",
+    "reason": "The environment management is great, and $33 is a fair price for the performance I need."
+   },
+   {
+    "personaId": "p03",
+    "variant": 2,
+    "reaction": "fine",
+    "reason": "I'm happy to pay $29 to ensure my Julia and Genie apps start up correctly."
+   },
+   {
+    "personaId": "p05",
+    "variant": 0,
+    "reaction": "fine",
+    "reason": "I'm happy paying a surcharge for a real database that syncs across my computers."
+   },
+   {
+    "personaId": "p05",
+    "variant": 1,
+    "reaction": "fine",
+    "reason": "A small increase to $33 is acceptable for the value of persistent data synchronization."
+   },
+   {
+    "personaId": "p05",
+    "variant": 2,
+    "reaction": "fine",
+    "reason": "I'd personally be happy paying this small surcharge for a reliable managed database."
+   },
+   {
+    "personaId": "p06",
+    "variant": 0,
+    "reaction": "cancel",
+    "reason": "I seek out affordable data and tools, and $39 no longer fits my low-cost research platform."
+   },
+   {
+    "personaId": "p06",
+    "variant": 1,
+    "reaction": "annoyed",
+    "reason": "$33 is pushing the limits of my budget for a project built on cheap and free APIs."
+   },
+   {
+    "personaId": "p06",
+    "variant": 2,
+    "reaction": "annoyed",
+    "reason": "I enjoy the technical challenge, but I prefer to keep my fundamental data costs as low as possible."
+   },
+   {
+    "personaId": "p07",
+    "variant": 0,
+    "reaction": "cancel",
+    "reason": "$39 is way beyond the few dollars a month I want to pay to own my content."
+   },
+   {
+    "personaId": "p07",
+    "variant": 1,
+    "reaction": "cancel",
+    "reason": "Even at $33, this is no longer the low-cost self-hosting solution I prefer."
+   },
+   {
+    "personaId": "p07",
+    "variant": 2,
+    "reaction": "annoyed",
+    "reason": "$29 is much higher than my ideal $5, but I'll stay for the control I've already configured."
+   },
+   {
+    "personaId": "p08",
+    "variant": 0,
+    "reaction": "cancel",
+    "reason": "I won't pay a dime for global availability, so a $39 monthly fee is completely unacceptable."
+   },
+   {
+    "personaId": "p08",
+    "variant": 1,
+    "reaction": "cancel",
+    "reason": "Weekend projects should be free or very cheap, and $33 is neither."
+   },
+   {
+    "personaId": "p08",
+    "variant": 2,
+    "reaction": "cancel",
+    "reason": "It no longer makes sense to run small projects here if the price is $29."
+   },
+   {
+    "personaId": "p09",
+    "variant": 0,
+    "reaction": "cancel",
+    "reason": "I rely on free resources to learn development, and this price is not accessible for a student."
+   },
+   {
+    "personaId": "p09",
+    "variant": 1,
+    "reaction": "cancel",
+    "reason": "As a learner using free online resources, I cannot justify a $33 monthly expense."
+   },
+   {
+    "personaId": "p09",
+    "variant": 2,
+    "reaction": "cancel",
+    "reason": "I'm looking for free tools to learn, and $29 is far too expensive for my needs."
+   },
+   {
+    "personaId": "p10",
+    "variant": 0,
+    "reaction": "cancel",
+    "reason": "I just need a simple public URL for my toy apps, and $39 is way too much for that."
+   },
+   {
+    "personaId": "p10",
+    "variant": 1,
+    "reaction": "cancel",
+    "reason": "For a toy app, 10k rows should be free, not part of a $33 monthly plan."
+   },
+   {
+    "personaId": "p10",
+    "variant": 2,
+    "reaction": "cancel",
+    "reason": "I miss the days of free toy apps, and $29 is still too high for simple experimentation."
+   },
+   {
+    "personaId": "p11",
+    "variant": 0,
+    "reaction": "cancel",
+    "reason": "The free tier was always good enough for my proxy, so I can't justify paying $39."
+   },
+   {
+    "personaId": "p11",
+    "variant": 1,
+    "reaction": "cancel",
+    "reason": "I only paid for SSL before, so $33 for a database is not something I need."
+   },
+   {
+    "personaId": "p11",
+    "variant": 2,
+    "reaction": "cancel",
+    "reason": "My needs are basic, and $29 is too much to pay for a simple web proxy."
+   },
+   {
+    "personaId": "p12",
+    "variant": 0,
+    "reaction": "cancel",
+    "reason": "I expect affordable integrations for my bots, and this price increase exceeds my expectations."
+   },
+   {
+    "personaId": "p12",
+    "variant": 1,
+    "reaction": "cancel",
+    "reason": "$33 is too much for a hobby bot framework that I only spent an hour setting up."
+   },
+   {
+    "personaId": "p12",
+    "variant": 2,
+    "reaction": "cancel",
+    "reason": "I want to keep my bot hosting costs minimal, and $29 is higher than I'd like."
+   },
+   {
+    "personaId": "p13",
+    "variant": 0,
+    "reaction": "annoyed",
+    "reason": "$39 is starting to feel less like the low cost I expect for my learning projects."
+   },
+   {
+    "personaId": "p13",
+    "variant": 1,
+    "reaction": "fine",
+    "reason": "$33 is still a relatively low and predictable cost for my Spring Boot learning."
+   },
+   {
+    "personaId": "p13",
+    "variant": 2,
+    "reaction": "fine",
+    "reason": "I value the predictable and low cost of $29 for my personal development projects."
+   },
+   {
+    "personaId": "p14",
+    "variant": 0,
+    "reaction": "cancel",
+    "reason": "I need free tier services for open source PR deployments, not a $39 managed database."
+   },
+   {
+    "personaId": "p14",
+    "variant": 1,
+    "reaction": "cancel",
+    "reason": "Open source development requires free resources, and $33 is a significant barrier."
+   },
+   {
+    "personaId": "p14",
+    "variant": 2,
+    "reaction": "cancel",
+    "reason": "I can't afford $29 per instance when I need multiple databases for PR testing."
+   },
+   {
+    "personaId": "p15",
+    "variant": 0,
+    "reaction": "cancel",
+    "reason": "$39 is a huge jump from the $7 I'm used to paying for a fire-and-forget blog."
+   },
+   {
+    "personaId": "p15",
+    "variant": 1,
+    "reaction": "cancel",
+    "reason": "I want to avoid worrying about costs, and $33 is too high for a simple blog."
+   },
+   {
+    "personaId": "p15",
+    "variant": 2,
+    "reaction": "annoyed",
+    "reason": "$29 is getting expensive for a blog I update infrequently, but I'll stay for now."
+   },
+   {
+    "personaId": "p16",
+    "variant": 0,
+    "reaction": "cancel",
+    "reason": "$39 per app is exactly the kind of pricing model that I want to avoid."
+   },
+   {
+    "personaId": "p16",
+    "variant": 1,
+    "reaction": "cancel",
+    "reason": "Even at $33, paying this much per app doesn't work for my multiple side projects."
+   },
+   {
+    "personaId": "p16",
+    "variant": 2,
+    "reaction": "cancel",
+    "reason": "$29 is still too high for a per-app fee when I have many low-traffic projects."
+   },
+   {
+    "personaId": "p17",
+    "variant": 0,
+    "reaction": "fine",
+    "reason": "The cost is negligible compared to the value of optimizing workforce costs for healthcare systems."
+   },
+   {
+    "personaId": "p17",
+    "variant": 1,
+    "reaction": "fine",
+    "reason": "A small price adjustment doesn't impact our mission to empower healthcare professionals."
+   },
+   {
+    "personaId": "p17",
+    "variant": 2,
+    "reaction": "fine",
+    "reason": "This minor change is acceptable for the infrastructure supporting our labor transformation solution."
+   },
+   {
+    "personaId": "p18",
+    "variant": 0,
+    "reaction": "fine",
+    "reason": "We need reliable infrastructure for our licensing APIs, and this cost is manageable for our startup."
+   },
+   {
+    "personaId": "p18",
+    "variant": 1,
+    "reaction": "fine",
+    "reason": "Maintaining our product distribution infrastructure is worth this slight price increase."
+   },
+   {
+    "personaId": "p18",
+    "variant": 2,
+    "reaction": "fine",
+    "reason": "The $29 price point is perfectly fine for our e-commerce and licensing needs."
+   },
+   {
+    "personaId": "p19",
+    "variant": 0,
+    "reaction": "fine",
+    "reason": "As we transition from soft launch, this infrastructure cost is a standard part of our growth."
+   },
+   {
+    "personaId": "p19",
+    "variant": 1,
+    "reaction": "fine",
+    "reason": "We are well-funded and focused on impact, so a $33 price is not an issue."
+   },
+   {
+    "personaId": "p19",
+    "variant": 2,
+    "reaction": "fine",
+    "reason": "This price is reasonable as we prepare to bring our signed firms onto the platform."
+   },
+   {
+    "personaId": "p20",
+    "variant": 0,
+    "reaction": "fine",
+    "reason": "Our focus is on building an electric vehicle fleet, so this minor price change is fine."
+   },
+   {
+    "personaId": "p20",
+    "variant": 1,
+    "reaction": "fine",
+    "reason": "We value technical implementation over minor cost fluctuations in our logistics platform."
+   },
+   {
+    "personaId": "p20",
+    "variant": 2,
+    "reaction": "fine",
+    "reason": "A $29 monthly fee is a small part of our goal to become carbon negative."
+   },
+   {
+    "personaId": "p22",
+    "variant": 0,
+    "reaction": "fine",
+    "reason": "Maintaining access for our global community of adventurers is worth this small increase."
+   },
+   {
+    "personaId": "p22",
+    "variant": 1,
+    "reaction": "fine",
+    "reason": "This price is acceptable for a service that helps us provide hassle-free access to unique experiences."
+   },
+   {
+    "personaId": "p22",
+    "variant": 2,
+    "reaction": "fine",
+    "reason": "We are happy to pay $29 to support our growing global community of travelers."
+   },
+   {
+    "personaId": "p23",
+    "variant": 0,
+    "reaction": "fine",
+    "reason": "Our small engineering team values agility, and this cost doesn't change our development pace."
+   },
+   {
+    "personaId": "p23",
+    "variant": 1,
+    "reaction": "fine",
+    "reason": "We need to rapidly develop features for user acquisition, and this price is fine."
+   },
+   {
+    "personaId": "p23",
+    "variant": 2,
+    "reaction": "fine",
+    "reason": "The $29 price point allows our small team to stay focused on concert planning features."
+   },
+   {
+    "personaId": "p24",
+    "variant": 0,
+    "reaction": "fine",
+    "reason": "We rely on historical data analysis, and this managed service remains a viable solution."
+   },
+   {
+    "personaId": "p24",
+    "variant": 1,
+    "reaction": "fine",
+    "reason": "The cost of $33 is manageable for the data storage needs of our soil moisture sensors."
+   },
+   {
+    "personaId": "p24",
+    "variant": 2,
+    "reaction": "fine",
+    "reason": "$29 is a fair price for the database that powers our irrigation recommendations."
+   },
+   {
+    "personaId": "p25",
+    "variant": 0,
+    "reaction": "annoyed",
+    "reason": "As a digital agency, this price increase doesn't scale well for us price-wise."
+   },
+   {
+    "personaId": "p25",
+    "variant": 1,
+    "reaction": "fine",
+    "reason": "$33 is a reasonable price to keep our dev teams fast without needing AWS expertise."
+   },
+   {
+    "personaId": "p25",
+    "variant": 2,
+    "reaction": "fine",
+    "reason": "We'll stick with this service at $29 to avoid the slow-down of learning AWS."
+   },
+   {
+    "personaId": "p26",
+    "variant": 0,
+    "reaction": "fine",
+    "reason": "Our revenue is independent of customers, so this small price hike doesn't impact our model."
+   },
+   {
+    "personaId": "p26",
+    "variant": 1,
+    "reaction": "fine",
+    "reason": "The value our partners get from our DAU metrics far outweighs a $33 monthly fee."
+   },
+   {
+    "personaId": "p26",
+    "variant": 2,
+    "reaction": "fine",
+    "reason": "We are fine with $29 as long as the platform continues to support our partner datasets."
+   },
+   {
+    "personaId": "p27",
+    "variant": 0,
+    "reaction": "cancel",
+    "reason": "I've been bootstrapping for three years, and $39 is too much for my low-budget setup."
+   },
+   {
+    "personaId": "p27",
+    "variant": 1,
+    "reaction": "cancel",
+    "reason": "Even $33 is a stretch for a bootstrapped business trying to keep the lights on."
+   },
+   {
+    "personaId": "p27",
+    "variant": 2,
+    "reaction": "annoyed",
+    "reason": "I'll stay for now, but any increase makes it harder to keep my low-budget setup running."
+   },
+   {
+    "personaId": "p28",
+    "variant": 0,
+    "reaction": "fine",
+    "reason": "We use PaaS to avoid infrastructure overhead, and this price is still worth the convenience."
+   },
+   {
+    "personaId": "p28",
+    "variant": 1,
+    "reaction": "fine",
+    "reason": "The exposure to new ideas on this platform is worth the $33 monthly cost."
+   },
+   {
+    "personaId": "p28",
+    "variant": 2,
+    "reaction": "fine",
+    "reason": "$29 is a great price for a small team that wants to avoid managing infrastructure."
+   },
+   {
+    "personaId": "p29",
+    "variant": 0,
+    "reaction": "annoyed",
+    "reason": "It's already a hassle to use a company card, and a price hike makes it harder to justify."
+   },
+   {
+    "personaId": "p29",
+    "variant": 1,
+    "reaction": "fine",
+    "reason": "$33 is low enough that I can still kick the tyres without too much corporate friction."
+   },
+   {
+    "personaId": "p29",
+    "variant": 2,
+    "reaction": "fine",
+    "reason": "I'm fine with $29 for evaluating this PaaS for my new company."
+   },
+   {
+    "personaId": "p30",
+    "variant": 0,
+    "reaction": "annoyed",
+    "reason": "This price hike feels like the unfair markup pricing I was afraid of."
+   },
+   {
+    "personaId": "p30",
+    "variant": 1,
+    "reaction": "annoyed",
+    "reason": "Even at $33, the markup over basic services feels a bit high for our startup."
+   },
+   {
+    "personaId": "p30",
+    "variant": 2,
+    "reaction": "fine",
+    "reason": "A $29 price point is more reasonable and avoids the feeling of an unfair markup."
+   },
+   {
+    "personaId": "p31",
+    "variant": 0,
+    "reaction": "cancel",
+    "reason": "We promise low prices to our customers, and $39 is no longer a low-budget option."
+   },
+   {
+    "personaId": "p31",
+    "variant": 1,
+    "reaction": "annoyed",
+    "reason": "A jump to $33 is significant when we try to maintain a zero-ops experience at a low cost."
+   },
+   {
+    "personaId": "p31",
+    "variant": 2,
+    "reaction": "fine",
+    "reason": "At $29, we can still manage to provide a low-cost experience for our early customers."
+   },
+   {
+    "personaId": "p32",
+    "variant": 0,
+    "reaction": "annoyed",
+    "reason": "Paying $39 is frustrating when I still lack the flexibility to adjust my CPU resources."
+   },
+   {
+    "personaId": "p32",
+    "variant": 1,
+    "reaction": "fine",
+    "reason": "$33 is acceptable, though I still wish for more flexibility in resource sizing."
+   },
+   {
+    "personaId": "p32",
+    "variant": 2,
+    "reaction": "fine",
+    "reason": "At $29, the cost is low enough that the lack of CPU flexibility is manageable."
+   },
+   {
+    "personaId": "p33",
+    "variant": 0,
+    "reaction": "fine",
+    "reason": "As a well-funded scaleup, a small increase in managed service costs is not a concern."
+   },
+   {
+    "personaId": "p33",
+    "variant": 1,
+    "reaction": "fine",
+    "reason": "Our plans to revolutionize legal pricing are not affected by a $33 monthly database fee."
+   },
+   {
+    "personaId": "p33",
+    "variant": 2,
+    "reaction": "fine",
+    "reason": "$29 is a perfectly acceptable price for our legal matter pricing software."
+   },
+   {
+    "personaId": "p34",
+    "variant": 0,
+    "reaction": "fine",
+    "reason": "While we seek to avoid enormous costs, $39 is still reasonable for a managed database."
+   },
+   {
+    "personaId": "p34",
+    "variant": 1,
+    "reaction": "fine",
+    "reason": "We need control and growth, and $33 is a small price to pay for this infrastructure."
+   },
+   {
+    "personaId": "p34",
+    "variant": 2,
+    "reaction": "fine",
+    "reason": "This price is well within our budget for supporting 600k monthly users."
+   },
+   {
+    "personaId": "p35",
+    "variant": 0,
+    "reaction": "annoyed",
+    "reason": "It's hard to justify $39 when we still experience monthly service degradations."
+   },
+   {
+    "personaId": "p35",
+    "variant": 1,
+    "reaction": "fine",
+    "reason": "If the service stays stable, $33 is a fair price for our VPC-connected resources."
+   },
+   {
+    "personaId": "p35",
+    "variant": 2,
+    "reaction": "fine",
+    "reason": "We'll stay at $29, provided the performance for our Redis clusters remains high."
+   },
+   {
+    "personaId": "p36",
+    "variant": 0,
+    "reaction": "fine",
+    "reason": "Reliable warehousing and fulfillment require stable infrastructure, which we will continue to pay for."
+   },
+   {
+    "personaId": "p36",
+    "variant": 1,
+    "reaction": "fine",
+    "reason": "A $33 fee is a small part of maintaining our facilities across Canada."
+   },
+   {
+    "personaId": "p36",
+    "variant": 2,
+    "reaction": "fine",
+    "reason": "We prioritize reliability for our logistics services over a minor $4 price increase."
+   },
+   {
+    "personaId": "p37",
+    "variant": 0,
+    "reaction": "fine",
+    "reason": "We need control over data regions, and this price change doesn't affect our compliance needs."
+   },
+   {
+    "personaId": "p37",
+    "variant": 1,
+    "reaction": "fine",
+    "reason": "$33 is fine as long as we can maintain our data residency requirements."
+   },
+   {
+    "personaId": "p37",
+    "variant": 2,
+    "reaction": "fine",
+    "reason": "This price is acceptable for an environment that supports our data requirements."
+   },
+   {
+    "personaId": "p39",
+    "variant": 0,
+    "reaction": "fine",
+    "reason": "When you need to scale up, a real PaaS is necessary, and we'll pay the market rate."
+   },
+   {
+    "personaId": "p39",
+    "variant": 1,
+    "reaction": "fine",
+    "reason": "$33 is a fair price for the high availability we need for production loads."
+   },
+   {
+    "personaId": "p39",
+    "variant": 2,
+    "reaction": "fine",
+    "reason": "We value the ability to scale quickly, and $29 is a very reasonable price for that."
+   },
+   {
+    "personaId": "p40",
+    "variant": 0,
+    "reaction": "annoyed",
+    "reason": "The database pricing was already rubbish, and $39 just makes it worse."
+   },
+   {
+    "personaId": "p40",
+    "variant": 1,
+    "reaction": "annoyed",
+    "reason": "Increasing the price to $33 for a limited database is frustrating."
+   },
+   {
+    "personaId": "p40",
+    "variant": 2,
+    "reaction": "fine",
+    "reason": "A small increase to $29 is acceptable, though the database remains a limiting factor."
+   },
+   {
+    "personaId": "p41",
+    "variant": 0,
+    "reaction": "fine",
+    "reason": "We rely on the CLI and database addons for our legacy apps, so we will stay."
+   },
+   {
+    "personaId": "p41",
+    "variant": 1,
+    "reaction": "fine",
+    "reason": "$33 is a small price to pay to keep our decade-old Rails applications running smoothly."
+   },
+   {
+    "personaId": "p41",
+    "variant": 2,
+    "reaction": "fine",
+    "reason": "We make extensive use of the addons, and $29 is a great value for our needs."
+   },
+   {
+    "personaId": "p42",
+    "variant": 0,
+    "reaction": "fine",
+    "reason": "Uptime is our priority, and we'll pay $39 if the service remains more reliable than AWS."
+   },
+   {
+    "personaId": "p42",
+    "variant": 1,
+    "reaction": "fine",
+    "reason": "Better uptime is worth the $33 cost for our secure server environment."
+   },
+   {
+    "personaId": "p42",
+    "variant": 2,
+    "reaction": "fine",
+    "reason": "We value reliability above all else, and $29 is a very fair price for it."
+   },
+   {
+    "personaId": "p43",
+    "variant": 0,
+    "reaction": "fine",
+    "reason": "As we grow, we deal with overhead anyway, so $39 for a managed DB is fine."
+   },
+   {
+    "personaId": "p43",
+    "variant": 1,
+    "reaction": "fine",
+    "reason": "This price change is manageable compared to the costs of enterprise-level subscriptions."
+   },
+   {
+    "personaId": "p43",
+    "variant": 2,
+    "reaction": "fine",
+    "reason": "We'll continue using the service at $29 as we manage our growth and overhead."
+   },
+   {
+    "personaId": "p44",
+    "variant": 0,
+    "reaction": "fine",
+    "reason": "We prefer Kubernetes for scale, but for this managed service, the price change is acceptable."
+   },
+   {
+    "personaId": "p44",
+    "variant": 1,
+    "reaction": "fine",
+    "reason": "$33 is a reasonable cost for infrastructure that we know works and is supported."
+   },
+   {
+    "personaId": "p44",
+    "variant": 2,
+    "reaction": "fine",
+    "reason": "We'll stay with this service at $29 while we continue to use Kubernetes for our larger scale needs."
+   },
+   {
+    "personaId": "p45",
+    "variant": 0,
+    "reaction": "fine",
+    "reason": "Infrastructure work is complicated, and we accept that costs may rise over time."
+   },
+   {
+    "personaId": "p45",
+    "variant": 1,
+    "reaction": "fine",
+    "reason": "We prioritize reliability for our millions of users over minor monthly price fluctuations."
+   },
+   {
+    "personaId": "p45",
+    "variant": 2,
+    "reaction": "fine",
+    "reason": "A stable platform for our large-scale operations is worth this predictable cost."
+   },
+   {
+    "personaId": "p47",
+    "variant": 0,
+    "reaction": "fine",
+    "reason": "We might outgrow this soon, but $39 is a standard price for our current needs."
+   },
+   {
+    "personaId": "p47",
+    "variant": 1,
+    "reaction": "fine",
+    "reason": "The $33 price point is fine for now, even if we expect to transition away later."
+   },
+   {
+    "personaId": "p47",
+    "variant": 2,
+    "reaction": "fine",
+    "reason": "At $29, the service remains a good value until we eventually outgrow it."
+   },
+   {
+    "personaId": "p48",
+    "variant": 0,
+    "reaction": "fine",
+    "reason": "We focus on delivering essential value, and this infrastructure cost is a minor detail."
+   },
+   {
+    "personaId": "p48",
+    "variant": 1,
+    "reaction": "fine",
+    "reason": "A small price adjustment doesn't change our ability to deliver value to our clients."
+   },
+   {
+    "personaId": "p48",
+    "variant": 2,
+    "reaction": "fine",
+    "reason": "We'll continue to use this service at $29 to deliver essential value quickly."
+   }
+  ]
+ }
+}

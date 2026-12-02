@@ -1,0 +1,26 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "ms": 335776,
+ "createdAt": "2026-12-02T12:13:58.625Z",
+ "output": {
+  "verdict": "ship",
+  "headline": "Transition free hosting to a $7 monthly flat rate with a dedicated hobbyist safeguard.",
+  "rationale": "Calibrated data shows $7 yields the highest revenue index of 3.77 despite a 46% cancellation rate. Although hobbyists are most at risk, lower price points fail to capture sufficient monetization. We will launch at $7 while providing a structured migration path for at-risk users.",
+  "abTest": {
+   "cohort": "New signups after free tier expiration notice",
+   "duration": "14 days",
+   "primaryMetric": "Conversion rate to paid $7 tier",
+   "stopRule": "Halt if overall churn exceeds 55% within the first week"
+  },
+  "announcement": {
+   "subject": "Important update regarding free app hosting",
+   "body": "We are updating our pricing model to ensure the long-term sustainability of our platform. Starting in 60 days, free apps will require a $7 monthly subscription to remain active. We know this impacts hobbyists and side projects. To help, we are offering a 50% discount for the first three months to anyone migrating an existing free app. If you choose not to upgrade, you can easily export your data before your apps are paused."
+  },
+  "citedPersonaIds": [
+   "p01",
+   "p06",
+   "p10",
+   "p12"
+  ]
+ }
+}

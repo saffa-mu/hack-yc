@@ -1,0 +1,25 @@
+{
+ "model": "gemini-3-flash-preview",
+ "ms": 10123,
+ "createdAt": "2026-12-02T12:00:07.424Z",
+ "output": {
+  "verdict": "ship",
+  "headline": "Transition to a $7 monthly tier to maximize revenue while providing a legacy path for hobbyists.",
+  "rationale": "Shipping at $7 is recommended as it achieves a revenue index of 3.76, the highest among tested options. While 46% may cancel and the hobbyist segment is at high risk (84% cancel), the revenue potential justifies the move. However, given the low confidence and 53% backtest error, we will use an A/B test to verify these results before a full launch.",
+  "abTest": {
+   "cohort": "20% of existing free-tier users",
+   "duration": "30 days",
+   "primaryMetric": "Conversion rate to $7 tier",
+   "stopRule": "Churn exceeds 60% or revenue index drops below 2.5"
+  },
+  "announcement": {
+   "subject": "Upcoming changes to our free hosting plan",
+   "body": "To maintain platform quality, we are transitioning from a free tier to a $7/month plan. In 60 days, free apps will be paused unless upgraded. We value our hobbyist community; if you use our service for learning or side projects, we are offering a $2/month legacy path for the next year to help you transition. Please contact support to claim this rate. We appreciate your support as we grow."
+  },
+  "citedPersonaIds": [
+   "p01",
+   "p09",
+   "p12"
+  ]
+ }
+}

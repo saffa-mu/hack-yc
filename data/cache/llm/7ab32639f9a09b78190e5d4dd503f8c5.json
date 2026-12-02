@@ -1,0 +1,291 @@
+{
+ "model": "gemini-3-flash-preview",
+ "ms": 42136,
+ "createdAt": "2026-12-02T12:04:35.407Z",
+ "output": {
+  "reactions": [
+   {
+    "personaId": "p01",
+    "variant": 0,
+    "reaction": "fine",
+    "reason": "I understand that if a free service is losing money for a company, it's not a sustainable place for my data anyway."
+   },
+   {
+    "personaId": "p02",
+    "variant": 0,
+    "reaction": "cancel",
+    "reason": "This move hurts the community-backed tools that allow everyone to shape applications freely."
+   },
+   {
+    "personaId": "p03",
+    "variant": 0,
+    "reaction": "cancel",
+    "reason": "Personal users like me aren't overwhelming servers, so forcing a high monthly fee is unreasonable."
+   },
+   {
+    "personaId": "p04",
+    "variant": 0,
+    "reaction": "annoyed",
+    "reason": "I try to keep my code general to avoid vendor lock-in, but this sudden change makes experimentation much more expensive."
+   },
+   {
+    "personaId": "p06",
+    "variant": 0,
+    "reaction": "annoyed",
+    "reason": "I'd prefer a CLI-first open source approach rather than being forced into a paid plan for a tool that should just run in the background."
+   },
+   {
+    "personaId": "p07",
+    "variant": 0,
+    "reaction": "cancel",
+    "reason": "I will stick to standard open source tools like Colima instead of paying for a restrictive license."
+   },
+   {
+    "personaId": "p08",
+    "variant": 0,
+    "reaction": "fine",
+    "reason": "Getting a subscription is an easy route if you trust the third party to keep your services running."
+   },
+   {
+    "personaId": "p09",
+    "variant": 0,
+    "reaction": "fine",
+    "reason": "We are scaling the team quickly and need reliable technology to support our biotech discovery progress."
+   },
+   {
+    "personaId": "p10",
+    "variant": 0,
+    "reaction": "fine",
+    "reason": "Digitizing machine data for our analytics platform is our priority, and paying for infrastructure is just part of scaling."
+   },
+   {
+    "personaId": "p11",
+    "variant": 0,
+    "reaction": "annoyed",
+    "reason": "Our open-source roots are important, and forcing paid plans on organization accounts complicates our mission for reproducible data pipelines."
+   },
+   {
+    "personaId": "p12",
+    "variant": 0,
+    "reaction": "fine",
+    "reason": "We need to lead technical discussions and project implementation, so paying for a stable platform is a necessary cost."
+   },
+   {
+    "personaId": "p13",
+    "variant": 0,
+    "reaction": "fine",
+    "reason": "Providing global organizations the tools they need for sustainability requires us to have a reliable, professional hosting environment."
+   },
+   {
+    "personaId": "p14",
+    "variant": 0,
+    "reaction": "fine",
+    "reason": "As our broader analyst community grows, we need a stable platform that integrates well with our data science tools."
+   },
+   {
+    "personaId": "p15",
+    "variant": 0,
+    "reaction": "fine",
+    "reason": "We are in a scale-up phase with plenty of customers, so we can afford to pay for the infrastructure we use."
+   },
+   {
+    "personaId": "p16",
+    "variant": 0,
+    "reaction": "annoyed",
+    "reason": "As a small remote team building open source frameworks, this sudden cost is a frustrating hurdle for our infrastructure."
+   },
+   {
+    "personaId": "p17",
+    "variant": 0,
+    "reaction": "fine",
+    "reason": "There is a strong value proposition in just paying the fee to avoid the disruption of migrating our entire developer workflow."
+   },
+   {
+    "personaId": "p18",
+    "variant": 0,
+    "reaction": "fine",
+    "reason": "Standardizing boundaries across accounts is key for us, and a paid plan helps maintain that centralized management."
+   },
+   {
+    "personaId": "p19",
+    "variant": 0,
+    "reaction": "fine",
+    "reason": "Thousands of research sites rely on us, so we must use the latest tech stack regardless of the subscription cost."
+   },
+   {
+    "personaId": "p20",
+    "variant": 0,
+    "reaction": "fine",
+    "reason": "As a senior DevOps engineer at a large firm, I expect to pay for the professional tools our team needs to support Fortune 500 clients."
+   },
+   {
+    "personaId": "p21",
+    "variant": 0,
+    "reaction": "fine",
+    "reason": "Large organizations like ours need to handle both new and further development, and a paid plan ensures our internet sites stay online."
+   },
+   {
+    "personaId": "p22",
+    "variant": 0,
+    "reaction": "fine",
+    "reason": "We already cache our images locally to avoid limits, so moving to a paid plan for the registry is a manageable step."
+   },
+   {
+    "personaId": "p23",
+    "variant": 0,
+    "reaction": "fine",
+    "reason": "Large organizations must decide which cost is right for them, and paying for a standard tool is better than the 'bus factor' of a home-rolled solution."
+   },
+   {
+    "personaId": "p24",
+    "variant": 0,
+    "reaction": "fine",
+    "reason": "Trustworthy cloud computing is essential for our high-impact science, so we will pay to ensure our sensitive data remains secure."
+   },
+   {
+    "personaId": "p25",
+    "variant": 0,
+    "reaction": "cancel",
+    "reason": "I prefer to deploy open-source solutions on my own platform for free rather than paying for a subscription."
+   },
+   {
+    "personaId": "p26",
+    "variant": 0,
+    "reaction": "cancel",
+    "reason": "I moved my stuff to a $5 instance for flat pricing, so I won't pay $9 per user for a container registry."
+   },
+   {
+    "personaId": "p27",
+    "variant": 0,
+    "reaction": "cancel",
+    "reason": "I value transparency in hosting costs, and this sudden requirement for a paid plan feels unnecessarily heavy for my simple static sites."
+   },
+   {
+    "personaId": "p28",
+    "variant": 0,
+    "reaction": "cancel",
+    "reason": "The open source community thrives on free access to images, and deleting them if we don't pay is a blow to that utility."
+   },
+   {
+    "personaId": "p29",
+    "variant": 0,
+    "reaction": "fine",
+    "reason": "Our small team is having a huge impact on patient data, and we need a reliable platform to support our clinical research."
+   },
+   {
+    "personaId": "p30",
+    "variant": 0,
+    "reaction": "annoyed",
+    "reason": "We provide a free open-source alternative for CSV importing, so being forced into a paid plan ourselves is a significant burden."
+   },
+   {
+    "personaId": "p31",
+    "variant": 0,
+    "reaction": "fine",
+    "reason": "Our technical team of experts needs a stable environment to revolutionize shipping planning with our algorithms."
+   },
+   {
+    "personaId": "p32",
+    "variant": 0,
+    "reaction": "fine",
+    "reason": "Building insurance tech at scale on AWS requires professional tools, so we will pay for the team plan."
+   },
+   {
+    "personaId": "p33",
+    "variant": 0,
+    "reaction": "fine",
+    "reason": "The lost productivity of transitioning off this tool would cost us far more than the monthly per-user license fee."
+   },
+   {
+    "personaId": "p34",
+    "variant": 0,
+    "reaction": "fine",
+    "reason": "We need to spin up production-ready services quickly, and paying for a standard utility like this is worth the cost."
+   },
+   {
+    "personaId": "p35",
+    "variant": 0,
+    "reaction": "fine",
+    "reason": "Compared to our high-performance computing costs, the price of this team plan is a relatively small expense for our genomics labs."
+   },
+   {
+    "personaId": "p36",
+    "variant": 0,
+    "reaction": "annoyed",
+    "reason": "With over 100 users, being forced into a higher tier like the Business plan is a significant and frustrating price jump."
+   },
+   {
+    "personaId": "p37",
+    "variant": 0,
+    "reaction": "cancel",
+    "reason": "Self-hosting is trivial in 2022, so I'll just move my images to a one-line container deployment on my own server."
+   },
+   {
+    "personaId": "p38",
+    "variant": 0,
+    "reaction": "annoyed",
+    "reason": "I already deal with enough architecture headaches on ARM; I don't need the extra stress of a 30-day deadline to pay up."
+   },
+   {
+    "personaId": "p39",
+    "variant": 0,
+    "reaction": "fine",
+    "reason": "I'd rather just 'yeet' an image at a service that works than spend time managing my own infrastructure to save a few dollars."
+   },
+   {
+    "personaId": "p40",
+    "variant": 0,
+    "reaction": "fine",
+    "reason": "Leading cloud initiatives for health care providers means we need reliable, supported tools for our microservices."
+   },
+   {
+    "personaId": "p41",
+    "variant": 0,
+    "reaction": "fine",
+    "reason": "Enterprises value features like auditing and logging, so paying for a service everyone uses without thinking is a standard cost."
+   },
+   {
+    "personaId": "p42",
+    "variant": 0,
+    "reaction": "annoyed",
+    "reason": "This is exactly how you get bought into an ecosystem and find yourself unable to migrate when prices inevitably rise."
+   },
+   {
+    "personaId": "p43",
+    "variant": 0,
+    "reaction": "cancel",
+    "reason": "I already deal with stale containers in the health tech space; I'm not going to pay for a service that might delete my images anyway."
+   },
+   {
+    "personaId": "p44",
+    "variant": 0,
+    "reaction": "fine",
+    "reason": "I find the pricing for managed services reasonable, and it's still easier than building my own registry from scratch."
+   },
+   {
+    "personaId": "p45",
+    "variant": 0,
+    "reaction": "fine",
+    "reason": "Maintaining complete reproducibility in our data pipelines is worth the cost of a professional team plan."
+   },
+   {
+    "personaId": "p46",
+    "variant": 0,
+    "reaction": "fine",
+    "reason": "As a trusted partner for homeowners, we need to use stable, professional infrastructure for our mortgage platform."
+   },
+   {
+    "personaId": "p47",
+    "variant": 0,
+    "reaction": "fine",
+    "reason": "Real-time visibility and productivity in manufacturing are worth the investment in a reliable container platform."
+   },
+   {
+    "personaId": "p48",
+    "variant": 0,
+    "reaction": "annoyed",
+    "reason": "Engineering sanity is important, but being forced into a paid plan with only 30 days' notice is a major disruption to a polished workflow."
+   }
+  ]
+ }
+}
