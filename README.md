@@ -7,6 +7,7 @@
 - **Track:** 02 · Research
 - **Team:** Dark Horse (solo: Saffa Ahmad)
 - RTY Buildathon #2 · `roadtoycmu`
+- **Full product explanation:** [PRODUCT.md](PRODUCT.md)
 
 ---
 
